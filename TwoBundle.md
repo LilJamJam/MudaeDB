@@ -5,7 +5,7 @@ Series with no main chars are in italics.<br>
 General ($disableblock) bundles (eg: Anime, Manga...) are excluded when counting bundles for series.<br>
 For a list of series only attached to general bundles, go to the bottom of the SuperSubGeneral file.
 
-TOTAL SERIES: 1484 --> ***1514***
+TOTAL SERIES: 1514 --> ***1511***
 
 | Series | Bundle 1 | Bundle 2 |
 |---|---|---|
@@ -22,7 +22,6 @@ Usavich | 3D CGI Animated Shows | MTV
 Maru-sensei no ○○ ga Kawaii. | 4-koma | Futabasha
 Chichi to Hige-Gorilla to Watashi | 4-koma | Takeshobo
 Coron Land | Action Role-Playing Games | Super Nintendo Entertainment System
-Species Domain | Akita Shoten | Bessatsu Shounen Champion
 Cigarette and Cherry | Akita Shoten | Champion RED
 Misumi-san wa Misukasenai | Akita Shoten | Champion RED
 Drop | Akita Shoten | Gekkan Shounen Champion
@@ -53,16 +52,20 @@ MagiQuest | American Games | Amusement Parks
 *SpaceKids* | American Games | DOS
 *The Gigglebone Gang: Pantsylvania* | American Games | Education
 Pok the Little 'Artiste' | American Games | Education
+*Hunt the Wumpus* | American Games | Maze Games
 *The Machine: Bride of Pin-Bot* | American Games | Pinball
 Creature Crunch | American Games | Point-and-click Adventure Games
 *Colossal Cave Adventure* | American Games | Text Adventure Games
 Yoru no Kuni | Anime Originals | Anthologies
 Onkyo Seimeitai Noiseman | Anime Originals | Studio 4°C
+LONA: Laboratory of Optics and Neural Analysis | Anime Originals | WIT STUDIO
 The Missing 8 | Anime Originals | WIT STUDIO
+*Tokyo Marble Chocolate* | Anime OVAs | Production I.G
 Cencoroll Connect | Aniplex | Cencoroll Series
 *Ninjago: Legends* | Anthologies | Ninjago
 Star Eater | Anthologies | The Imitation Crystal
 *Guilty Gear Series Story Digest Comics* | Arc System Works | Guilty Gear Series
+*Go! Go! Mile Smile* | Arcade Games | Maze Games
 *Uncle Poo* | Arcade Games | Maze Games
 *Do! Run Run* | Arcade Games | Mr. Do! Series
 Fantasy (Game) | Arcade Games | SNK
@@ -75,12 +78,12 @@ TabeGirl | Artworks | Navigavi's Art
 Hanikami Kanojo | Artworks | Piromizu's Art
 Class ni Hitori Iru Kyonyuu Joshi | Artworks | Yuki Sakura's Art
 Hoshigahara Aomanjuu no Mori | Asahi Shimbun Shuppan | Nemuki
-*'Kawaii' wa Kimi no mono* | ASCII Media Works | Dengeki Daioh-g
 BOYS be MAID | Audio Dramas | Maid Media
 *Gintama: THE FINAL* | Bandai Namco | Gintama Series
 *Pac-in-Time* | Bandai Namco | Namco
+*Power UP! Tamagotchi School Championship Let's! TV Play Card* | Bandai Namco | Tamagotchi
 Shinra Banshou Chocolate | Bandai Namco | Toys
-*Mizu ni Sumu Hana* | Betsucomi | Chie Shinohara's Works
+*Jiyi Guanli Ju* | Bilibili | Chinese Animation
 Wu Shan Wu Xing | Bilibili | Chinese Animation
 *Angry Birds Summer Madness* | Bird Media | Angry Birds Series
 Karasugaoka Don't be Shy!! | Boys' Love | Akita Shoten
@@ -88,6 +91,7 @@ Dear Gene | Boys' Love | AZUMA Kaya's Works
 Koketsu Dining | Boys' Love | Canna
 Zhenniao | Boys' Love | Canna
 *Fruit, Gateau au Chocolat* | Boys' Love | Core Magazine
+Junai Joutou! | Boys' Love | Drama Genre
 *Kitayama-kun to Minamiya-kun* | Boys' Love | East Press
 Nande Omae ga Ki ni Nannen!? | Boys' Love | East Press
 Contradict | Boys' Love | Frontier Works
@@ -124,6 +128,7 @@ Limbo Break | Chinese Games | Stellar Artificer Games
 Gachi Koi Nenchakujuu: Net Haishinsha no Kanojo ni Naritakute | Coamix | Comic Zenon
 Rekkyou Sensen | Coamix | Comic Zenon
 *From Hell* | Comics | Alan Moore's Works
+*Viz (Comic)* | Comics | British Media
 *R-sensei no Oyatsu* | Cooking Genre | Haruko Kumota's Works
 *The Flintstones & WWE: Stone Age Smackdown* | Crossover Media | WWE Series
 *The Jetsons & WWE: Robo-WrestleMania!* | Crossover Media | WWE Series
@@ -137,10 +142,11 @@ Zeromachina | Disturbing Imagery | Virtual YouTubers
 *Phantasm III: Lord of the Dead* | Don Coscarelli's Works | Phantasm Series
 *Phantasm IV: Oblivion* | Don Coscarelli's Works | Phantasm Series
 *Phantasm: Ravager* | Don Coscarelli's Works | Phantasm Series
+*DT ga Dosukebe Gal ni Fella Nuki Sakusei Namahame Sex de Moteasobareru.* | Doujinshi | Gelatin Mizoguchi's Works
 *The Brief Return of Dr. Slump* | Dragon Ball Series | Dr. Slump Series
 *A.LI.CE* | Drama Genre | 3D CGI Animated Movies
 *Yume no Shizuku, Kin no Torikago* | Drama Genre | Chie Shinohara's Works
-*Gyaru to Couture: Ariake Momo wa Fuku wo Tsukutte Yuushou suru Koto ni shita* | Drama Genre | Sho-Comi
+Kumo no You ni Kaze no You ni | Drama Genre | Studio Pierrot
 *Undead King \~A Low-Ranking Adventurer, With the Power of Monsters, Becomes Unbeatable\~* | Drama Genre | Tensei
 Soku Ochi 2 Page kara Hajimaru Kouishuzoku Monogatari | Drama Genre | Twitter Media
 *Secret Garden* | Drama Genre | Yuri
@@ -172,7 +178,6 @@ Dear Immortal Tyrant | Ecchi | Web Novels
 Pansuto | Ecchi | Young Champion Magazine
 JumpStart | Education | DOS
 Ticket to Read | Education | Mascots
-*Guilty Gear X Lightning the Argent* | Enterbrain | Guilty Gear Series
 *Sexy Mystic Survivors* | Erotic Games | Roguelike Games
 *Happy Seven* | Fall 2005 Anime | Studio Hibari
 *Usahana: Yumemiru Ballerina* | Fall 2006 Anime | Sanrio
@@ -180,8 +185,8 @@ Lance N' Masques | Fall 2015 Anime | Studio Gokumi
 Angel of Ruina Office Mod | Fanworks | Game Mods
 Fiend Folio | Fanworks | Game Mods
 Skyrim Follower Mods | Fanworks | Game Mods
+*The Unholy* | Fighting Games | 2D Fighting Games
 *Transformers: Robots In Disguise* | Fox Kids | Transformers Franchise
-*Shuumatsu no Hanayome-sama \~Sweet Home†Melty Life\~* | Fujimi Shobo | Dragon Comics Age
 May My Father Die Soon | FunGuild | Comic Owl
 Lostreak Chicken | Furry | Chinese Animation
 Houkago Kitaku Biyori | Futabasha | Manga Action
@@ -207,7 +212,6 @@ Copihan | Gonzo | Gentosha
 Little Pollon | Greek Mythology Media | Spring 1982 Anime
 *Mobile Suit Moon Gundam* | Gundam | Gundam's Universal Century
 *Milky Way* | Hakusensha | LaLa
-*Juusho Futei Camper wa Dungeon de Nonbiri to Kurashitai \~Kiken na Shinsou Monster mo Ore ni Totte wa Shokuzai desu\~* | Harem | ComicWalker
 Kikan Gentei Imouto. | Harem | Ecchi
 City of Sin | Harem | Web Novels
 Invincible Conqueror | Harem | Web Novels
@@ -216,23 +220,27 @@ Your Story | Hayakawa Publishing | Sugaru Miaki's Works
 Pancakes | Hentai | 3D Adult Animations
 The Invisible Stud | Hentai | Anime OVAs
 *Ore to Imouto to Kouhai ga Sankaku Kankei!?* | Hentai | Artist CG
+*The Price of Vengeance: The Despair of the Maid and the Princess* | Hentai | Artworks
 *Elf Paradise* | Hentai | ASMR
+*First Love x Lust. Three Days Drowned in Desire, Never Able to Go Back to Being Friends* | Hentai | Boys' Love
 *Koi mo Sugireba* | Hentai | Boys' Love
 Fallen Hero Drakosm | Hentai | Boys' Love
 Sachi, Aran | Hentai | Boys' Love
-Tachiaoi | Hentai | Comic ExE
 Fukanzen Marble | Hentai | Comic Kairakuten
 Nadeshiko-san Just Can't Say No! | Hentai | Comic Kairakuten
-Temple Valley Memories | Hentai | Comics
 *Akogare no Senpai Maidchou no Yotogi o Kengaku* | Hentai | Doujinshi
 *Akuyaku ni Narenakatta Tsuihou Reijou wa Amaku Yasashiku Toroka Sareru ～Jujutsushi to Futarikiri, Dekiai no 10-nichikan～* | Hentai | Doujinshi
 *ED Shika Umarenai Shima de Yuiitsu no Zetsurin* | Hentai | Doujinshi
+*Elf Refle* | Hentai | Doujinshi
+*Futari de Issho ni Tsukurimashou* | Hentai | Doujinshi
 *Girls Night Out* | Hentai | Doujinshi
+*Hitozuma no Zenra Ryouri Kyoushitsu* | Hentai | Doujinshi
 *Jimi na Anoko ga Onanie Chuudoku ni Naru made* | Hentai | Doujinshi
 *Maki-chan VS Kurokawa-kun: Kachoku Bakunyuu Boishshu Sakyubasu wa Zaabote no Yume o Miru ka?* | Hentai | Doujinshi
+*Namaiki Kanojo wa Kyou mo Aitsu ni Dakareru* | Hentai | Doujinshi
 *Nanika Ayashii Eizou Kenkyuu-bu* | Hentai | Doujinshi
 *Natsumi Diary* | Hentai | Doujinshi
-*Otonari Mama wa Doujin Sakka -Seiyoku Tsuyosugi Araara Mama wa Mainichi Boku o Osotte Genkou no Neta ni Suru-* | Hentai | Doujinshi
+*Saioshi Kemomimi Shoujo wo Azukaru Koto ni Narimashita* | Hentai | Doujinshi
 *Seikou Hiwa \~Kareshi Mochi no Watashi ga Toshishita no Otaku ni Otosareru made\~* | Hentai | Doujinshi
 *Taikakusa ga Aru kara tte H Shinai Wake Nai aaro!* | Hentai | Doujinshi
 *Toshokan de Benkyou Shiteitara Itsumo Kuru Gal JK ni...* | Hentai | Doujinshi
@@ -240,14 +248,12 @@ Temple Valley Memories | Hentai | Comics
 DA-DA-MO-RE | Hentai | Doujinshi
 Daken no Tadashii Shitsuke Kata | Hentai | Doujinshi
 Ecchi na Gal JK | Hentai | Doujinshi
-Gachihame SEX Shidou | Hentai | Doujinshi
 Hinano-sensei wa Boku no Kanojo | Hentai | Doujinshi
 Hirotta Madousho de Chinmai Nekomimi-chan to Ecchi Dekiru Hon | Hentai | Doujinshi
 Kanojo no Imouto o SeFri ni shita Hanashi | Hentai | Doujinshi
 Ore no Seishi wa Kimi Shidai | Hentai | Doujinshi
 Oshiete Ageru \~Kyonyuu Bijin Onee-san to Rouninsei no Boku no OO na Ohanashi Zenpen | Hentai | Doujinshi
 Oshiri-san no Shiriana Jii Kiroku | Hentai | Doujinshi
-Otaku Tomodachi to no Sex wa Saikou ni Kimochi Ii | Hentai | Doujinshi
 Rikujobu-chan | Hentai | Doujinshi
 Seijo Emilia -Akuma ni Miirareta Shoujo- | Hentai | Doujinshi
 Senpai, Kyou Tomatte mo Ii yo ne? | Hentai | Doujinshi
@@ -256,6 +262,7 @@ Summer Halation | Hentai | Doujinshi
 Teacher Teacher | Hentai | Doujinshi
 The Fall of the Morals Committee President | Hentai | Doujinshi
 Tomodachi no Mama ga Boku no Dekachin de Ikimakutta Hanashi | Hentai | Doujinshi
+Tomoshibi Hidekazu | Hentai | Doujinshi
 Tsutomesaki no Musume-san o Oishiku Itadaku Hon | Hentai | Doujinshi
 Tsuyoki na Tannin Kyoushi Otoshite Mita | Hentai | Doujinshi
 Umise Aoba wa Kimi dake no Mono ni Naritai | Hentai | Doujinshi
@@ -268,9 +275,6 @@ Monhan no Erohon | Hentai | Fanworks
 Ashi ga Suki Nano? | Hentai | Foot Fetish Focused Series
 Denki Anma no Mandagi-san | Hentai | Foot Fetish Focused Series
 Ijiwaruna Gyaru no Mure Ashi ni wa Sakaraenai | Hentai | Foot Fetish Focused Series
-Jay Naylor | Hentai | Furry
-Summer Encounter 'Y' | Hentai | Furry
-Yoma wa Shiranai | Hentai | Furry
 *Shin Kazokuhou de Musume ni Sareta Dokushin Otoko no Ohanashi* | Hentai | Genderbender
 Slime Pandemic ― Energy Drain de Slime ni Yaritai Houdai Sareru Hime Kishi Monogatari ― | Hentai | GOT Corporation
 Welcome to Tokoharu Apartments | Hentai | Gunma Kisaragi's Works
@@ -287,16 +291,15 @@ Risou no Imouto | Hentai | Incest & NBR
 Shishunki Massakari, Gisu Gisu Keimai no Icha Love Kozukuri Nikki. | Hentai | Incest & NBR
 Sister Breeding | Hentai | Incest & NBR
 Sunao ni Nareta Hi | Hentai | Incest & NBR
-Pretty Pridot | Hentai | Independent Animations
 *Oniku de CHU* | Hentai | Jouji Manabe's Works
 Jukujo Daisuki Naomi-san (40-sai) wa Ore no Sex-Friend | Hentai | Juna Juna Juice's Works
+*Akuma Hyakka \~Intou no Moushigo-tachi\~ Daiichimaku Siren* | Hentai | Jyoka's Works
 Erogenous Beauty Salon by Succubus Girls | Hentai | Kill Time Communication
 The Creepy Glasses Girl | Hentai | Korotsuke's Works
 The Time I Got Consoled By My Friend's Mother | Hentai | Korotsuke's Works
 Shino-sama wa Gorippuku | Hentai | Kyockcho's Works
 Sorako no Tabi | Hentai | Mahiro Ootsuka's Works
 Gentleman's Maid Sophie | Hentai | Maid Media
-Tsun tsun Maid wa Ero Ero desu | Hentai | Mary Jane
 JK×ONAKA | Hentai | mignon's Art
 ONAKA SUMMER | Hentai | mignon's Art
 *Ishu Renai* | Hentai | Mizone's Works
@@ -305,7 +308,6 @@ Naomi Kaede wa Majime de Sukebe | Hentai | Mizuryu Kei's Art
 Echidna-sama no Himatsubushi Dai Roku Soume | Hentai | Monster Girls
 Kuroageha no Uta | Hentai | Monster Girls
 Mon Café yori Ai o Komete | Hentai | Monster Girls
-Bust to Bust: Chottokurai Kusatteru no ga Umaindesu yo? | Hentai | MS Pictures
 Nikuyome: Takayanagi Ke no Hitobito | Hentai | MS Pictures
 Vampire (2011) | Hentai | MS Pictures
 Tome of Imps | Hentai | Newgrounds
@@ -319,13 +321,9 @@ Netorare Shuugaku Ryokou | Hentai | NTR
 NeuTRal Actor | Hentai | NTR
 Okaa-san Itadakimasu | Hentai | NTR
 Otonari No Hitozuma O Joushiki Kaihen Appli De Hame Houdai! | Hentai | NTR
-Yumemiru Otome | Hentai | NTR
 Yuusha-sama wa Houshuu ni Hitozuma wo go Kibou desu | Hentai | NTR
 M-Teacher Mochizuki-Sensei's Secret | Hentai | Ootomo Takuji's Works
 Unique Job 'Tanetsuke Oji-san' o Kakutoku shimashita | Hentai | pastime774's Art
-Delivery Chinko o Tanomitai Onee-san | Hentai | Pink Pineapple
-Magical Twilight | Hentai | Pink Pineapple
-Nishijima-san | Hentai | pixiv Media
 *Kinjo no Onnanoko* | Hentai | Poriuretan's Works
 Pornstars | Hentai | Real Life People
 GAME OF BITCHES | Hentai | Rei Kizuki's Works
@@ -360,8 +358,6 @@ Amai Aimai | Hentai | Wani Magazine
 Melting Snow | Hentai | Wani Magazine
 Saikai Tsuzuri | Hentai | Wani Magazine
 Mukuchi na Kanojo no Seikantai \~Koe wa Dasanai kedo Karada wa Shoujiki da ne, Zubunure da yo | Hentai | Webmanga
-Your Neighborhood Tentacle Shop | Hentai | Webmanga
-Nani no Torie mo Nai Heibon na Ore ga Bijin Futago Shimai wo Inochigake de Tasuketa Kekka, Jitsu wa Yandere Datta Futari wo Gachi Horesasete Shimatta Ken | Hifumi Shobo | Brave Novel
 Gimainara Honki ni Nattemo ii yone? | Hobby Japan | HJ Bunko
 Apple Paradise | Hobby Japan | Izumi Takemoto's Works
 *Ao Oni (2014)* | Horror Genre | Ao Oni Series
@@ -378,6 +374,7 @@ Kami no Kodomo | Horror Genre | Ohta Shuppan
 Sekai Oni | Horror Genre | Shogakukan
 Yajin | Horror Genre | Shogakukan
 Minasama ni wa Jinken ga Gozaimasen | Horror Genre | taskey
+*The Moon Woke Up* | Horror Genre | YouTube
 Kono Koi wa Fukami-kun no Plan ni wa Nai | Houbunsha | Manga Home
 Sleepy Barmaid | Houbunsha | Weekly Manga Times
 *Cybot Robotchi* | ICHI Corporation | Fall 1982 Anime
@@ -385,6 +382,7 @@ Daicon Opening Animations | Independent Animations | Gainax
 Poison Bugs | Independent Animations | Okegom
 The Sun's Curse | Independent Animations | Okegom
 Grey Haven | Indie Games | Action Role-Playing Games
+Thirsty Suitors | Indie Games | American Games
 RPG Shooter: Starwish | Indie Games | Browser Games
 Fortune Summoners | Indie Games | Carpe Fulgur LLC
 Disillusion | Indie Games | Dungeon Crawlers
@@ -400,7 +398,6 @@ Million Depth | Indie Games | Roguelike Games
 KILLER IN THE MIRROR | Indie Games | RPG Maker Games
 *Edge of Space* | Indie Games | Sandbox Games
 Whispers of Yashan | Indie Games | Side-scrolling Games
-DREAMWILD | Indie Games | Simulation Games
 Kitten Love Emulator | Indie Games | Simulation Games
 Your Friend Hana | Indie Games | Simulation Games
 Before Your Eyes | Indie Games | Skybound Entertainment
@@ -411,6 +408,7 @@ Illusive Domain | Indie Games | Soulslike
 *Winning Love by Daylight* | Indie Games | Visual Novels
 Chicken Police: Paint it RED! | Indie Games | Visual Novels
 Cryptid Crush | Indie Games | Visual Novels
+Damashite Sukutte Kyouso-sama! | Indie Games | Visual Novels
 Devil Two | Indie Games | Visual Novels
 Four Lights | Indie Games | Visual Novels
 Girlfailure Art Club | Indie Games | Visual Novels
@@ -420,13 +418,16 @@ Voices from the Sea | Indie Games | Visual Novels
 Last Labyrinth | Indie Games | VR Games
 The Bunny Graveyard | Indie Games | Western Indie Games
 EDEN (Ryuichi Kawatsu) | Isekai | AlphaPolis
+Boku no Nakama wa Isekai Saikyou Undead | Isekai | Discontinued Series
 Minikui Yuukaku no Ko | Isekai | GANMA!
+*TS Tensei shite Masaka no Sub Heroine ni.* | Isekai | Genderbender
 WcDonald's | Isekai | McDonald's Series
 *The Conqueror from a Dying Kingdom* | Isekai | Overlap Novels
 Eiyuu Kaitai | Isekai | Zexcs
 *Nanaka 6/17* | J.C.Staff | Weekly Shounen Champion
 *Ruchirukuoutsu no Taikan: Ou no Tanjou* | J-Novel Club | DreCom
 BLADE & BASTARD | J-Novel Club | Kagyu Kumo's Works
+A Wicked Lady's Guide to Accidentally Saving the Kingdom | J-Novel Club | Shufu to Seikatsusha
 *East of Eden* | John Steinbeck's Works | Elia Kazan's Works
 Rouge et Noir | Joseimuke | Audio Dramas
 Koneko Pancake | Kadokawa Corporation | ASCII Media Works
@@ -438,8 +439,6 @@ Samu Neko Azuki-san wa Sekai no Chuushin | Kadokawa Corporation | COMIC BRIDGE
 10-nenkan Tomodachi dato Omotteta Otokonoko ni Kokuhaku Sareru Ohanashi | Kadokawa Corporation | ComicWalker
 Nanji, Waga Kishi to Shite | Kadokawa Corporation | Dengeki Bunko
 Nokori Ichinichi de Hametsu Flag Zenbu Heshiorimasu: Zamaa RTA Kiroku 24Hr | Kadokawa Corporation | FLOS COMIC
-Osananajimi no Shimai ga Ore no Toriai wo Shite Kuru Ken. | Kadokawa Corporation | Fujimi Fantasia Bunko
-Idol Yameru kedo Kekkon Shite Kuremasu ka!? | Kadokawa Corporation | Fujimi Shobo
 *Guilty Gear Begin* | Kadokawa Corporation | Guilty Gear Series
 Koisuru Futari wa Kiba o Kakusu: Gap ga Arisugiru Couple no Hanashi | Kadokawa Corporation | Kadokawa Shoten
 Shinakoi | Kadokawa Corporation | Kadokawa Shoten
@@ -447,8 +446,6 @@ Shiyoko to Issho | Kadokawa Corporation | Kadokawa Shoten
 Futoukou no Nichijou | Kadokawa Corporation | Media Factory
 Ningen ni Koisuru Shinigami-chan | Kadokawa Corporation | Media Factory
 Trump Musume no Susume | Kadokawa Corporation | Media Factory
-Junjou Gyaru wa Kanojo Janai no Ni | Kadokawa Corporation | Sneaker Bunko
-Nemuro-kun wa Kao ga Ii! | Kadokawa Corporation | Young Ace UP
 *Filing for Love* | K-Drama | Office Work Media
 *B-Daman Crossfire* | Kids' Anime | B-Daman
 *B-Daman Fireblast* | Kids' Anime | B-Daman
@@ -476,7 +473,6 @@ Sekai de Ichiban Itaranu Koi | Kodansha | Bessatsu Friend
 Aka no Grimoire | Kodansha | Bessatsu Shounen Magazine
 Boku no Kanojo wa Saikou desu | Kodansha | Bessatsu Shounen Magazine
 Craters Thinks | Kodansha | Bessatsu Shounen Magazine
-Hiiragi-san Chi no Kyuuketsu Jijou | Kodansha | Bessatsu Shounen Magazine
 Juujika no Rokunin | Kodansha | Bessatsu Shounen Magazine
 Kimi ga Shinu Natsu ni | Kodansha | Bessatsu Shounen Magazine
 Konya wa Tsuki ga Kirei desu ga, Toriaezu Shine | Kodansha | Bessatsu Shounen Magazine
@@ -495,6 +491,7 @@ Asper Kanojo | Kodansha | Comic Days
 Hey boy! Let's take a break. | Kodansha | Comic Days
 Katabami to Ougon | Kodansha | Comic Days
 Kawaii no wa Ore de aru | Kodansha | Comic Days
+Kimi wa Ore no Yasashikunai Haru | Kodansha | Comic Days
 Musume no Tomodachi | Kodansha | Comic Days
 R15+ Ja Dame Desuka? | Kodansha | Comic Days
 Snow & Ink | Kodansha | Comic Days
@@ -525,6 +522,7 @@ Tomodachi to Shite Daisuki | Kodansha | Ecchi
 Watanuki-san ni wa Boku ga Tarinai | Kodansha | Ema Tōyama's Works
 Miageru to Kimi wa | Kodansha | Evening
 Sousei no Taiga | Kodansha | Evening
+*Boku dake ga Shitterun daze* | Kodansha | good! Afternoon
 Billionaire Girl | Kodansha | good! Afternoon
 Dungeon Elf - Dungeon ni Takarabako ga Aru no wa Atarimae desu ka? | Kodansha | good! Afternoon
 Enban Maze | Kodansha | good! Afternoon
@@ -548,6 +546,7 @@ Hoshizora no Shita, Kimi no Koe dake wo Dakishimeru | Kodansha | Kodansha Lanove
 Hitman (Seo Kouji) | Kodansha | Kouji Seo's Works
 Is Love the Answer? | Kodansha | LGBT+ Themes
 *The Wolf at Memory's End* | Kodansha | Magazine Pocket
+Hanazono-sanchi no FUTAGO-chan | Kodansha | Magazine Pocket
 K-9: Keishichou Kouanbu Kouan Dai 9-ka Inou Taisakugakari | Kodansha | Magazine Pocket
 Kito the Night Bell | Kodansha | Magazine Pocket
 Namaiki Asahi-chan wo Wakarasetai | Kodansha | Magazine Pocket
@@ -568,7 +567,6 @@ Kyou mo Beranda de | Kodansha | Morning
 Livingstone | Kodansha | Morning
 Mado kara Madoka-chan | Kodansha | Morning
 Teseusu no Fune | Kodansha | Morning
-Yotaka Futatabi | Kodansha | Morning
 *Meaheim* | Kodansha | Morning Two
 Kaoru Watashi ni Kiss wo shite. | Kodansha | Nakayoshi
 Senpai! Imakara Kokurimasu! | Kodansha | Nakayoshi
@@ -636,8 +634,7 @@ Lost in Blue | KONAMI | Nintendo DS
 FAREIDOLIA | Korean Games | NEXON
 *Bad Boys for Life* | Law Enforcement Media | Bad Boys Series
 *Virtual Hero VR* | Licensed Games | VR Games
-Jersey-chan | LINE Corporation | LINE Stickers
-Savior of Divine Blood | LINE Corporation | Webmanga
+Jersey-chan | Line Corporation | LINE Stickers
 *The Two-Body Problem* | Literature | Ali Hazelwood's Works
 Yuusha Seisen Baan Gaan | Literature | Brave Series
 *Super-Frog Saves Tokyo* | Literature | Haruki Murakami's Works
@@ -646,6 +643,7 @@ Squirrel and Hedgehog | Literature | Miscellaneous Eastern
 *Be Melodramatic* | Live-Action | K-Drama
 *Brewing Love* | Live-Action | K-Drama
 *I Just Haven't Done My Best Yet* | Live-Action | K-Drama
+*It's You, Out of the Blue* | Live-Action | K-Drama
 *PENG* | Live-Action | K-Drama
 *Second Shot at Love* | Live-Action | K-Drama
 *Stealer: The Treasure Keeper* | Live-Action | K-Drama
@@ -661,7 +659,9 @@ Ultraman Arc | Live-Action | Ultraman Universe
 Ultraman Ginga | Live-Action | Ultraman Universe
 Aoi Bungaku | Madhouse | Fall 2009 Anime
 Jubei-chan: The Ninja Girl | Madhouse | Spring 1999 Anime
+Chichikogusa | Mag Garden | Comic Garden
 Colori Colore Creare | Mag Garden | MAGCOMI
+Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi | Magic Capsule | Monster Strike Series
 Dream Hunter Rem | Mahou Shoujo | Fall 1985 Anime
 *Magical Girl Rion-chan* | Mahou Shoujo | Sanrio
 Mahou Shoujo Misoji | Mahou Shoujo | Shounen Gahousha
@@ -670,6 +670,7 @@ Shan He Ren Jian | Manhua | Doujinshi
 A Record of a Mortal's Journey to Immortality | Manhua | Qidian
 Vagrant Soldier Ares | Manhwa | BB Comics
 Nephilim John | Manhwa | Daiwon
+*Hello Jadoo* | Manhwa | Drama Genre
 Song of the Doll | Manhwa | Haksan
 Comic MapleStory Offline RPG | Manhwa | MapleStory Series
 Freak | Manhwa | Yen Press
@@ -685,14 +686,12 @@ Sumikko Gurashi | Mascots | San-X
 Mameshiba | Mascots | Shufu to Seikatsusha
 TOWERanime | Mascots | Suzuhito Yasuda's Art
 Sergestid Shrimp In Tungkang | Mascots | Taiwanese Media
-*World Tamagotchi Tour* | Mascots | Tamagotchi Series
 Akihabara Beer Fair | Mascots | Touhou Project Universe
 Assemble Insert | Mecha | Fall 1989 Anime
 Machine Robo: Revenge of Chronos | Mecha | Production Reed
 Internet Cats | Memes | Cat Media
 Splat Tim | Memes | Fanworks
 Nijiura Maids | Memes | Maid Media
-Tensei shitara Slime Datta Ken: Mamono no Kuni no Arukikata | Micro Magazine | Tensei shitara Slime Datta Ken Series
 Waga Na wa Nero | Military Media | Drama Genre
 Groundless - Sekigan no Sogekihei | Military Media | Futabasha
 Shin-Combat Choro-Q | Military Media | PlayStation 2
@@ -700,12 +699,10 @@ Shin-Combat Choro-Q | Military Media | PlayStation 2
 TekiKare - Boyfriend or Foe? | Mobile Games | Boys' Love
 *Beat the Boss* | Mobile Games | Canadian Media
 *Rodeo Stampede* | Mobile Games | Chinese Games
-My Turn: Infinite Magic Duel | Mobile Games | Chinese Games
 Delicious | Mobile Games | Cooking Genre
 Charlie, The Steak | Mobile Games | Czech Media
 Sky Village: Trail of Spells | Mobile Games | Education
 *Talking Carl* | Mobile Games | French Media
-Albus Paths | Mobile Games | Gacha Games
 Fantasy War Tactics | Mobile Games | Gacha Games
 Megami Rakuen: Goddess Paradise | Mobile Games | Gacha Games
 *Goosebumps HorrorTown* | Mobile Games | Goosebumps Series
@@ -717,7 +714,6 @@ Soul Knight | Mobile Games | Roguelike Games
 Diner City | Mobile Games | Simulation Games
 DragonVale | Mobile Games | Simulation Games
 Pocket Girl \~Hunting The Devil\~ | Mobile Games | Simulation Games
-Eve Project | Mobile Games | STUDIO WASABI
 Growtopia | Mobile Games | Ubisoft
 *Requiem of Hell* | Multiplayer Games | N-Gage
 *Pretzel Pete* | Multiplayer Games | PvP Games
@@ -739,8 +735,9 @@ Musubaru Yakeato | Nihon Bungeisha | Shiori Amase's Works
 Sasuke | Ninja Media | 1960's Anime
 Shinobi SS | Ninja Media | One-shots
 Sekine-kun no Koi | Ohta Shuppan | Manga Erotics F
+Shino-chan wa Jibun no Namae ga Ienai | Ohta Shuppan | Shuuzou Oshimi's Works
+Sunahama | Okegom | Artworks
 *Aioi Wakaba to ita Hitotsuki ni tsuite* | One-shots | Akane Ogata's Works
-Ode to Kirihito | Osamu Tezuka's Works | Big Comic
 Orc no Shuhai ni Shukufuku wo | OVERLAP | Comic Gardo
 Akogare no Bijin Seitokaichou ni Oshaberi Inko ga Katte ni Kokuhaku Shita Kedo, Kaichou no Kimochi mo Inko ga Bakuro Shiyagatta | OVERLAP | Overlap Bunko
 Fuyuu Gakuen no Alice & Shirley | OVERLAP | Overlap Bunko
@@ -750,10 +747,11 @@ Kawaii Kanojo-chan | pixiv Media | Semimaru's Works
 Cheetahmen | Platformer Games | Nintendo Entertainment System
 *Strawberry Magic* | Point-and-click Adventure Games | DOS
 Broken Sword: The Shadow of the Templars | Point-and-click Adventure Games | DOS
+*Pokémon Evolutions* | Pokémon | Pokémon Anime
+*Pokémon Generations* | Pokémon | Pokémon Anime
 Green Mechanic | Post Apocalyptic Genre | Ki-oon
 *Crisis on the Planet of the Apes VR* | Primate Media | Planet of the Apes Series
 *Dawn of the Planet of the Apes (Comic)* | Primate Media | Planet of the Apes Series
-*Tokyo Marble Chocolate* | Production I.G | Anime OVAs
 Granny's Garden | Puzzle Games | Education
 MIT Mystery Hunt | Puzzle Games | Education
 Flappy | Puzzle Games | PC-88
@@ -768,8 +766,6 @@ Rokudenashi | Real Life People | Musicians
 Soutaiseiriron | Real Life People | Musicians
 Political & Historical Figures | Real Life People | Politics
 Emiru | Real Life People | Twitch
-*Love n War: Warlord by Chance* | Reborn Entertainment | Love n War Franchise
-*Ore Satsujin Jiken!?* | Ribon | Body Swap
 *Greenmantle* | Richard Hannay Series | John Buchan's Works
 *Mr Standfast* | Richard Hannay Series | John Buchan's Works
 *The Island of Sheep* | Richard Hannay Series | John Buchan's Works
@@ -799,7 +795,6 @@ Change the World: Kyou kara Satsujinki | Shinchosha | Comic@Bunch
 Choujuu Gitan | Shinchosha | Comic@Bunch
 Gunka no Baltzar | Shinchosha | Comic@Bunch
 Kanojo wo Mamoru 51 no Houhou | Shinchosha | Comic@Bunch
-Deep Sea Aquarium Magmell | Shinchosha | Kurage Bunch
 Nejikemono | Shinchosha | Kurage Bunch
 Rojica to Rakkasei | Shinchosha | Kurage Bunch
 *Twink☆Twink* | Shinshokan | Wings
@@ -866,10 +861,10 @@ Wombs | Shogakukan | Monthly Ikki
 Yomawari Sensei | Shogakukan | Monthly Ikki
 Koi wa Tsuzuku yo Doko Made mo | Shogakukan | Petit Comic
 I am Sherlock | Shogakukan | Sherlock Holmes and Pastiches
+*Haou Airen* | Shogakukan | Sho-Comi
 *Miseinen dakedo Kodomo ja Nai* | Shogakukan | Sho-Comi
 Hachimitsu ni Hatsukoi | Shogakukan | Sho-Comi
 Honey Come Honey | Shogakukan | Sho-Comi
-Moe Kare!! | Shogakukan | Sho-Comi
 True Love | Shogakukan | Sho-Comi
 Watashi no Gochisou wa, Kimi | Shogakukan | Sho-Comi
 Pandemonium: Majutsushi no Mura | Shogakukan | Shou Shibamoto's Works
@@ -888,6 +883,7 @@ Madara Moyou no Yoi | Shogakukan | Ura Sunday
 Pan wo Nameru na! | Shogakukan | Ura Sunday
 Rairairai | Shogakukan | Ura Sunday
 Silver Wolf, Blood, Bone | Shogakukan | Ura Sunday
+*Ayase-san wo Warawasetai* | Shogakukan | Weekly Shounen Sunday
 *Shibuya Near Family* | Shogakukan | Weekly Shounen Sunday
 Area D | Shogakukan | Weekly Shounen Sunday
 Bestiarius | Shogakukan | Weekly Shounen Sunday
@@ -914,15 +910,14 @@ Yancha Gal no Anjou-san | Shounen Gahousha | Young King
 World Embryo | Shounen Gahousha | Young King OURs
 Jigoku Kawaii ENMA-chan | Shounen Gahousha | Young King OURS GH
 Season of Alabaster | Shounen Gahousha | Young King OURS GH
-*Kanojo wa Mizumizushii* | Shounen Jump+ | One-shots
 Ashita no Ousama | Shueisha | Acting Media
 *Kami ni Koi Nado Hayasugiru* | Shueisha | Bessatsu Margaret
 360° Material | Shueisha | Bessatsu Margaret
 Haibara-kun wa Gokigen Naname | Shueisha | Bessatsu Margaret
 Hana to Rakurai | Shueisha | Bessatsu Margaret
 Hoshi to Kuzu: Don't Worry Be Happy | Shueisha | Bessatsu Margaret
-Ima, Koi wo Shite Imasu | Shueisha | Bessatsu Margaret
 Kimi ni Todoke Special \~Soulmate\~ | Shueisha | Bessatsu Margaret
+Kiyoku, Yamashiku, Modokashiku. | Shueisha | Bessatsu Margaret
 Machida-kun no Sekai | Shueisha | Bessatsu Margaret
 ReRe Hello | Shueisha | Bessatsu Margaret
 Tenshi Dattara, Yokatta | Shueisha | Bessatsu Margaret
@@ -930,7 +925,6 @@ Dakishimete Tsuide ni Kiss Mo | Shueisha | Cocohana
 Omukae Shibuya-kun | Shueisha | Cocohana
 Gendai Mahou wo Buchikowasu Atashi Dake no Mahou | Shueisha | Dash X
 Kanojo wa Mado Kara Yattekuru. Isekai no Owari wa, Hatsukoi no Tsuzuki. | Shueisha | Dash X
-Kasshoku Musume no Latina-san ni Ore no Karada ga Nerawarete iru | Shueisha | Dash X
 Alien Headbutt | Shueisha | Discontinued Series
 Boy Skirt | Shueisha | Ecchi
 Kine-san no 1-ri de Cinema | Shueisha | Hakusensha
@@ -948,11 +942,12 @@ Kono Kyoushi, Zettai Wazato | Shueisha | Margaret
 Miniamaru Kareshi | Shueisha | Margaret
 Pink to Habanero | Shueisha | Margaret
 Usotsuki Lily | Shueisha | Margaret
+*Osanpo no Jikan* | Shueisha | Ribon
 Nekota no Kotoga Kininatte Shikatanai. | Shueisha | Ribon
 Ohana Moyou no One-Piece | Shueisha | Ribon
 *Boku to Umi Kanojo* | Shueisha | Shounen Jump+
 *Evangeline wa Kutsu wo Haku* | Shueisha | Shounen Jump+
-*Finding the Invisible Star* | Shueisha | Shounen Jump+
+*Evershifting Girlfriends* | Shueisha | Shounen Jump+
 *Gaming Ojou-sama* | Shueisha | Shounen Jump+
 *Love is Overkill* | Shueisha | Shounen Jump+
 *The Princess Is Dead!* | Shueisha | Shounen Jump+
@@ -962,11 +957,9 @@ Money Forest | Shueisha | Shounen Jump+
 Saneka no Yomeiri | Shueisha | Shounen Jump+
 The Urban Legend Files | Shueisha | Shounen Jump+
 War of the Adults | Shueisha | Shounen Jump+
+*Takami no Takami-san* | Shueisha | Tonari no Young Jump
 She Is Beautiful | Shueisha | Tonari no Young Jump
 Yuusha Izoku | Shueisha | Tonari no Young Jump
-Baby Shachuhackers | Shueisha | Ultra Jump
-*Otoko Ippiki Gaki Daishou* | Shueisha | Weekly Shounen Jump
-Someone Hertz | Shueisha | Weekly Shounen Jump
 *The Ura Files* | Shun Numa's Works | Yuushin Kuroki's Works
 Work at a Pizza Place | Simulation Games | Roblox Games
 Dragon Gal | SNK | Pachinko Games
@@ -1008,7 +1001,6 @@ Lost and Found Co. | Thai Media | Hidden Object Games
 Angel Book | Thai Media | Read Comics Publishing
 Idol Secret: Sweet Pop | Thai Media | Read Comics Publishing
 Twinkle Tales | Thai Media | Read Comics Publishing
-*Mirai/Coffee: Kanojo no Koi.* | Time Travel Media | GA Bunko
 *Ouke no Monshou* | Time Travel Media | Princess
 Space Bug | TMS Entertainment | Bug Media
 *Is Lupin Still Burning?* | TMS Entertainment | Lupin III Series
@@ -1037,26 +1029,27 @@ Turning Girls | Trigger | CoMix Wave Films
 Anomalous City | Turn-Based Role-Playing Games | Indie Games
 Aveyond: Rhen's Quest | Turn-Based Role-Playing Games | Indie Games
 Boushi Sekai: A Little World | Turn-Based Role-Playing Games | Indie Games
+ORKASTLE | Turn-Based Role-Playing Games | Indie Games
 OTHER: Her Loving Embrace | Turn-Based Role-Playing Games | Indie Games
 Runa | Turn-Based Role-Playing Games | Indie Games
 Small Saga | Turn-Based Role-Playing Games | Indie Games
 Sora Kara Koboreta Yoru no Mamono | Turn-Based Role-Playing Games | Indie Games
 Lost Property Control Organization | Twitter Media | Artworks
 Zaiyuki | Twitter Media | Yusuke Murata's Art
-Notes. | TYPE-MOON | Kinoko Nasu's Works
 Hana Himeru Kimi no Meteor | Vampire Media | Comic Polaris
 Persephonia | Vampire Media | GANMA!
-Vought Rising | VCU | The Boys Series
+*Grenimal no Shokeinin* | Vampire Media | Leed
 The Epic of Zektbach | Virtual Music | BEMANI
 M Gakuen | Virtual Music | HoneyWorks
 IDOL∞INFINITY | Virtual Music | Idols
 Maoer Entertainment | Virtual Music | Idols
 Uramite! | Virtual Music | Idols
-VS AMBIVALENZ | Virtual Music | Idols
 Microphone Soul Spinners: Kotodama Shoujo | Virtual Music | Suzuhito Yasuda's Art
 Leia | Virtual Music | Voice Synthesizer Song Series
 The Fantastic Garden | Virtual Music | Voice Synthesizer Song Series
 *ACE Studio* | Virtual Music | Voice Synthesizers
+*VOICEPEAK* | Virtual Music | Voice Synthesizers
+A.I.VOICE | Virtual Music | Voice Synthesizers
 Alter/Ego | Virtual Music | Voice Synthesizers
 CeVIO | Virtual Music | Voice Synthesizers
 MAIDLOID | Virtual Music | Voice Synthesizers
@@ -1076,45 +1069,27 @@ FORTUNE×WORLD \~Bokura ga Game o Tsukuru Riyuu\~ | Visual Novels | GLOVETY
 Decollate Decoration | Visual Novels | KEMCO
 *Shinkyoku Soukai Polyphonica: Memories White* | Visual Novels | Kinetic Novels
 *Mikagura Shoujo Tanteidan* | Visual Novels | PlayStation 1
+*Fuyuuku* | Visual Novels | Tsukiko Kashiwagi's Art
 Sayagatari | Visual Novels | VISUAL ARTS
 *Champion of the Rose* | VIZ | Filipino Media
-*Graykeith: Translator Daemonica* | VIZ | Weekly Shounen Jump
 *PinocchioP* | Voice Synthesizer Song Series | PinocchioP's Works
 Mokuri Project | VR Games | Akihito Tsukushi's Works
 Blood Warlock: Succubus Partner in the Apocalypse | Web Novels | Discontinued Series
 Sansheng, Wangchuan Wu Shang | Web Novels | jjwxc
-How to Survive as the Academy's Villain | Web Novels | KakaoPage
 The World Online | Web Novels | MMORPG Media
+I Unknowingly Rejected My Favorite | Web Novels | Novelpia
 Uketsukejou ni Kokuhaku Shitakute Guild ni Kayoitsumetara Eiyuu ni Natteta | Web Novels | pixiv Media
 The Distortion Detective | Web Novels | ProjectMoon
+Black Badger | Web Novels | RidiBooks
 Apotheosis of a Demon | Web Novels | Syosetsuka ni Narou
 Kami to Yobare, Maou to Yobarete mo | Web Novels | Syosetsuka ni Narou
 *TS Tensei Shita Watashi ga Shozoku Suru VTuber Jimujo no Liver wo Zenin Ochiru to Shi ni Iku Hanashi* | Web Novels | VTuber Media
 Haru no Yuki | Webcomics | Comico
 *White Stone Inn* | Webcomics | Furry
+*Mac Hall* | Webcomics | Hiveworks Comics
 Apple to Orange | Webcomics | Indonesian Media
 *Klonoa: Dream Traveller of Noctis Sol* | Webcomics | Klonoa
-Dark Castle | Webcomics | LINE Corporation
-Everything but your Life | Webcomics | LINE Corporation
-Four Quarters | Webcomics | LINE Corporation
-Hello Baby | Webcomics | LINE Corporation
-Hykings | Webcomics | LINE Corporation
-Lady in Red | Webcomics | LINE Corporation
-Lucid | Webcomics | LINE Corporation
-My Dear Cold-Blooded King | Webcomics | LINE Corporation
-Oh, Prince'ss' | Webcomics | LINE Corporation
-Ouroboros: Anomalous Calamity | Webcomics | LINE Corporation
-Re: Trailer Trash | Webcomics | LINE Corporation
-Swolemates | Webcomics | LINE Corporation
-The Blind Prince | Webcomics | LINE Corporation
-The World Where I Belong | Webcomics | LINE Corporation
-Tonton Friends | Webcomics | LINE Corporation
-Tori and Sam | Webcomics | LINE Corporation
-Unlovable Replacement | Webcomics | LINE Corporation
-War After Redemption | Webcomics | LINE Corporation
-We Are 101 | Webcomics | LINE Corporation
-When Jasy Whistles | Webcomics | LINE Corporation
-Winged | Webcomics | LINE Corporation
+*Broodhollow* | Webcomics | Kris Straub's Works
 Askr Yggdrasil's Wood | Webcomics | Manhua
 Despite Coming From the Abyss, I Will Save Humanity | Webcomics | Manhua
 Devil's Love | Webcomics | Manhua
@@ -1131,11 +1106,31 @@ Sonyeojaepan | Webcomics | Manhwa
 Teto X Egen | Webcomics | Manhwa
 Opanchu Usagi | Webcomics | Mascots
 How to be a Mind Reaver | Webcomics | Taiwanese Media
-Victim Gate of Spirits | Webcomics | Tapas
 Angel Tears | Webcomics | Twitter Media
 Little Nuns | Webcomics | Twitter Media
 My New Girlfriend Isn't Human? | Webcomics | Twitter Media
 Bad Luck | Webcomics | Vietnamese Media
+*Mint-Chan in Colorland* | Webcomics | WEBTOON
+Dark Castle | Webcomics | WEBTOON
+Everything but your Life | Webcomics | WEBTOON
+Four Quarters | Webcomics | WEBTOON
+Hykings | Webcomics | WEBTOON
+Lady in Red | Webcomics | WEBTOON
+Lucid | Webcomics | WEBTOON
+My Dear Cold-Blooded King | Webcomics | WEBTOON
+Oh, Prince'ss' | Webcomics | WEBTOON
+Ouroboros: Anomalous Calamity | Webcomics | WEBTOON
+Re: Trailer Trash | Webcomics | WEBTOON
+Swolemates | Webcomics | WEBTOON
+The Blind Prince | Webcomics | WEBTOON
+The World Where I Belong | Webcomics | WEBTOON
+Tonton Friends | Webcomics | WEBTOON
+Tori and Sam | Webcomics | WEBTOON
+Unlovable Replacement | Webcomics | WEBTOON
+War After Redemption | Webcomics | WEBTOON
+We Are 101 | Webcomics | WEBTOON
+When Jasy Whistles | Webcomics | WEBTOON
+Winged | Webcomics | WEBTOON
 Fox-Masked Guardian Spirit | Webmanga | AidaIro's Works
 Iinchou desu ga Furyou ni Naru Hodo Koishitemasu! | Webmanga | Comic Meteor
 Kagitsuki Terrarium | Webmanga | Comic Meteor
@@ -1228,6 +1223,7 @@ The Christmas Tree | Western Toggle | Christmas Media
 Battle Chasers | Western Toggle | Comics
 Body Bags | Western Toggle | Comics
 BoneQuest | Western Toggle | Comics
+Bounce Back | Western Toggle | Comics
 Dance Gavin Dance - Robot's Tale | Western Toggle | Comics
 Diesel | Western Toggle | Comics
 Genie | Western Toggle | Comics
@@ -1255,6 +1251,7 @@ Onyx Equinox | Western Toggle | Crunchyroll Originals
 *Curious George: Royal Monkey* | Western Toggle | Curious George Series
 Little Mole | Western Toggle | Czech Media
 O loupežníku Rumcajsovi | Western Toggle | Czech Media
+*ScagJPT* | Western Toggle | Desktop Companions
 Beverly Hills Teens | Western Toggle | DiC
 Dan Vs. | Western Toggle | Discovery Family
 The Tearing Veil | Western Toggle | Dungeons & Dragons Genre
@@ -1288,15 +1285,16 @@ Bibi Blocksberg | Western Toggle | German Media
 Hokey Wolf | Western Toggle | Hanna-Barbera
 *Doppelganger Zero* | Western Toggle | Hentai
 Forgotten Lands | Western Toggle | Hentai
+*Bunderkin* | Western Toggle | Independent Animations
+*Dream Along With Me* | Western Toggle | Independent Animations
 Lars and the Real Girl | Western Toggle | Independent Films
 *La Linea* | Western Toggle | Italian Media
 Adrian | Western Toggle | Italian Media
 Huntik: Secrets & Seekers | Western Toggle | Italian Media
 Supermental | Western Toggle | Khonjin's Works
-Level 1 Housewife | Western Toggle | LINE Corporation
-River St. | Western Toggle | LINE Corporation
 *A Confederacy Of Dunces* | Western Toggle | Literature
 *Do Androids Dream of Electric Sheep?* | Western Toggle | Literature
+*Dragon Prince Trilogy* | Western Toggle | Literature
 *Ford of H.M.S. Vigilant: A Tale of the Chusan Archipelago* | Western Toggle | Literature
 *Hatchet (Book)* | Western Toggle | Literature
 *Incarnations of Immortality* | Western Toggle | Literature
@@ -1357,7 +1355,6 @@ The Gilded Wolves | Western Toggle | Literature
 The Kingkiller Chronicle | Western Toggle | Literature
 The Locked Tomb | Western Toggle | Literature
 The Lunar Chronicles | Western Toggle | Literature
-The Murderbot Diaries | Western Toggle | Literature
 The Nevernight Chronicle | Western Toggle | Literature
 The Poppy War | Western Toggle | Literature
 The Powerless Trilogy | Western Toggle | Literature
@@ -1373,6 +1370,7 @@ Sigmund and the Sea Monsters | Western Toggle | Live-Action
 Sliders | Western Toggle | Live-Action
 The FP | Western Toggle | Live-Action
 Tyler Perry's Madea's Tough Love | Western Toggle | Live-Action
+*KOZO* | Western Toggle | Mascots
 Cap'n Crunch | Western Toggle | Mascots
 Disrespectoids | Western Toggle | Mascots
 Get a Mac | Western Toggle | Mascots
@@ -1389,7 +1387,6 @@ Do the Evolution | Western Toggle | Music Videos
 Reboot me | Western Toggle | Music Videos
 *USA for Africa* | Western Toggle | Musicians
 God, the Devil and Bob | Western Toggle | NBC
-Mr. Magoo | Western Toggle | NBCUniversal
 Dogs in Space | Western Toggle | Netflix Originals
 Arfenhouse | Western Toggle | Newgrounds
 Wylde Pak | Western Toggle | Nickelodeon
@@ -1424,6 +1421,7 @@ Manglors | Western Toggle | Toys
 Playmobil: The Movie | Western Toggle | Toys
 Spaced Out Design | Western Toggle | Toys
 The Warrior Beasts | Western Toggle | Toys
+*Typh* | Western Toggle | Twitter Media
 Dear Dracula | Western Toggle | Vampire Media
 Voltron: Defender of the Universe | Western Toggle | Voltron
 Worth the Candle | Western Toggle | Web Novels
@@ -1468,6 +1466,8 @@ Top Tier | Western Toggle | Webcomics
 Tubby Nugget | Western Toggle | Webcomics
 White Noise | Western Toggle | Webcomics
 Witch Sanctuary | Western Toggle | Webcomics
+Level 1 Housewife | Western Toggle | WEBTOON
+River St. | Western Toggle | WEBTOON
 *The Adventures of the Galaxy Rangers* | Western Toggle | Western Genre
 Alpha Betas | Western Toggle | YouTube
 Alphabet Lore | Western Toggle | YouTube
@@ -1486,7 +1486,6 @@ Nerima Daikon Brothers | Winter 2006 Anime | Studio Hibari
 *Sakuna Chronicles: Kokorowa and the Gears of Creation* | XSEED Games | Sakuna Series
 *Jitenshaya-san no Takahashi-kun* | Yen Press | Leed
 *Yo-kai Medallium* | Yōkai | Yo-kai Watch Series
-*Bukimi no Tani-kun* | Young Ace UP | Ui Kashima's Works
 *KAGEHIME* | Young King OURs | Rururu Kondoh's Works
 Badanamu | YouTube | Education
 Bugbo | YouTube | Education
@@ -1508,9 +1507,7 @@ Pat a Pat Como | YouTube | South Korean Animation
 No.XXXX? | YouTube | Virtual Music
 Kouya no Nagazamurai | YouTube | Virtual YouTubers
 *Goukon de Deatta Onnanoko to Ii Kanji ni Naru Yuri* | Yuri | Chisako's Works
-*Snow Thaw & Love Letter* | Yuri | ComicWalker
 *Shigoto no Ato wa Dakishimete* | Yuri | East Press
-*Hitohada Communication* | Yuri | Enterbrain
 *Inu mo Arukeba Hime ni Ataru* | Yuri | Fumi Kanno's Works
 *Tsun Hime-sama to Dame Ouji-chan* | Yuri | GANMA!
 *Hasshaku-sama to Koropokkuru* | Yuri | GOT Corporation
