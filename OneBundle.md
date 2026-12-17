@@ -6,14 +6,13 @@ General ($disableblock) bundles (eg: Anime, Manga...) are excluded when counting
 For a list of series only attached to general bundles, go to the bottom of the SuperSubGeneral file.
 A similar list for series with two bundles is now available (see TwoBundle)
 
-TOTAL SERIES: 361 --> ***391***
+TOTAL SERIES: 391 --> ***377***
 
 ### Series (with Bundle Attached) \#\#\#\#\#\#\#\#\#
 
 Series | Bundle
 ------ | ------
 *Millennium* | 20th Century Fox Television
-Kamiarizuki no Kodomo | 2D Animated Movies
 Ongaku | 2D Animated Movies
 *Summer Days with Coo* | 2D Animated Movies
 Nailoong | 3D CGI Animated Shows
@@ -29,11 +28,13 @@ KMMM-CHAN! | Artworks
 Luminocity | Artworks
 NEKO★PUNCH | Artworks
 PALINGENESIS | Artworks
+*Yandere no Onna no ko ni Shinu hodo Aisarete Nemurenai* | Audio Dramas
 *Galaxic Baseball League* | Baseball
 *Hana Tokidoki Kuma* | Boys' Love
 *Maou-sama wa Yuusha no Ken de Midaretai* | Boys' Love
 *Soredemo Kimi to Koi ga Shitai!* | Boys' Love
 Usotsuki to Hatsukoi | Boys' Love
+*SKINZ & K!NDY* | Bridge Enter
 *Bartender: The Celebs Mix* | Browser Games
 *Hard Core Logo* | Bruce McDonald's Works
 *Hard Core Logo 2* | Bruce McDonald's Works
@@ -63,14 +64,15 @@ Venus Wars | Dark Horse Comics
 *Sharktopus* | Declan O'Brien's Works
 *Desktop Mate* | Desktop Companions
 Your Mother | Desktop Companions
-*Detective Conan: Crossroad in the Ancient Capital* | Detective Conan Series
 *The Ernie Game* | Don Owen's Works
 *Heartaches* | Donald Shebib's Works
 *Doodle Farm* | Doodle God Series
 *Kageyama-kun no Anyaku × Seishun Direction* | Drama Genre
 Split Lover | Earth Star Entertainment
+The Forgotten Curse Knight | Earth Star Entertainment
 Dampier no Oishii Bouken | East Press
 Samenai Machi no Kissaten | East Press
+*33-sai Dokushin Onna Kishi Taichou.* | Ecchi
 Bukkira-Jo | Ecchi
 *Fudajo! - Otome Shoukan Datsui Taisen* | Ecchi
 Oh! Komarino!! | Ecchi
@@ -83,16 +85,11 @@ Manga Bible | Education
 *Evil Bong High-5!* | Evil Bong Series
 *Gingerdead Man vs. Evil Bong* | Evil Bong Series
 Debu to Love to Ayamachi to! | Fall 2025 Anime
-*The Devil Wears Prada 2* | Fashion Media
 *Tomb Raider: Legacy of Atlantis* | Flying Wild Hog
-Semete, Ano Yuki no You ni | Fujimaru's Works
-*Class no Gal ga, Nazeka Ore no Gimai to Nakayoku Natta.* | Fujimi Fantasia Bunko
-*Monban Shoujo to Amayadori no Nichijou* | Fujimi Shobo
 *A Boar Owner Falls Under Hypnosis?* | Furry
 *A Place to Belong* | Furry
 *Dragon Sized!* | Furry
 *My Roommate is a Straight Man* | Furry
-*Overseas Sex Study* | Furry
 Lolicon Saga | Futabasha
 Yakedo Shoujo | Futabasha
 *Painter Momopie* | Game Boy
@@ -109,9 +106,11 @@ Shake-chan | Gijinka
 *Rise of the Warrior* | God of War Series
 *Mobile Suit Variation* | Gundam
 *SD Gundam Gaiden* | Gundam
+*The Kingdom of the Dragon of Fire* | Hakusensha
 *Chase a Rainbow* | Harlequin Enterprises
 *Hello Neighbor: Welcome to Ravenbrook* | Hello Neighbor Series
-*Aigan Tenshi Cheery Pink* | Hentai
+*Kanente-san to Onawa-kun* | Hentai
+*Shimai no Rakuen～Ore no Koto ga Daisuki Sugiru Bakunyuu Shimai to Dosukebe Kindan Dousei Seikatsu♥～* | Hentai
 Suki na Ko no Onee-san | Hentai
 *Ring 2* | Hideo Nakata's Works
 *My Life as McDull* | Hong Kong Media
@@ -130,17 +129,16 @@ LET'S TALK.LET'S TALK.LET'S TALK. | Indie Games
 Prolegomena To a Hyperdimensional Interface That Will Be Able to Manifest From Three-Minute Interchanges | Indie Games
 Starlight Re:Volver | Indie Games
 *The Choicer Voicer* | Indie Games
-Thirsty Suitors | Indie Games
 A Renewable World | Indonesian Media
 Akagi-san Who Always Smells Good | Indonesian Media
 Homunculus Tears: Alchemy for the Brokenhearted | Inori's Works
-Boku no Nakama wa Isekai Saikyou Undead | Isekai
 Your and My Asylum | Isekai
 *Cannibal Girls* | Ivan Reitman's Works
 *Ginga Reppuu Baxingar* | J9 Series
 *The Reign of Wizardry* | Jack Williamson's Works
 *Bad Day at Black Rock* | John Sturges' Works
 *GioGio's Bizarre Adventure II: Golden Heart, Golden Ring* | JoJo's Bizarre Adventure
+*Strange Tales from the Moonlit House* | Jungyeon's Works
 Alley: Junji Ito Story Collection | Junji Ito's Works
 Gotou-san wa Furimukasetai! | Kadokawa Corporation
 Kotoshi no Mitsuishi-san wa Doko ka Okashii | Kadokawa Corporation
@@ -155,7 +153,6 @@ Frau Faust | Kodansha
 Gokurakuchou Dead End | Kodansha
 Green Worldz | Kodansha
 Hajimete Koibito ga Dekimashita | Kodansha
-Hanazono-sanchi no FUTAGO-chan | Kodansha
 Hanzou no Mon | Kodansha
 Hikaeme ni Itte mo, Kore wa Ai | Kodansha
 Ienai Koi wa Kiss Iro | Kodansha
@@ -176,6 +173,7 @@ Watashi no Tadashii Onii-chan | Kodansha
 Yakyuu de Sensou suru Isekai de Choukoukoukyuu Ace ga Jakushou Kokka o Sukuu Youdesu | Kodansha
 Yankee Koukou ni Ojou-sama | Kodansha
 *ECHØLOG* | Korean Games
+*Welsh & Shedar* | Krosmoz
 *Berlín* | La Casa de Papel Series
 *Lab Grown* | lachevite's Works
 *Overstuffed Overtime* | lachevite's Works
@@ -191,13 +189,13 @@ Remembrance of Earth's Past | Literature
 *Little Nightmares VR: Altered Echoes* | Little Nightmares Series
 Kusozako Choroin Nishiga Hachi | Mag Garden
 The Regalia of the Underdog | Mag Garden
-*Daily life with my succubus boss* | Mango Party
 Farewell Song | Manhua
 P·boys | Manhua
 *Anteojito* | Manuel García Ferré's Works
 *Hijitus* | Manuel García Ferré's Works
 *Manuelita* | Manuel García Ferré's Works
 *Angel Catbird* | Margaret Atwood's Works
+AAAA | Mascots
 AmiAmi's Mascot | Mascots
 Bubu and Dudu | Mascots
 *Cereal Mascots* | Mascots
@@ -205,8 +203,12 @@ Chiitan | Mascots
 Dentman | Mascots
 Food Mascots | Mascots
 General Mascots | Mascots
+*Insurance Mascots* | Mascots
+*K-Pop Group Mascots* | Mascots
 Sugar Cubs | Mascots
 Utaite Mascots | Mascots
+*Video Game Mascots* | Mascots
+*Website Mascots* | Mascots
 McDonald's: Yoru Mac | McDonald's Series
 Metal Cardbot | Mecha
 Futaba Channel | Memes
@@ -232,13 +234,9 @@ Natsumi Step! | Music Videos
 *Kajyo-Sapo* | Nagisa Ikura's Works
 *Cool na Tsukishiro-san wa Ore ni dake Dere Kawaii* | Nanami Narumi's Art
 *Once an Assassin, Now a Royal Nanny* | Nessa's Works
-Kuroi Sailor Fuku | Nihon Bungeisha
 Onecha. | Nihon Bungeisha
-Immortal Soul: Black Survival | Nimble Neuron
 Yuuyuu Jiteki | Number Nine
-Shino-chan wa Jibun no Namae ga Ienai | Ohta Shuppan
 Records of the Deep Sea | Okegom
-Sunahama | Okegom
 Me no Doku Sugiru Shokuba no Futari | OVERLAP
 *Palworld Comics* | Palworld Series
 Amaranth | PC-98
@@ -252,7 +250,6 @@ Amaranth | PC-98
 *Pikachu's Ocean Adventure* | Pikachu Shorts
 *Pikachu's PikaBoo* | Pikachu Shorts
 *MAGICA* | pixiv Media
-*Escape From Playtime* | Poppy Playtime Series
 *RESTRICTED* | Poppy Playtime Series
 *Agreeee* | Puzzle Games
 *Quatermass* | Quatermass Series
@@ -271,19 +268,15 @@ Game Developers | Real Life People
 *Korean Actors & Actresses* | Real Life People
 Models | Real Life People
 Seiyuu | Real Life People
-*Osanpo no Jikan* | Ribon
 *King Kull* | Robert E. Howard's Works
 *The Terror (1963)* | Roger Corman's Works
-*Scarlet Skips* | Roguelike Games
 *Bishōjo Senshi Sailor Moon R (Game)* | Sailor Moon Games
 *Bishōjo Senshi Sailor Moon S: Jōgai Rantō!? Shuyaku Sōdatsusen* | Sailor Moon Games
 *Bishōjo Senshi Sailor Moon SuperS: Various Emotion* | Sailor Moon Games
 *Bishōjo Senshi Sailor Moon SuperS: Zenin Sanka! Shuyaku Soudatsusen* | Sailor Moon Games
-*Tsuihou Yuusha no Yuuga na Slow Life: Jiyuu ni Nattara Ore Dake no Saiai Tenshi Mote ni Haitta!* | Sakura Miwabe's Art
 *Birdvillage* | Scott Cawthon's Works
 Dokitsu! Boufuu Keihou Hatsurei | SEGA
 Standby Say You! | SEGA
-*Haou Airen* | Sho-Comi
 *16-sai, Shinkon Hajimemashita.* | Shogakukan
 Jesus | Shogakukan
 *Miharu's Seat of War* | Shogakukan
@@ -293,7 +286,6 @@ Sodachi Zakari no Oshiego ga Yakeni Emoi | Shogakukan
 Tarepanda Goes on an Adventure | Shogakukan
 The Concierge at Hokkyoku Department Store | Shogakukan
 *Nido to Mezamenu Komoriuta* | Short Films
-*Ochinai Yogore wo Boku wa Nanto Yobeba Yokatta noka* | Shounen Ace Plus
 Koukou Jidai ni Gouman Datta Joou-sama to no Dousei Seikatsu wa Igai to Ikigokochi ga Warukunai | Shueisha
 Nito no Joreishi | Shueisha
 *On'na irezumi-shi Ruri* | Shueisha
@@ -304,10 +296,12 @@ A-jang.com | South Korean Animation
 Telemonster | South Korean Animation
 *Marshmellow Tsuushin* | Spring 2004 Anime
 *Charlie Chan in the Secret Service* | Spy Media
+*Jam the Housnail* | Stopmotion
 *Mii Force* | StreetPass Mii Plaza Games
 *Mii Trek* | StreetPass Mii Plaza Games
 *Enigmatica* | Suiseisha
 Hakata Mentai! Pirikarako-chan | Summer 2019 Anime
+*Tanoshii Ongaku* | Sunday Webry
 The Fuccons | Surrealism Genre
 *Skąd się Bierze Woda Sodowa* | Tadeusz Baranowski's Works
 *Chicken Cutlet Princess* | Taiwanese Media
@@ -315,26 +309,22 @@ The Fuccons | Surrealism Genre
 Osabori Jouzuna Komukai-san wa Ore wo Nogasanai! | Takeshobo
 Shiroi Majo: Utsukushiki Sniper | Takeshobo
 Onani Master Kurosawa | Takuma Yokota's Art
-*Tamagotchi! Data Carddass* | Tamagotchi Series
+*Tamagotchi! Data Carddass* | Tamagotchi
 Okawari-Boy Starzan S | Tatsunoko Production
 EXEcutional | Thai Media
-*The Boys: Trigger Warning* | The Boys Series
 *3 from Hell* | The Firefly Trilogy
 *The Devil's Rejects* | The Firefly Trilogy
 Cauldron Bubble Poison Shop | The Imitation Crystal
 Game-Bu | The Imitation Crystal
 Wasteland with Crows | The Imitation Crystal
 *Three Lesbians in a Barrow* | The Lovely Ladyverse
+*Bomberman Land* | Theme Park Media
 The Dark Swordsman Returns | Time Travel Media
-Delta Force | TiMi Studio Group
 Monkey Punch: Manga Katsudou Daishashin | TMS Entertainment
 The Adventures of the American Rabbit | Toei Animation
 Bretagne Hanayome Ibun | Tokuma Shoten
-Tokyo Ghoul: Days | Tokyo Ghoul Series
 *Tokyo Ghoul: Past* | Tokyo Ghoul Series
 Tokyo Ghoul: Void | Tokyo Ghoul Series
-*H2O: The Last Prime Minister* | Tom McLaughlin Series
-*The Trojan Horse* | Tom McLaughlin Series
 *Live on Cardliver Kakeru* | Trading Card Games
 Transformers: Cyberverse | Transformers Franchise
 *Transformers: Exiles* | Transformers Franchise
@@ -350,14 +340,13 @@ Transformers: Cyberverse | Transformers Franchise
 *Angel!* | Triangle
 *Mahou Senshi Exceed Knights -Aratanaru Sekai no Megami-tachi-* | Triangle
 *Mahou Senshi Lemmtear Knights 2 -Koware Yuku Sekai no Megami-tachi-* | Triangle
-*Mahou Senshi Symphonic Knights \~Megami o Tsugu Otome-tachi\~* | Triangle
-*Omakase☆Demakase Angel!! \~Chocolat to Milfy Shukufuku Shichau zo\~* | Triangle
+*Mahou Senshi Symphonic Knights \\~Megami o Tsugu Otome-tachi\\~* | Triangle
+*Omakase☆Demakase Angel!! \\~Chocolat to Milfy Shukufuku Shichau zo\\~* | Triangle
 *Monster Trivia* | Trivia Games
 *SiREN (Film)* | V/H/S Series
 *Absent in the Rain* | Visual Novels
+*Casina: The Forgotten Comedy* | Visual Novels
 *Haruka Naru Enkei Sekai* | Visual Novels
-A.I.VOICE | Voice Synthesizers
-*VOICEPEAK* | Voice Synthesizers
 The Regressor and The Blind Saint | Web Novels
 Epic and Jana | Webcomics
 Fantasy Frontier | Webcomics
@@ -367,14 +356,12 @@ Ako to Bambi | Webmanga
 Black Sesame Salt and Custard Pudding | Webmanga
 Class no Jimi Joshi ni Honrou Sareru Hanashi | Webmanga
 Devilboy Daemon | Webmanga
-Icha Love Fufu Game ~ Kawaii Oniyome wa Yoru ni Dereru | Webmanga
 Juuoku no Are - Yoshiwara Ichi no Oiran | Webmanga
 Shirotsumekusa-tachi e no Requiem | Webmanga
 Tabun Kanojo wa Datsuzei Shiteru | Webmanga
 Tennen Gyaru Kawaguchi-san! | Webmanga
 Tororin Time | Webmanga
-*Ayase-san wo Warawasetai* | Weekly Shounen Sunday
-*Soon, You'll Paint Your Heart Out* | Weekly Young Jump
+*After Dark* | Western Toggle
 *Clutch Cargo* | Western Toggle
 *Colonel Bleep* | Western Toggle
 *George and Martha* | Western Toggle
@@ -394,7 +381,6 @@ The Mystery Files of Detective Inaba | WOLF RPG Editor Games
 *WWE 2K25* | WWE 2K
 Shizuko wa Ore no Yome | Yōkai
 *AI Danshi* | YouTube
-Burger Brawl | YouTube
 DOT AND NICO | YouTube
 Hunter: The Parenting | YouTube
 Shogun Appare Edo! | YouTube
