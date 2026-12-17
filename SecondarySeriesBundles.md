@@ -3,7 +3,7 @@
 The following is a list of series and bundles on Mudae that have no main characters.
 This list now includes site-exclusive series.
 
-## Bundles (813)
+## Bundles (859)
 1080° Series<br>
 19-2 Series<br>
 2 Wedges<br>
@@ -55,6 +55,8 @@ Awayume's Works<br>
 AWE Games<br>
 Aweida's Works<br>
 Ayn Rand's Works<br>
+Ayujiro's Works<br>
+Bae Jinsoo's Works<br>
 Baileys' Works<br>
 Balala The Fairies Series<br>
 BanG Dream! GARUPA☆PICO Series<br>
@@ -89,6 +91,7 @@ Blade Trilogy<br>
 Blake Stone Series<br>
 Blaster Master Boy Series<br>
 Blaster Master: Enemy Below Series<br>
+Bleed Series<br>
 Blue Eyes<br>
 Blue Frill's Works<br>
 Blue Lung's Works<br>
@@ -124,6 +127,7 @@ Cherry Manju's Works<br>
 Cherry Mouse Street's Art<br>
 Chicken's Works<br>
 Chihiro Orihi's Works<br>
+Chijoku An<br>
 Chilla's Art<br>
 Chisako's Works<br>
 Chuck Rock Series<br>
@@ -204,6 +208,7 @@ Dragon Ball Z: The Legacy of Goku Series<br>
 Dragon Ball: Shenlong no Nazo Series<br>
 Dragon Buster Series<br>
 Dragon Slayer: The Legend of Heroes Series<br>
+Dragon Spirit Series<br>
 Dragonroll Studio<br>
 Drawful Series<br>
 Dross's Art<br>
@@ -304,8 +309,10 @@ Hironori Shoji's Works<br>
 Hitofuu Main's Works<br>
 Hobo Series<br>
 holo Indie<br>
+Holy Night Series<br>
 Holyoke<br>
 Honey, We Shrunk the Kids Series<br>
+Horieros' Works<br>
 Hotate-chan's Works<br>
 Hou Hsiao-hsien's Works<br>
 Howard Hawks's Works<br>
@@ -361,6 +368,7 @@ John Schlesinger's Works<br>
 John Steinbeck's Works<br>
 John Sturges' Works<br>
 Joseph L. Mankiewicz's Works<br>
+JoyMasher<br>
 João César Monteiro's Works<br>
 JP06's Works<br>
 Judge Priest Series<br>
@@ -373,12 +381,14 @@ Kametaro's Works<br>
 Kane to Cinderella Series<br>
 Kaneko<br>
 KANIKORO's Works<br>
+Kannel's Works<br>
 Kassai's Works<br>
 Kathryn Bigelow's Works<br>
 Katsuten's Works<br>
 Kay Yu's Works<br>
 Kazumi Arisu's Works<br>
 Kazunoko's Works<br>
+Keita Tateyama's Works<br>
 Ken Russell's Works<br>
 Kim Jee-woon's Works<br>
 Kim Ki-duk's Works<br>
@@ -387,9 +397,12 @@ King of Comedy Series<br>
 kino's Works<br>
 Kirby Fighters Series<br>
 Kishimen's Works<br>
-KIWIWALKS<br>
+Kiwivine<br>
+Kiyomasa Masanoshita's Works<br>
 Kiyoshi Kurosawa's Works<br>
 Kobito Futamine's Works<br>
+Koiito Kinenbi<br>
+Kokutou Nikke's Works<br>
 Komagata's Works<br>
 Komaru's Works<br>
 Kona Series<br>
@@ -397,6 +410,7 @@ Konefu Yuuki's Works<br>
 Konnyaku's Works<br>
 Kouji's Works<br>
 Koumajou Densetsu<br>
+Kozumi Miura's Works<br>
 Kuro Gal-chan wa Kimi dake wo Miteru<br>
 Kururin Series<br>
 Lamberto Bava's Works<br>
@@ -434,10 +448,13 @@ LWMedia<br>
 Léon Sazie's Works<br>
 Magazine Cyberia<br>
 Magic Pockets<br>
+Makano Mucchi's Works<br>
+Makomototaru's Works<br>
 Makoto Wada's Works<br>
 Makuragi Zabuton's Works<br>
 Maleficent Series<br>
 Mameroku's Works<br>
+Mangetsu Wasabi's Works<br>
 Manuel García Ferré's Works<br>
 Mao Xiaoxia's Works<br>
 Maple Leaf Publishing<br>
@@ -452,6 +469,7 @@ Mario vs. Donkey Kong Series<br>
 Mark Wulfgar's Works<br>
 Martin Ritt's Works<br>
 Maru Marui's Works<br>
+Marumai's Works<br>
 Marvel Animated Universe<br>
 Marvel Anime<br>
 Marvel Earth-8096<br>
@@ -465,6 +483,7 @@ Marvel: Ultimate Alliance Series<br>
 Masahisa Fukumoto's Works<br>
 Mass Media<br>
 Mataro's Works<br>
+Matthew Robins's Works<br>
 MCU Avengers Series<br>
 MCU Black Panther Series<br>
 MCU Captain America Series<br>
@@ -486,16 +505,23 @@ Mikhail Kalatozov's Works<br>
 Milos Forman's Works<br>
 Mimizu Thousand<br>
 Minecraft SMPs<br>
+Miyako Hinoeda'a Works<br>
 Miyuki Mori's Works<br>
 Mizone's Works<br>
 MN's Works<br>
 Mochiji's Works<br>
+MODHAUS<br>
 Monte Hellman's Works<br>
+Moonlighter Series<br>
 Moose Toys<br>
+More's Works<br>
 Mortal Kombat Legends Series<br>
 Motor Toon Grand Prix Series<br>
 Motsuaki's Works<br>
 Mucc's Art<br>
+Mudae Art Contests<br>
+Mudae Christmas Art Contests<br>
+Mudae Halloween Art Contests<br>
 Muppets, Babies and Monsters<br>
 Mura's Works<br>
 Murapara<br>
@@ -507,6 +533,7 @@ Nagashiro Rouge's Works<br>
 Nagisa Ikura's Works<br>
 Nagisa Ōshima's Works<br>
 Nana Natsuishi's Works<br>
+Neil Marshall's Works<br>
 Neko Samurai's Works<br>
 NEKRomantik Series<br>
 Neru Nemui's Works<br>
@@ -517,11 +544,13 @@ Nickelodeon Brawl<br>
 Nickelodeon Crossover Series<br>
 Nicktoons Unite Series<br>
 Night of the Living Dead Series<br>
+Nihaohaohaojun's Works<br>
 Nina Paley's Works<br>
 Nintendo Puzzle Collection<br>
 Nomiya Rion's Works<br>
 Norman Taurog's Works<br>
 NTFusion<br>
+Nurse Love Series<br>
 Nyamu Emumiya's Works<br>
 Oddsnail's Works<br>
 Okayu Nyumu! Series<br>
@@ -531,6 +560,7 @@ Oohira Sunset's Works<br>
 Original X-Men Cinematic Universe<br>
 Osgood Perkins's Works<br>
 Otogi Series<br>
+Oto☆Nyan<br>
 Otto Preminger's Works<br>
 Ousmane Sembène's Works<br>
 Outright Games<br>
@@ -538,13 +568,16 @@ Overwatch: Kiriko Series<br>
 Pandacorya's Works<br>
 Pandemonium! Series<br>
 Pang Series<br>
+Panna Cotta's Works<br>
 Papa's Gamerias<br>
 Paul Bartel's Works<br>
 Paul Lynch's Works<br>
 Pedro Almodóvar's Works<br>
+PenDD's Works<br>
 Peter Hyams's Works<br>
 Pikachu Shorts<br>
 Pipo's Works<br>
+Planet Coaster Series<br>
 Planet of the Apes (1968) Series<br>
 Planet of the Apes (2011) Series<br>
 PlayStation All-Stars<br>
@@ -566,6 +599,7 @@ Protohotel's Works<br>
 Punisher Series<br>
 puru's Works<br>
 Puzzle Fighter Series<br>
+pz-x's Works<br>
 Q.U.B.E. Series<br>
 Quatermass Series<br>
 Questprobe<br>
@@ -581,6 +615,7 @@ Reborn Entertainment<br>
 Red Caps Series<br>
 Redneck Rampage Series<br>
 Remu's Works<br>
+Remy Abode's Works<br>
 Restoon<br>
 Richard Brooks' Works<br>
 Richard Hannay Series<br>
@@ -603,7 +638,6 @@ Sailor Moon Games<br>
 Sal Jiang's Works<br>
 Salem's Lot Series<br>
 Sam Peckinpah's Works<br>
-Sanrokumaru's Works<br>
 Santa's Works<br>
 Sato's Works<br>
 Satyajit Ray's Works<br>
@@ -626,6 +660,7 @@ Shake's Art<br>
 Shankar's Works<br>
 Shazam Franchise<br>
 sheepD's Works<br>
+ShiftyLook<br>
 Shii Kiya's Works<br>
 Shinkun's Works<br>
 Shinyashiki's Works<br>
@@ -634,12 +669,17 @@ Shirmp Cake's Works<br>
 Shiu Samon's Works<br>
 Shogaku Ninensei<br>
 Shogoto's Works<br>
+Shoujo☆Kageki Revue Starlight -The LIVE Seiran- Series<br>
+Shoujo☆Kageki Revue Starlight -The LIVE- Series<br>
+Shoujo☆Kageki Revue Starlight -The MUSICAL- Series<br>
+Shoujo☆Kageki Revue Starlight -The STAGE Junior High- Series<br>
 Siegius Series<br>
 Silver Surfer Series<br>
 Simon Cowell's Works<br>
 Simon Fuller's Idol Series<br>
 Simon Fuller's Works<br>
 Sirlin Games<br>
+Ska Studios<br>
 Skylark Series<br>
 Slam Masters Series<br>
 Snail Bob Series<br>
@@ -691,14 +731,16 @@ Tekkyuu's Art<br>
 Tenshi-tachi no Gogo Collection<br>
 Tenshi-tachi no Gogo Series<br>
 Teterun's Works<br>
-Tetris Series<br>
 Tex Murphy Series<br>
+The 8 Show Universe<br>
 The Adventures of Antoine Doinel<br>
 The Amazing Spider-Man Movie Series<br>
 The Angry Video Game Nerd I & II Deluxe<br>
 The Christmas Chronicles Series<br>
 The Dark Knight Returns Series<br>
 The Day My Bum Went Psycho Series<br>
+The Descent Series<br>
+The Dishwasher Series<br>
 The Disney Afternoon Collection<br>
 The Elephant Collection<br>
 The Fly Series<br>
@@ -706,12 +748,14 @@ The Human Centipede Series<br>
 The Ladykillers Series<br>
 The Legend of Xanadu Series<br>
 The Lord of the Rings: The Battle for Middle-earth Series<br>
+The Omen Series<br>
 The Real Ghostbusters Series<br>
 The Simpsons Video Games<br>
 The Software Toolworks<br>
 The Twisted Childhood Universe<br>
 The Typing of the Dead Series<br>
 Theatrhythm<br>
+Thing-Thing Series<br>
 Three Colours Trilogy<br>
 tian nya's Works<br>
 Tiger Style<br>
@@ -730,6 +774,7 @@ Toraware BOX<br>
 Toshihiro Ono's Works<br>
 Toshiki Yui's Works<br>
 Toshio Matsumoto's Works<br>
+TOY Tsumechaimashita!<br>
 Tracy Letts' Works<br>
 Tribute Games<br>
 Trine Series<br>
@@ -738,6 +783,7 @@ Trivia Murder Party Series<br>
 Tsubaki Ayasugi's Works<br>
 Turrican Series<br>
 TUYU Series<br>
+Two Point Studios<br>
 tyomoti's Works<br>
 Typing Tutors<br>
 Tyranu's Works<br>
@@ -763,7 +809,6 @@ Vittorio De Sica's Works<br>
 Vortex Comics<br>
 VTech V.Smile<br>
 Waco Wacoco's Works<br>
-Wagashi's Works<br>
 Waku Waku Children's Arcade Rides<br>
 Wallace & Gromit Games<br>
 Warhammer 40,000: Space Marine Series<br>
@@ -781,7 +826,6 @@ William Wyler's Works<br>
 Wilmot Series<br>
 WindArt's Works<br>
 Windjammers Series<br>
-WitchSpring Series<br>
 Wolf Warrior Series<br>
 Wolverine Series<br>
 Wonder Woman Franchise<br>
@@ -801,6 +845,7 @@ Yontarou's Works<br>
 You Kokikuji Works<br>
 Yuen Woo-ping's Works<br>
 Yuga Toba's Works<br>
+Yukimi's Works<br>
 Yumekobo<br>
 Yunyanite's Works<br>
 Yureyuhiyayakko's Works<br>
@@ -812,6 +857,7 @@ Yuuki Kitajima's Works<br>
 Yuuriko's Works<br>
 Zachtronics<br>
 Zenonia Series<br>
+Zettai Ryouiki R!<br>
 Zigomar Franchise<br>
 Zombie Age Series<br>
 Zombie Army Series<br>
@@ -819,7 +865,7 @@ Zonda's Works<br>
 Zork Series<br>
 <br>
 
-## Series (14,547)
+## Series (15,446)
 #Love Comedy-zuki to Kossori Tsunagaritai<br>
 #MyFirstLove<br>
 'Bijin de Okanemochi no Kanojo ga Hoshii' to Ittara, Wake ari Joshi ga yattekita Ken<br>
@@ -835,7 +881,6 @@ Zork Series<br>
 'Ore, Nanka Okashii ka?' Amami Ryuuki wa Seito Shidouchuu!<br>
 'Otaku-kun' ni Yasashii Gal<br>
 'Sokubaku' no Tsuyoi Futanari Kanojo to Suki na Dake<br>
-\*batteries not included<br>
 +44<br>
 -ESCAPE-<br>
 -PURSUIT-<br>
@@ -846,12 +891,16 @@ Zork Series<br>
 007: Everything or Nothing<br>
 007: First Light<br>
 009-1<br>
+1 For All<br>
 1 Plus 1<br>
 1-nichi Gaishutsuroku Hanchou<br>
 1/2 summer<br>
+10 Billion Wives<br>
+10 Dead Doves<br>
 100 Days My Prince<br>
 100 Keys To Your Heart<br>
 100 Nights of Hero<br>
+100 Things to Do Before High School<br>
 100-Day Romance<br>
 100-Kakan Shasei Kinshi Toubyou Kiroku-go Tensei Futanari-byou Teion Oho-goe do Gehin Osuka Suru Fuku Kaichou<br>
 100-nichigo ni Shinu Wani<br>
@@ -874,6 +923,7 @@ Zork Series<br>
 2 Stupid Dogs<br>
 2-nen E-gumi Zenin Succubus Shusseki Bangou 5-ban Onihara Mei no Baai<br>
 2.0<br>
+20 Billion Wives<br>
 2012<br>
 2046<br>
 207-banme no Yuusha to InCha Succubus<br>
@@ -888,7 +938,6 @@ Zork Series<br>
 2Gether: The Series<br>
 2wo<br>
 2XKO<br>
-3<br>
 3 Bahadur<br>
 3 Count Bout<br>
 3 from Hell<br>
@@ -900,6 +949,8 @@ Zork Series<br>
 300: March to Glory<br>
 300: Rise of an Empire<br>
 33 Immortals<br>
+33-sai Dokushin Onna Kishi Taichou.<br>
+3<br>
 3D Lemmings<br>
 3D Monster Maze<br>
 3D Xmas Adventure: Santa's Rescue<br>
@@ -917,6 +968,7 @@ Zork Series<br>
 5-toubun no Princess \~ Gensou to Shin'en to Mahou Gakuin \~<br>
 50 Cent: Blood on the Sand<br>
 50 Cent: Bulletproof<br>
+50 Nuances de Grecs<br>
 50 Ways to Leave a Psychopathic Villain<br>
 50% Interest Rate<br>
 500 CALIBER CONTRACTZ<br>
@@ -942,6 +994,7 @@ Zork Series<br>
 99 Degrees Fahrenheit<br>
 [Hihou] Komyuryoku 0 Otaku Shoujo, Dragon wo One Punch de Shizumete Yuumei Haishinsha wo Tasuketara Fuhon'i Buzz ga Tomaranai<br>
 [Kuroinu Gaiden] Elf Mura no Kanraku \~Chijoku to Kairaku no Utage\~<br>
+\*batteries not included<br>
 _____<br>
 A Bad Case Of Stripes<br>
 A Beginner's Guide to Hiding Zombies<br>
@@ -964,7 +1017,9 @@ A Countess from Hong Kong<br>
 A Cure for Cancer<br>
 A Day Before the Festival<br>
 A Day of Intimacy<br>
+A Day To Remember<br>
 A Deliberate Scandal<br>
+A Disgrace to the Black Belt<br>
 A Dog's Life<br>
 A Doting and Kind Husband, He Returns to His Beast Form With Unparalleled Sexual Prowess<br>
 A Face in the Crowd<br>
@@ -976,6 +1031,7 @@ A For Angel<br>
 A Friend's Girlfriend<br>
 A Gift to Last<br>
 A Good Dog Gets Down on His Knees<br>
+A Guide to a Merry Bad Ending<br>
 A Handbook for Villainesses<br>
 A Happy Ending for the Young Villain<br>
 A Happy Ending for Villains<br>
@@ -989,6 +1045,7 @@ A House for Alesa<br>
 A Hunter's Stamina<br>
 A Killer Paradox<br>
 A King in New York<br>
+A King's Tale: Final Fantasy XV<br>
 A Kiss Is Not Enough<br>
 A Knowing Sister<br>
 A Lady's Risqué Hobby<br>
@@ -1023,6 +1080,7 @@ A Quiet Life<br>
 A Quiet Place Part II<br>
 A Quiet Place: Day One<br>
 A Quiet Place: The Road Ahead<br>
+A Really Wet Afternoon<br>
 A Red Laurel to My Emperor<br>
 A Requiem for the Queen<br>
 A Return to Salem's Lot<br>
@@ -1050,12 +1108,13 @@ A Stronger Unicorn<br>
 A Study in Emerald<br>
 A Superior Day<br>
 A Tale of Two Sisters<br>
-A Taxing Woman<br>
 A Taxing Woman's Return<br>
+A Taxing Woman<br>
 A Time Called You<br>
 A Timid Woman Longing For Her Delivery Girl<br>
 A Town Like Alice<br>
 A Tree of Palme<br>
+A Tribe Called Quest<br>
 A Trip to the Moon<br>
 A Twisted Tale<br>
 A Very Merry Pooh Year<br>
@@ -1074,25 +1133,30 @@ A.LI.CE<br>
 A3 (Tiësto)<br>
 Aachi and Ssipak<br>
 Aasi, Morso ja Mouru<br>
+ABA<br>
 Abadox: The Deadly Inner War<br>
 Abandoned Archive<br>
 Abandoned: Tsuyo Sugite Buki ga Kowareru Yuusha to Buki Shokunin no Elf<br>
 Abella's Dessert Cafe<br>
+Abigail<br>
 About Fishing<br>
 About Schmidt<br>
 Abraham Lincoln: Vampire Hunter<br>
 Absent in the Rain<br>
 Absent-Minded Giovanni<br>
 Abslom Daak - Dalek Killer<br>
+Absolum<br>
 Absolute Fear -AOONI-<br>
 Absolute Value of Romance<br>
 Abunai Koi no Sousashitsu<br>
 Abunai Oshigoto<br>
+Abuse<br>
 ABYSSDIA<br>
 Academy Love Saga: Tennis Angel EX<br>
 Acanthus<br>
 Accel World: Ginyoku no Kakusei<br>
 Accel World: Kasoku no Choten<br>
+Accidental Assassin<br>
 Ace Attorney (2012)<br>
 Ace Attorney: Turnabout Gold Medal<br>
 Ace Combat 1<br>
@@ -1103,12 +1167,13 @@ Ace in the Hole<br>
 Ace Lightning<br>
 ACE Studio<br>
 Ace Ventura: When Nature Calls<br>
-Achievement Unlocked<br>
 Achievement Unlocked 2<br>
 Achievement Unlocked 3<br>
+Achievement Unlocked<br>
 Achille Talon<br>
 Achilles and the Boy Next Door<br>
 Action Jackson<br>
+Action Monster Big Movie<br>
 ActRaiser<br>
 Ada to Eyva<br>
 Adam to Eve<br>
@@ -1132,6 +1197,7 @@ Adventure Island II<br>
 Adventure Time Comics<br>
 Adventure Time: Hey Ice King! Why'd You Steal Our Garbage?!!<br>
 Adventure Time: Pirates of the Enchiridion<br>
+Adventure! Godzilland<br>
 Adventures from the Book of Virtues<br>
 Adventures in Rainbow Country<br>
 Adventures of Brer Rabbit<br>
@@ -1147,9 +1213,10 @@ Adventures to Go!<br>
 Aedis Eclipse: Generation of Chaos<br>
 Aetheria<br>
 Affinity Line<br>
-Africa<br>
 Africa Screams<br>
+Africa<br>
 After Burner: Black Falcon<br>
+After Dark<br>
 After Hours (Film)<br>
 After School Student Guidance<br>
 After the Curtain Call<br>
@@ -1159,6 +1226,7 @@ Age Gap Couple: Mita and Urabayashi<br>
 Age of Advent<br>
 Age of Defense 4<br>
 Age of Defense 5<br>
+Age of Terror<br>
 Age of War 2<br>
 Age of Zombies<br>
 Agent 00<br>
@@ -1190,13 +1258,16 @@ Aishite Ii no wa, Karada dake<br>
 Aishuu Souai<br>
 Aiyoku Shimai Lolita<br>
 AIYOU<br>
+Aizome<br>
 AJ Goes to the Dog Park<br>
 Aka x Hara<br>
 Akane to Nazuna no, Love Love☆Yuri Seikatsu<br>
 Akanesasu Sekai de Kimi to Utau<br>
 Akari-chan Ecchi Manga<br>
 Akarui Kazoku Seikatsu<br>
+Akatsuki Jihen<br>
 Akatsuki no Majo Reishii wa Jiyuu ni Ikitai: Maou Toubatsu o Oetanode, Nonbiri o Mise o Hirakimasu<br>
+Akazukin ni Taberareta Ookami<br>
 Akazukin, Tabi no Tochuu de Shitai to Deau.<br>
 Akazukin-chan ga Ookami Nanka ni Makeru Wakenai yo ne<br>
 Akete mo Kurete mo<br>
@@ -1210,11 +1281,13 @@ Akogare no Kinjo no Oba-san ni Nengan no Tanetsuke<br>
 Akogare no Maid-san wa Tabako ga Niau<br>
 Akogare no Onee-sama ga 'Imouto ni Naritai' tte Amaete Kurundakedo!?<br>
 Akogare no Senpai Maidchou no Yotogi o Kengaku<br>
+Akuji the Heartless<br>
 Akujo Alicia no Kyuukoku Recipe<br>
 Akuma ga Hallelujah<br>
+Akuma Hyakka \~Intou no Moushigo-tachi\~ Daiichimaku Siren<br>
 Akuma to Dolce<br>
 Akumaharai Evangeline -Kokumareta Inmon-<br>
-Akuyaku ni Narenakatta Tsuihou Reijou wa Amaku Yasashiku Toroka Sareru \~Jujutsushi to Futarikiri, Dekiai no 10-nichikan\~<br>
+Akuyaku ni Narenakatta Tsuihou Reijou wa Amaku Yasashiku Toroka Sareru ～Jujutsushi to Futarikiri, Dekiai no 10-nichikan～<br>
 Akuyaku Reijou ga Sei Heroine wo Kudoki Otosu Hanashi<br>
 Akuyaku Reijou wa Single Mother ni Narimashita: Futago wo Hikitorimashitaga Koushaku-sama kara no Dekiai wa Souteigai desu<br>
 Aladdin in Nasira's Revenge<br>
@@ -1235,13 +1308,15 @@ Alfons Åberg<br>
 Alfred Chicken<br>
 Alias<br>
 Alibi<br>
-Alice<br>
 Alice Doesn't Live Here Anymore<br>
 Alice in Murderland<br>
 Alice is Dead<br>
 Alice's Wonderland Bakery<br>
+Alice<br>
 ALICE=ALICE<br>
 Alien Boy Love<br>
+Alien Storm<br>
+Alien Trilogy<br>
 Alien: Blackout<br>
 Alien: Covenant<br>
 Alien: Isolation 2<br>
@@ -1274,6 +1349,7 @@ All-Star Superman<br>
 Allan Quatermain<br>
 Allen Gregory<br>
 Alley Cat<br>
+Alley Cats<br>
 Alleyway<br>
 Allied<br>
 Allure<br>
@@ -1281,6 +1357,7 @@ Almadianos Eiyuuden<br>
 Aloha, Scooby-Doo!<br>
 Alone in the Dark<br>
 Alone in the Woods<br>
+ALPHA DRIVE ONE<br>
 Alphabet Park Adventure<br>
 Alphaville<br>
 Alpine Racer 3<br>
@@ -1289,6 +1366,7 @@ Altered States<br>
 Alternate Universe Playbook<br>
 Alucarda<br>
 Alundra<br>
+Alveus Sanctuary<br>
 Always Be My Maybe<br>
 Alyosha!<br>
 Ama Ama Cinderella<br>
@@ -1296,8 +1374,8 @@ Amada Anime Series: Super Mario Bros.<br>
 Amanda and the Alien<br>
 Amanda the Adventurer 3<br>
 Amaryllis<br>
-Amateur<br>
 Amateur (Doujinshi)<br>
+Amateur<br>
 Amatsuki Mahjong<br>
 Amattare wa Inu mo Kuwanai<br>
 Amazing Island<br>
@@ -1305,10 +1383,12 @@ Amazing Katamari Damacy<br>
 Amazing Princess Sarah<br>
 AmazingPhil<br>
 Amazon's Running Diet<br>
-Ame no Chi Hare Onna<br>
+Amazon<br>
+Ame Nochi Hareonna<br>
 Amea<br>
 Amefuri Harete Hanahikaru<br>
 Amelia and the Erotic Tentacle Trap Dungeon<br>
+Amelia's Cafe<br>
 America (1924)<br>
 America Rock<br>
 America's Got Talent<br>
@@ -1340,6 +1420,8 @@ American Idol<br>
 American Nightmare<br>
 American Pie<br>
 American Pop<br>
+American Vampire<br>
+AMF Bowling Pinbusters!<br>
 Ami-chan no Nikki<br>
 Amid Evil<br>
 Amidar<br>
@@ -1384,6 +1466,7 @@ Ane ga Ole o Konnani Shimashita<br>
 Ane no Seiyoku Shori wa Ototo ga Suru Monoda to, Gitei wa Omoi Hajimete Iru.<br>
 Ane wo Suki na Onee-san to<br>
 Anenie Life -Boku no Onanie wa Ane no Mono-<br>
+Anette-san to Liliana-san<br>
 Angel Catbird<br>
 Angel!<br>
 Angelique Etoile<br>
@@ -1393,6 +1476,7 @@ Angelique Tenkuu no Requiem<br>
 Angelique Trois<br>
 Angels & Airwaves<br>
 Angels in America<br>
+Angine de Poitrine<br>
 Angler Girl<br>
 Angry Birds Go!<br>
 Angry Birds Mystery Island<br>
@@ -1401,13 +1485,17 @@ Angry Birds Rio<br>
 Angry Birds Stella Toons<br>
 Angry Birds Summer Madness<br>
 Angry Birds Transformers<br>
+Angry Kid<br>
 Angry Video Game Nerd: The Movie<br>
 Ani Love Kou Shitsudo Chounyuu Imouto ni Semararete Haramasechau Hanashi<br>
+Aniimo<br>
 Animal Academy<br>
 Animal Boy Brothel Bestia<br>
+Animal Collective<br>
 Animal Crackers<br>
 Animal Crossing: amiibo Festival<br>
 Animal Factory<br>
+Animal Farm (2026)<br>
 Animal Farm<br>
 Animal Kaiser<br>
 Animal Kingdom<br>
@@ -1439,7 +1527,9 @@ Ant-Man and the Wasp: Quantumania<br>
 Anta ga Warui<br>
 Anta Wa Ore No Omega Daro<br>
 Antarctic Adventure<br>
+Antarctigo Vespucci<br>
 Anteojito<br>
+Anthesis<br>
 Anthony Padilla<br>
 Antidote (Manhwa)<br>
 Antigone<br>
@@ -1467,13 +1557,14 @@ Ao Oni X<br>
 Ao Oni: The Animation<br>
 Ao Oni: The Blue Monster<br>
 Ao to Kagero<br>
+Aoharu Once More<br>
 Aoi Honō<br>
 Aoi-chan to Himitsu no Seikatsu Shidou<br>
 Aoi-kun no Waidan ga Tamaranai!!<br>
 Aoi-kun ♀ ga Ikemen Sugite Tsurai<br>
 Aozora Gakko no Sensei-kun.<br>
-APE<br>
 Ape vs. Monster<br>
+APE<br>
 Aphrodite's Child<br>
 Apocalypse Villainess: Survival of a Corporate Slave<br>
 Apocalypse XL<br>
@@ -1492,6 +1583,7 @@ Aquaman and the Lost Kingdom<br>
 Aquaman: King of Atlantis<br>
 AQUAPAZZA: Aquaplus Dream Match<br>
 AQUARIUM<br>
+Aquí está la Chilindrina<br>
 Aquí no hay quien viva<br>
 AR Games (3DS)<br>
 Arabella<br>
@@ -1504,7 +1596,6 @@ Arcane Path<br>
 Archangel Ziolin<br>
 Archerquest<br>
 Archie's Weird Mysteries<br>
-Arctic Cold War<br>
 Ardy Lightfoot<br>
 Are You Smarter Than A 5th Grader (Game)<br>
 Are You Smarter than a 5th Grader?<br>
@@ -1521,10 +1612,11 @@ Arma Angelus<br>
 Armadillo<br>
 Armanis no Hon<br>
 Armed & Delirious<br>
-Armed with Wings<br>
 Armed with Wings 2<br>
 Armed with Wings 3<br>
+Armed with Wings<br>
 Armor Trigger<br>
+Armored Trooper VOTOMS: Die Graue Hexe - Part 1<br>
 Arne Anka<br>
 Aromatic Love<br>
 Arrogant Regret<br>
@@ -1534,12 +1626,14 @@ Arrugas<br>
 Arsenic and Old Lace<br>
 ARSONATE<br>
 Art of Fighting (Anime)<br>
+Art of Murder<br>
 Art School Confidential<br>
 Artists United Against Apartheid<br>
 Artists United for Nature<br>
 ARTMS<br>
 Artzooka!<br>
 Aru Hi, Tanin no Status ga Mieru you ni Natta Ore no Gakuen Love Comedy<br>
+Aru Mono kara no Irai X<br>
 Aruhi, Burikko Akuyaku Rejo ni Narimashite<br>
 Aruiwa, Watashi no Meitantei<br>
 As Bodas de Deus<br>
@@ -1547,8 +1641,8 @@ As Written In the Lewd Notebook<br>
 As You Like It (Play)<br>
 Asa da! Umi da! Shiofuku Gyaru da<br>
 Asagao Academy: Normal Boots Club<br>
-AsAP<br>
 ASAP Mob<br>
+AsAP<br>
 Asari-chan<br>
 Asayake wa Koganeiro THE iDOLM@STER<br>
 Ascending<br>
@@ -1556,6 +1650,7 @@ Ascenseur pour l'échafaud<br>
 Ash & Jade<br>
 Ashe in Orbit<br>
 Ashes and Diamonds<br>
+Asleep<br>
 Asphalt 4: Elite Racing<br>
 Asphalt Mountain Jungle Boys<br>
 Aspic, détectives de l'étrange<br>
@@ -1594,8 +1689,10 @@ Astérix : Le Secret de la potion magique<br>
 Astérix chez les Bretons<br>
 Astérix et Cléopâtre<br>
 Asuiro Project<br>
+Asuka Choukyou Nikki \~Ai Toiu Na No Kyouhaku\~<br>
 Asylum (1972)<br>
 At a Finger's Length<br>
+At Dead of Night<br>
 At Our Own Pace<br>
 At Tony's<br>
 Atarashiku Dekita Mama ga Ero Sugiru Nichijou.<br>
@@ -1627,6 +1724,7 @@ Audioslave<br>
 Auntie Mame<br>
 Austin Powers in Goldmember<br>
 Auto Necrochess<br>
+Automachef<br>
 Autumn Sonata<br>
 Avantasia<br>
 Avanti!<br>
@@ -1646,8 +1744,8 @@ Avengers: Mightiest Friends<br>
 Avengers: Secret Wars<br>
 Avenging Spirit<br>
 Aventuras de Joselito y Pulgarcito<br>
-Avenue Flo<br>
 Avenue Flo: Special Delivery<br>
+Avenue Flo<br>
 Averted Gaze R<br>
 Avril et le Monde truqué<br>
 Avtomaticheskie udovletvoriteli<br>
@@ -1670,13 +1768,15 @@ Ayashiki Tougenkyou no Arias<br>
 Azelda: The Elementalist's Contract Marriage<br>
 AZKi Ch.<br>
 Aztec Batman: Clash of Empires<br>
+Aztec no Kaiten<br>
 Azumi-chan to Kochou-chan<br>
 Azure Striker Gunvolt: The Anime<br>
+B THE HOOD<br>
 B-2 Units<br>
 B-Daman Crossfire<br>
 B-Daman Fireblast<br>
-B.O.B.<br>
 B.O.B.'s Big Break<br>
+B.O.B.<br>
 Baahubali<br>
 Baba Files Taxes<br>
 BABBDI<br>
@@ -1694,9 +1794,9 @@ Back to God's Country<br>
 Back to the Future (C64)<br>
 Back to the Future (MSX)<br>
 Back to the Future (NES)<br>
-Back to the Future Part II<br>
 Back to the Future Part II & III<br>
 Back to the Future Part II (Game)<br>
+Back to the Future Part II<br>
 Back to the Future Part III (Game)<br>
 Back to the Future: The Game<br>
 Back to the Future: The Ride<br>
@@ -1711,8 +1811,8 @@ Backrooms: Escape Together<br>
 Backrooms: Extractions<br>
 Backrooms: Primal<br>
 Backtime<br>
-Backyard Baseball<br>
 Backyard Baseball (GC)<br>
+Backyard Baseball<br>
 Backyard Basketball (2001)<br>
 Backyard Football (1999)<br>
 Backyard Hockey<br>
@@ -1726,6 +1826,7 @@ Bad Bitch Blasters<br>
 Bad Boys for Life<br>
 Bad Boys II<br>
 Bad Boys: Ride or Die<br>
+Bad Company<br>
 Bad Day at Black Rock<br>
 Bad Education<br>
 Bad Girls<br>
@@ -1759,17 +1860,19 @@ Bakunyuu Inran Katei Kyoushi<br>
 Bakunyuu Layer Ore no Haramase Niku Onaho! \~Tomodachi no Kanojo o Netori Koubi de Chin Kobi Layer ni!\~<br>
 Bakunyuu Onna Kishi Konna Zako Monster ga Watashi no Nakama! Nan no Joudan da<br>
 Bakunyuu Onna Tomodachi no Katachi o shita Nanika to Mechakucha Haitoku Sex suru Hanashi<br>
-Balala The Fairies<br>
 Balala the Fairies Magic Star Fate Castle<br>
 Balala The Fairies Ocean Magic<br>
 Balala The Fairies Over The Rainbow<br>
+Balala The Fairies<br>
 Bali<br>
 Ballads at Midnight<br>
 Ballerino<br>
 Balloon Fight (Game & Watch)<br>
 Bambi II<br>
-Banana Hell<br>
+Bambi: The Reckoning<br>
+Banana Eats<br>
 Banana Hell: Mountain of Madness<br>
+Banana Hell<br>
 Banban Isle Rangers<br>
 Bancho the Chef<br>
 BANCHOU TACTICS<br>
@@ -1779,9 +1882,9 @@ Band-Wagon<br>
 Bandle Tale<br>
 Bane Murrain<br>
 BanG Dream! Ave Mujica<br>
-BanG Dream! GARUPA☆PICO<br>
-BanG Dream! GARUPA☆PICO Fever!<br>
 BanG Dream! GARUPA☆PICO \~Ohmori\~<br>
+BanG Dream! GARUPA☆PICO Fever!<br>
+BanG Dream! GARUPA☆PICO<br>
 BanG Dream! Girls Band Party!<br>
 BanG Dream! It's MyGO!!!!!<br>
 BanG Dream! Our Notes<br>
@@ -1846,8 +1949,8 @@ Batman and Robin (1949)<br>
 Batman and Superman: Battle of the Super Sons<br>
 Batman Begins<br>
 Batman Forever<br>
-Batman Ninja<br>
 Batman Ninja vs. Yakuza League<br>
+Batman Ninja<br>
 Batman Unlimited: Animal Instincts<br>
 Batman Unlimited: Mechs vs. Mutants<br>
 Batman Unlimited: Monster Mayhem<br>
@@ -1895,7 +1998,9 @@ Battle Arena Toshinden (OVA)<br>
 Battle Arena Toshinden 2<br>
 Battle Arena Toshinden 3<br>
 Battle for the Planet of the Apes<br>
+Battle Frenzy<br>
 Battle Golfer Yui<br>
+Battle Kid: Fortress of Peril<br>
 Battle of Surabaya<br>
 Battle Royal High School<br>
 Battle Stadium D.O.N.<br>
@@ -1920,8 +2025,8 @@ Be With You!<br>
 Beacon Pines<br>
 Beakman's World<br>
 Beany and Cecil<br>
-Bear<br>
 Bear Camp<br>
+Bear<br>
 BearShark<br>
 Beast Boy: Lone Wolf<br>
 Beast Busters<br>
@@ -1930,8 +2035,8 @@ Beast King GoLion<br>
 Beast Machines: Transformers<br>
 Beast of Reincarnation<br>
 Beast Saga<br>
-Beasts Evolved<br>
 Beasts Evolved 2<br>
+Beasts Evolved<br>
 Beat the Boss<br>
 Beats International<br>
 Beau Travail<br>
@@ -1942,7 +2047,6 @@ Beauty and the Beast (1992)<br>
 Beavis and Butt-Head Do America<br>
 Become Her Bride<br>
 Becoming A Bridesmaid<br>
-Becoming a Cooking Soldier Legend<br>
 Becoming a Princess Knight and Working at a Yuri Brothel<br>
 Bed de Oboreru, Tenshi no Negao dake Mitai. #Futari de Okashita Himitsu no Kōsoku<br>
 Bedlam<br>
@@ -1957,17 +2061,17 @@ Beg Me<br>
 Beghost<br>
 BEHEMOTH (Game)<br>
 Behind the Mask: The Rise of Leslie Vernon<br>
-Being<br>
+Beholder: Conductor<br>
 Being John Malkovich<br>
 Being low as dirt, taking what's important from me<br>
+Being<br>
 Beit Saki no Hitozuma, Akiyama-san.<br>
 Bejeweled Stars<br>
 Belle de Jour<br>
 Belle's Magical World<br>
 Bello recuerdo<br>
-Below<br>
 Below Zero (Novel)<br>
-Ben<br>
+Below<br>
 Ben 10 (2016)<br>
 Ben 10 (2017 Game)<br>
 Ben 10 Mandarlar'ın İhaneti<br>
@@ -1976,11 +2080,13 @@ Ben 10: Power Trip<br>
 Ben 10: Protector of Earth<br>
 Ben and Holly's Little Kingdom<br>
 Ben-Hur<br>
+Ben<br>
 Bendy: Secrets of the Machine<br>
 Beneath the Bleeding Moon<br>
 Beneath the Planet of the Apes<br>
 Beneath the Trees Where Nobody Sees<br>
 Benefitship<br>
+Benevolent Violence<br>
 Benji Bananas<br>
 Bentley's Hackpack<br>
 Berlín<br>
@@ -1990,15 +2096,16 @@ Best Bite in Town<br>
 Best Ed<br>
 Best F(r)iends<br>
 Best Friends<br>
-Best Served Cold<br>
 Best Served Cold (Game)<br>
+Best Served Cold<br>
 Bestie<br>
+Betrayers Love Song<br>
 Between the Sea of Clouds<br>
 Bevel's Painting<br>
-Beverly Hills Cop<br>
 Beverly Hills Cop II<br>
 Beverly Hills Cop III<br>
 Beverly Hills Cop: Axel F<br>
+Beverly Hills Cop<br>
 Beware the Batman<br>
 Beware! The Blob<br>
 Bex & Keit<br>
@@ -2008,8 +2115,10 @@ Beyblade: G-Revolution<br>
 Beyblade: V-Force<br>
 Beyond (Comic)<br>
 Beyond Good and Evil 2<br>
+Beyond R: Rule Ripper<br>
 Beyond the Black Rainbow<br>
 Beyond the Walls of the Duke's Mansion<br>
+BFDI Mini<br>
 BgA<br>
 Bias Wrecker<br>
 Bibbidiba fan game<br>
@@ -2019,11 +2128,11 @@ Bible Black: Origins<br>
 Bicentennial Man<br>
 Bicycle Thieves<br>
 Bienvenue chez les Ch'tis<br>
-Big<br>
 Big & Small<br>
 Big Bang (Game)<br>
 Big Bang Beat -1st Impression-<br>
 Big Bang Beat -Revolve-<br>
+Big Black<br>
 Big Blue Ball<br>
 Big Brain Academy: Brain vs. Brain<br>
 Big Brain Academy: Wii Degree<br>
@@ -2032,16 +2141,18 @@ Big Bumpin'<br>
 Big Dumb Face<br>
 Big Grams<br>
 Big Nose the Caveman<br>
+Big Shark<br>
 Big Surprise<br>
 Big Wednesday<br>
-Bigfoot<br>
+Big<br>
 Bigfoot (2012)<br>
 Bigfoot vs. D.B. Cooper<br>
 Bigfoot vs. The Illuminati<br>
+Bigfoot<br>
 Biggles<br>
 Bigley's Revenge<br>
 Bijukujo Kyoushi no Mesu Anasha Seikyouiku \~Gakuen DQN wa Jukujo Hole de Oshioki yo♪\~<br>
-Biki Claudia wa Haramase Onaho\~Koketsuna Hime ga Chin Make Kuppuku , Oi mo Idenshi mo Sashidashi Kobi Akume\~<br>
+Biki Claudia wa Haramase Onaho～Koketsuna Hime ga Chin Make Kuppuku , Oi mo Idenshi mo Sashidashi Kobi Akume～<br>
 Bikibiki Gakuen<br>
 Bikini Armor Yuusha ni Tensei Shita Moto Joshi Chuugakusei-chan no (H na) Isekai Boukentan♡<br>
 Bill Bruford's Earthworks<br>
@@ -2097,17 +2208,21 @@ Biyaku Tsuuhan Site no Wana ni Kakatta Yankee Zuma Tomoko 31-sai<br>
 Black 'n Blue<br>
 Black Adam (2022)<br>
 Black and White: Tough Love at the Office<br>
+Black Book<br>
 Black Canvas<br>
 Black Cards<br>
 Black Fish<br>
+Black Flag<br>
 Black Girl<br>
 Black God, White Devil<br>
+Black Hammer<br>
 Black Hippy<br>
 Black Knight<br>
 Black Label Society<br>
 Black Light Burns<br>
 Black Lightning<br>
 Black Lily's Tale<br>
+Black Magick<br>
 Black Mountain Boys<br>
 Black Orpheus<br>
 Black Panther (2018)<br>
@@ -2122,6 +2237,7 @@ BLACK-MARKET<br>
 Blackberry Honey<br>
 Blackmore's Night<br>
 BLACKPINK THE GAME<br>
+Blacksad Stories<br>
 Blacksad: Under the Skin<br>
 Blackthorn Witch<br>
 Blackthorne<br>
@@ -2129,8 +2245,9 @@ Black★Rock Shooter (OVA)<br>
 Blade (1998)<br>
 Blade (2011)<br>
 Blade (Game)<br>
-Blade II<br>
 Blade II (Game)<br>
+Blade II<br>
+Blade Runner Comics<br>
 Blade Strangers<br>
 Blade's Heart<br>
 Blade: The Series<br>
@@ -2152,31 +2269,38 @@ BlazBlue Entropy Effect<br>
 BlazBlue: Alter Memory<br>
 BlazBlue: Cross Tag Battle<br>
 Blaze Out<br>
-Blazing<br>
 Blazing Chrome<br>
 Blazing Lazers<br>
 Blazing Saddles<br>
 Blazing Strike<br>
+Blazing<br>
 BLEACH Mirrors High<br>
 BLEACH Rebirth of Souls<br>
+Bleed 2<br>
+Bleed<br>
 Bleeding Edge<br>
+Bleeding Hearts<br>
 Blender Bros.<br>
 Bless the Harts<br>
 Bleuboys<br>
 Blind Illusion<br>
+BlindSide: The Audio Adventure Video Game<br>
 Blindspot<br>
 Blobby and Friends<br>
 Blobtopia<br>
+Blockland<br>
 Blocks That Matter<br>
 Blondie<br>
 Blood and Black Lace<br>
 Blood and Guts (1978)<br>
 Blood Debt<br>
 Blood Honey<br>
+Blood II: The Chosen<br>
 Blood Lines<br>
 Blood Mall<br>
 Blood Message<br>
 Blood of the Condor<br>
+Blood of the Wolf Man<br>
 Blood Pact<br>
 Blood Poker<br>
 Blood Simple<br>
@@ -2204,6 +2328,7 @@ Blow Out<br>
 Blow-Up<br>
 Blue (Da Ba Dee)<br>
 Blue Beetle (2023)<br>
+Blue Bloods<br>
 Blue Collar Comedy Tour<br>
 Blue Dragon: Ral Ω Grado<br>
 Blue Hawaii<br>
@@ -2222,12 +2347,13 @@ Bob Morane<br>
 Bob the Builder (2015)<br>
 Bob the Robber<br>
 Bobbleheads: The Movie<br>
-Bobby's World<br>
 Bobby's World (Game)<br>
+Bobby's World<br>
 Bobo<br>
 BoBoiBoy Galaxy<br>
 Bocchama wa, Futanari Chinpo ga o Suki na no Desu ka?<br>
 Bocchan to Wakagashira-san<br>
+Bocchi-sama no Nikuhime<br>
 Body Bags (Film)<br>
 Body Double<br>
 Body Drop Asphalt<br>
@@ -2238,6 +2364,7 @@ Bojin Sakusei<br>
 Boktai 2: Solar Boy Django<br>
 Boku Dake ga Class no Ano Ko to Sex Dekinai Sekai<br>
 Boku Dake ga Inai Machi: Another Record<br>
+Boku dake ga Shitterun daze<br>
 Boku dake Yobare Nakatta Onaho Gasshuku<br>
 Boku ga Shiai ni Maketa kara…♥<br>
 Boku ga Shiranai Senpai no Shumi — Okurarete Kita no wa Maikuro Bikini Onanii Douga —<br>
@@ -2252,25 +2379,28 @@ Boku no Onee-chan wa Sekai de Ichiban Tsuyokute Kakkoiin da.<br>
 Boku no Osananajimi no CG Shuu<br>
 Boku no Senpai wa Chicchai<br>
 Boku no Senpai, Nakadashi Koushuu Benjo Ochi<br>
+Boku no Toshiue no Tomodachi<br>
 Boku no Tsuma no CG Shuu<br>
 Boku to Furyou to Okujou de<br>
 Boku to Kanojo no Midara na Utage<br>
+Boku to Kanojo to Goshujin-sama no Fuyuyasumi<br>
 Boku to Kimi no Shiawase Kekkonshiki<br>
 Boku to Umi Kanojo<br>
 Boku wa Ai wo Shoumei Shiyou to Omou.<br>
 Boku wa Imouto ni Sakaraenai<br>
 Boku wa Tomodachi no Imouto o Kane de Katta<br>
 Bokujou no Tanetsuke Beit ni Ukatta Boku<br>
-BOKURA<br>
 Bokura no Ai wa Kimochi Warui<br>
 Bokura no Megami sama wa…<br>
 Bokura wa Minna \*nde Iru<br>
+BOKURA<br>
 Bokutachi, Otaku Tomodachi<br>
 Bolts and Blip<br>
 Bom-ui Solineun Machi Neowa Dalm-aseo<br>
+BOM<br>
 Bomb Corp.<br>
-Bomb Jack<br>
 Bomb Jack II<br>
+Bomb Jack<br>
 Bomb the Music Industry!<br>
 BOMBER KING Scenario2<br>
 Bomberman Act:Zero<br>
@@ -2286,6 +2416,7 @@ Bonk 3: Bonk's Big Adventure<br>
 Bonk's Revenge<br>
 Bonnie Bear Saves Frogtime<br>
 Bonnou☆Saiyuuki<br>
+Bonus Stage<br>
 Boo!<br>
 Boobitch Family Reunion<br>
 Bookworm Adventures<br>
@@ -2304,9 +2435,12 @@ Boss Reverse<br>
 Boston Blackie<br>
 Botanicula<br>
 Bottle Rocket<br>
+Boudoir Photos<br>
 Bouken-ka ni Narou! \~Skill Board de Dungeon Kouryaku\~<br>
+Boukensha wa Mesuiki Suru Hodo Tsuyoku Naru ga Baka ni Naru Ken o Te ni Ireta!<br>
 Boukensha wo Kubi ni Natta no de, Renkinjutsushi to Shite Denaoshimasu! - Henkyou Kaitaku? Yoshi, Ore ni Makase Toke!<br>
 Bounce Tales<br>
+Bounce<br>
 Bouncers<br>
 Bow Man<br>
 Bowser Jr.'s Journey<br>
@@ -2315,6 +2449,7 @@ Box Car Racer<br>
 BOXBOY! + BOXGIRL!<br>
 Boxhead<br>
 Boy Meets Shinrei Girl<br>
+BOY STORY<br>
 Boy's Club<br>
 Boyfriend Material<br>
 Boyfriend on Demand<br>
@@ -2337,10 +2472,12 @@ Brassic<br>
 Bratzillaz<br>
 Brave Dungeon<br>
 Brave New World (novel)<br>
-Brave Saga<br>
 Brave Saga 2<br>
 Brave Saga New Chapter: Astaria<br>
+Brave Saga<br>
+Brave Story: New Traveler<br>
 Bravely Default: Brilliant Lights<br>
+Bravoman: Super-Unequalled Hero of Excellence!<br>
 Bravoman<br>
 Brawl Brothers<br>
 Brawl Taunts<br>
@@ -2348,6 +2485,7 @@ Brawlout<br>
 BRAZILIAN DRUG DEALER 3: I OPENED A PORTAL TO HELL IN THE FAVELA TRYING TO REVIVE MIT AIA I NEED TO CLOSE IT<br>
 BRAZILIAN DRUG DEALER BEFORE 4: DEMONS FROM THE PORTAL TO HELL I OPENED ARE STILL IN THE FAVELA AND NOW I HAVE TO SAVE MAMADAS FROM RONALDO<br>
 Brazzers The Game<br>
+Bread & Fred<br>
 Bread Barbershop<br>
 Break Wolf<br>
 Breakin' Girls<br>
@@ -2387,13 +2525,14 @@ BROK: Natal Tail, A New Christmas<br>
 Broken Blossoms<br>
 Broken Harbours<br>
 Bronco Billy<br>
+Broodhollow<br>
 Bros Before Hose<br>
 Brotato<br>
 Brother Knows Best<br>
 Brotherly Love<br>
 Bruce McDonald's Dreamland<br>
-Bruford<br>
 Bruford Levin Upper Extremities<br>
+Bruford<br>
 Bruiser Brigade<br>
 Bruno and the Banana Bunch<br>
 Brutal Paws of Fury<br>
@@ -2417,13 +2556,14 @@ Buchimaru Chaos<br>
 Buchou ni Igen wa Arimasen<br>
 Buckingham Nicks<br>
 Buddha's Palm<br>
-Buddy<br>
 Buddy Buddy<br>
+Buddy Mission: BOND<br>
+Buddy<br>
 Buff Girl×Fetishism<br>
-Bug<br>
 Bug Too!<br>
-Bugdom<br>
+Bug<br>
 Bugdom 2<br>
+Bugdom<br>
 Bugjinka Surf!<br>
 Bugs Bunny & Lola Bunny: Operation Carrot Patch<br>
 Bugs Bunny & Taz: Time Busters<br>
@@ -2446,17 +2586,20 @@ Bullet in the Head<br>
 Bulletphilia-tachi no Yami-Ichiba \~ 100th Black Market<br>
 Bulletstorm<br>
 Bulworth<br>
+Bunderkin<br>
 Bungaku Shoujo to Osananajimi-kun<br>
 Bungou Stray Dogs Wan!<br>
 Bungou Stray Dogs: BEAST<br>
 Bunny Garden 2<br>
 Bunny Hunter<br>
+Bunny Invasion<br>
 Bunny Road Trip<br>
 BunnyBuns<br>
 BunnyStein Fantasy<br>
-Bunshinsaba vs Sadako<br>
 Bunshinsaba vs Sadako 2<br>
+Bunshinsaba vs Sadako<br>
 BurgerBall<br>
+BURN NOR BLAZE<br>
 Burn Notice<br>
 Burning Force<br>
 Burrito Bison Revenge<br>
@@ -2465,8 +2608,8 @@ Burrow's End<br>
 Bus Fart<br>
 Busaneko ni Kaerareta Kiyowa Reijou desu ga, Saikyou no Gunjin Koushaku ni Hirowarete Kizetsu Sunzen desu<br>
 Bushido Ball<br>
-Bushido Blade<br>
 Bushido Blade 2<br>
+Bushido Blade<br>
 Bushworld Adventures<br>
 Business Bitch Chara de H na Haishin Shiteru Dake de Honto (Real) wa Shojo nan desu kedo!<br>
 Busou Shoujotai Blade☆Briders<br>
@@ -2474,6 +2617,7 @@ Busting<br>
 Busy Busses<br>
 But I Already Romanced Him!<br>
 But I'm a Cheerleader<br>
+Butsu Zone<br>
 Butt Attack Punisher Girl Gautaman<br>
 Butterfly Tale<br>
 Buttobi! Harpy Girl<br>
@@ -2498,6 +2642,7 @@ Bärtil<br>
 Bécassine<br>
 C.A.T. Cyber Attack Team<br>
 C.H.O.M.P.S.<br>
+C.H.U.D. II: Bud the Chud<br>
 C.H.U.E.C.O<br>
 Cabaret<br>
 Cacophony<br>
@@ -2517,12 +2662,15 @@ Calico<br>
 Calimero<br>
 Call Me by Your Name<br>
 Call of Dragons<br>
+Call of Duty: Heroes<br>
 Call of Duty: Modern Warfare 4<br>
 Call of Duty: Roads to Victory<br>
+Call of Duty: Siege<br>
 Call of Duty: Strike Team<br>
 Call Up Girls<br>
 Caltiki - il mostro immortale<br>
 Camouflage<br>
+Camp Half-Blood<br>
 Camp Hyrule<br>
 Camp Pikachu<br>
 Camp Rock 2: The Final Jam<br>
@@ -2531,6 +2679,7 @@ Campanella 2<br>
 Campanella 3<br>
 Campione! Lord of Realms<br>
 Can an Otaku Like Me Really Be an Idol!?<br>
+Can This Love Be Translated?<br>
 Can You Catch a Mermaid With a Fishing Rod?<br>
 Can You Turn Down Freshly Baked Bread?<br>
 Can Your Pet?<br>
@@ -2546,8 +2695,8 @@ Candyman: Farewell to the Flesh<br>
 Cani arrabbiati<br>
 Cannery Row<br>
 Cannibal Girls<br>
-Cannon<br>
 Cannon Master<br>
+Cannon<br>
 Canopy<br>
 Canuck Beyond<br>
 Capcom Fighting Evolution<br>
@@ -2571,8 +2720,8 @@ Captain America: Super Soldier<br>
 Captain America: The First Avenger<br>
 Captain America: The Winter Soldier<br>
 Captain Barbell<br>
-Captain Battle<br>
 Captain Battle Jr.<br>
+Captain Battle<br>
 Captain Biceps<br>
 Captain Blood (1922)<br>
 Captain Blood (Game)<br>
@@ -2597,8 +2746,8 @@ Capy Castaway<br>
 Car Baby<br>
 Car Battler Joe<br>
 Caravana 2000<br>
-Card Shark<br>
 Card Shark (Game)<br>
+Card Shark<br>
 Cardfight!! Vanguard G: Stride to Victory!!<br>
 Cards on the Table<br>
 Care Bears (DiC)<br>
@@ -2626,25 +2775,32 @@ Cartagra: Tsuki Gurui no Yamai (OVA)<br>
 Cartoon All-Stars to the Rescue<br>
 Cartoon Hell<br>
 Cartoon Network Block Party<br>
+Cartoon Network Match Land<br>
 Cartoon Network: Punch Time Explosion<br>
 Cartoon Planet<br>
 Cartoon Wars: Gunner<br>
 Cashback<br>
-Casino<br>
+CASHERO<br>
+Casina: The Forgotten Comedy<br>
 Casino Royale<br>
+Casino<br>
 Casper's Scare School<br>
 Cassandra<br>
+Cassette Beasts 2002<br>
 Casseurs Flowters<br>
 Castaway on the Moon<br>
 Castle Crashing the Beard<br>
 Castle Hero<br>
 Castle of Illusion Starring Mickey Mouse<br>
+Castlebound<br>
 Castlevania Judgment<br>
 Castlevania: Dawn of Sorrow<br>
 Castlevania: Harmony of Despair<br>
 Castlevania: Legacy of Darkness<br>
 Castlevania: Order of Shadows<br>
 Casualties of War<br>
+CAT and MOUSE<br>
+Cat Cafe<br>
 Cat Nine<br>
 Cat on a Hot Tin Roof<br>
 Cat People (1982)<br>
@@ -2655,12 +2811,14 @@ Catchphrase<br>
 Catenaccio<br>
 Catene<br>
 Catman<br>
+Cato: Buttered Cat<br>
 Cats & Dogs: The Revenge of Kitty Galore<br>
 Cattrap<br>
 Catwoman: Hunted<br>
 Caught Stealing<br>
 Cause for Concern<br>
 Cave Club<br>
+Cave Dweller<br>
 Cave of the Word Wizard<br>
 CD-Man<br>
 Cecil B. Demented<br>
@@ -2671,7 +2829,9 @@ Celebrity<br>
 Celeste 64: Fragments of the Mountain<br>
 Celestia: Chain of Fate<br>
 Cell to Singularity - Evolution Never Ends<br>
+Cellbound<br>
 Cemetery Boys<br>
+Centipede<br>
 Cereal Mascots<br>
 Ceres Fauna Ch.<br>
 CFL<br>
@@ -2680,9 +2840,11 @@ Chadou Yamato Nadeshiko NTR<br>
 Chained Together<br>
 Chainkata<br>
 ChainmailChasers<br>
+Chainsaw Man Devil Crush<br>
 Chairlift<br>
 Chalvo 55: Super Puzzle Action<br>
 Chamber of Horrors<br>
+Chameleon Twist 2<br>
 Chameleon<br>
 Champ'd Up<br>
 Champignac<br>
@@ -2713,6 +2875,7 @@ Charulata<br>
 Chase a Rainbow<br>
 Chasing Amy<br>
 Chasing Dogma<br>
+Chasing Summer's Tail<br>
 Chasing Tails (Manhwa)<br>
 Che ora è<br>
 Cheat Skill o Moratta Ore ga Slime nanka ni Makeru Wake Nai daro!<br>
@@ -2727,13 +2890,14 @@ Cheer Up!: Love and Pompoms<br>
 Cheer Up, Brother In Law<br>
 Cheer!<br>
 Cheering for the Rockets<br>
-Cheers<br>
 Cheers to Bears!<br>
+Cheers<br>
 Cheese Cat-Astrophe Starring Speedy Gonzales<br>
 Cheese Rolling<br>
 Cheesy<br>
 Chef Life: A Restaurant Simulator<br>
 Cherry & GAL's↑↑<br>
+Cherry on Top<br>
 Chespirito (TV)<br>
 Chester Cheetah: Too Cool to Fool<br>
 Chew Man Fu<br>
@@ -2742,6 +2906,7 @@ Chibi-Robo! Photo Finder<br>
 Chibi-Robo! Zip Lash<br>
 Chibion<br>
 Chicago Party Aunt<br>
+Chiccha na Hanayome \~Mada Mada Tsubomi da mon\~<br>
 Chicchakute Dekakute Kawaii Nanase-san o Kanchigai Motokare kara Ubatte Shiawase ni Suru<br>
 Chicha, Tato y Clodoveo, de profesión sin empleo<br>
 Chichi Ari Tani Ari<br>
@@ -2758,6 +2923,7 @@ Chickiepoo & Fluff: Backyard Detectives<br>
 Chico Bento e a Goiabeira Maraviósa<br>
 Chico Bento Moço<br>
 Chiisana Bokura no Ohime-sama.<br>
+Chijoku no Office \~Joseikasareta Powerhara Joshi\~<br>
 Chika Tougijou Sen - Underground Colosseum Sen<br>
 Child Rebel Soldier<br>
 Child's Play 3<br>
@@ -2766,10 +2932,14 @@ Children of Men<br>
 Children of the Corn<br>
 Children of the Red King<br>
 Children Shouldn't Play with Dead Things<br>
+Childrens Hospital<br>
 Chilsu and Mansu<br>
 Chimidoro Ice-cream<br>
 Chimikko Bakunyuu Hakase no Seiheki<br>
 Chimikko Bakunyuu Hakase no Shiiku<br>
+Chimptopia<br>
+Chin Pub!<br>
+China 9, Liberty 37<br>
 China Rich Girlfriend<br>
 China Warrior<br>
 Chinatown<br>
@@ -2785,6 +2955,9 @@ Chisel<br>
 Chizuko's Younger Sister<br>
 Chloe & Amber<br>
 Chloe x Halle<br>
+Chocobo Racing<br>
+Chocobo's Dungeon 2<br>
+Chocolat (Novel)<br>
 Choose Me<br>
 Chop Socky Chooks<br>
 Choro Mesu Days<br>
@@ -2795,6 +2968,12 @@ Choubatsu Bou -β-<br>
 Chouchou Nannan<br>
 Choujuu Sentai Liveman<br>
 Chouzetsu Hatsujou! Gakuen Bunny-bu<br>
+Christmas Art Contest 2020<br>
+Christmas Art Contest 2021<br>
+Christmas Art Contest 2022<br>
+Christmas Art Contest 2023<br>
+Christmas Art Contest 2024<br>
+Christmas Art Contest 2025<br>
 Christmas Crisis<br>
 Christmas Evil<br>
 Christmas Is Here Again<br>
@@ -2810,13 +2989,14 @@ Chrono Gear: Warden of Time<br>
 Chronotron<br>
 Chronus Arc<br>
 Chubby Mermaid<br>
-Chuck Rock<br>
 Chuck Rock II: Son of Chuck<br>
+Chuck Rock<br>
 Chuck's Challenge 3D<br>
 Chuck's Choice<br>
 Chuckie Egg<br>
 Chucklewood Critters<br>
 Chulip x Wonder! \~Kiss Shinaito Derarenai Heya\~<br>
+Chuzzle<br>
 CID the Dummy<br>
 Cidade Invisível<br>
 Cinderella at 2 A.M.<br>
@@ -2827,6 +3007,7 @@ Cinema Paradiso<br>
 Circle Crusher Kurosaki-kun ni o Mochi Kaeri Kara no Dekiai Sare Chaimashita<br>
 Circulatory System<br>
 Circus Charlie<br>
+Citizen Toxie: The Toxic Avenger IV<br>
 Citizens of Earth<br>
 Citrussian Moon<br>
 City Hall<br>
@@ -2838,16 +3019,19 @@ City of Sand<br>
 City of Secrets<br>
 City of Women<br>
 Civilian A<br>
-Civilization IV<br>
 Civilization IV: Colonization<br>
+Civilization IV<br>
 Civilization Revolution<br>
 CJ-7<br>
+Claire a la Mode<br>
 Claire-chan Shiiku Nikki -Kabutomushi Shoujo ni Osewa Saretemasu-<br>
 Clangers<br>
 Clannad (Band)<br>
 Clarice<br>
+Clash at Demonhead<br>
 Clash Heroes<br>
 Clash Mini<br>
+Clash of Critters<br>
 Clash Quest<br>
 Class no Anoko wa Ningen o Yameta Ushinyuu Benjo<br>
 Class no Bitch ni Osananajimi dato Baretakunai‼<br>
@@ -2883,6 +3067,7 @@ Close to You (Nintendo)<br>
 Closed Game<br>
 Cloud Horizon<br>
 Cloudberry Kingdom<br>
+Clover Memory's<br>
 Club Penguin Island<br>
 Club Penguin: Elite Penguin Force: Herbert's Revenge<br>
 Club Penguin: Game Day!<br>
@@ -2891,6 +3076,7 @@ Clubhouse Games: 51 Worldwide Classics<br>
 Clue (1985)<br>
 Clue FX<br>
 Clue Master Detective<br>
+Cluedo Mobile (2016)<br>
 Clueless<br>
 Clutch Cargo<br>
 Clyde Fans<br>
@@ -2901,7 +3087,9 @@ Cobra Mission: Panic in Cobra City<br>
 Cobra vs. Ninja<br>
 Cocaine Shark<br>
 Cockfighter<br>
+Cockneys vs Zombies<br>
 Coco 2<br>
+CoComelon: The Movie<br>
 Cocoromake Cosmetica<br>
 Cocoron<br>
 Code Geass: Lancelot & Guren<br>
@@ -2930,6 +3118,7 @@ Colossal Cave Adventure<br>
 Colossus: The Forbin Project<br>
 Columns Crown<br>
 Columns III<br>
+Columns<br>
 Combat Heroes<br>
 Come and See<br>
 Comic Jumper: The Adventures of Captain Smiley<br>
@@ -2939,27 +3128,29 @@ Commander Keen in Aliens Ate My Babysitter!<br>
 Commander Keen in Keen Dreams<br>
 Commander Steel<br>
 Commando (Capcom)<br>
+Commando Inferno<br>
 Comme une image<br>
 Commons no Ma<br>
 Company Flow<br>
 Compared Child<br>
+CONA<br>
 Conan the Barbarian (1982)<br>
 Conan the Destroyer<br>
 Concrete Genie<br>
 Confidential<br>
 Conflict: Desert Storm<br>
-Congo<br>
 Congo Bongo<br>
+Congo<br>
 Conker's Pocket Tales<br>
 Conquer the Game With the Best Web Novels<br>
 Conquer the World♥ With One Bottle of Potion<br>
 Conquering My Own Horror Novel<br>
 Conquest of the Planet of the Apes<br>
 Conspiracy<br>
-Constantine<br>
 Constantine (TV)<br>
 Constantine: City of Demons<br>
 Constantine: The House of Mystery<br>
+Constantine<br>
 Content King<br>
 Contra ReBirth<br>
 Contraband<br>
@@ -2973,22 +3164,23 @@ Convoy<br>
 Cookie Run India<br>
 Cookie Run: Classic<br>
 Cookie Run: Crumble<br>
-Cookie Run: Kingdom<br>
 Cookie Run: Kingdom (China)<br>
+Cookie Run: Kingdom<br>
 Cookie Run: OvenBreak<br>
 Cookie Run: OvenSmash<br>
 Cookie Run: Puzzle World<br>
 Cookie Run: Tower of Adventures<br>
 Cookie Run: Witch's Castle<br>
 CookieWars<br>
-Cooking Dash<br>
 Cooking Dash 2016<br>
 Cooking Dash 2: DinerTown Studios<br>
 Cooking Dash 3 Thrills and Spills<br>
-Cool Boarders<br>
+Cooking Dash<br>
 Cool Boarders 2<br>
+Cool Boarders<br>
 Cool Hand Luke<br>
 Cool McCool<br>
+Cool na Eikoku Bishoujo wa Orenchi ni Homestay Shitai Rashii<br>
 Cool na Tsukishiro-san wa Ore ni dake Dere Kawaii<br>
 Cool Spot<br>
 Cool-kei Maid-san ni Meirei Shite Nakadashi SEX suru Hanashi<br>
@@ -2997,6 +3189,7 @@ Coonskin<br>
 Cooper's 9<br>
 Copa Toon 2010<br>
 Copa Toon Campeones<br>
+Copying Skills with Affinity!<br>
 Core Keeper<br>
 Corn Kidz 64<br>
 Coronation Street<br>
@@ -3005,6 +3198,7 @@ Corporal Cameron: A Tale of Macleod Trail<br>
 Corpse Party II: Darkness Distortion<br>
 CORPSE-PARTY (PC-98)<br>
 Corvette K-225<br>
+Cosmic Mimimi<br>
 Cosmo<br>
 Cosplay Josou de HHH!<br>
 Cosplay Shiteiru Toki wa Hitozuma de wa Arimasen<br>
@@ -3013,10 +3207,11 @@ Costte!! Toilet no Hanako-kun<br>
 Costume Quest 2<br>
 Cotton 2: Magical Night Dreams<br>
 Cotton Boomerang<br>
-Cotton Reboot!<br>
 Cotton Reboot! High Tension!<br>
+Cotton Reboot!<br>
 Cotton Rock 'n' Roll: Superlative Night Dreams<br>
 Cotus & Léon<br>
+Counter-Strike<br>
 Countess Dracula<br>
 Countryman<br>
 Countryside Grandpa<br>
@@ -3030,30 +3225,35 @@ Cracks<br>
 CraftCraft: Fantasy Merchant Simulator<br>
 Cranium<br>
 Crank: High Voltage<br>
+Crankin's Time Travel Adventure<br>
+Crash (K-Drama)<br>
+Crash 2 (K-Drama)<br>
 Crash B-Daman<br>
 Crash Bandicoot Nitro Kart 3D<br>
 Crash Bandicoot Purple: Ripto's Rampage<br>
 Crash Canyon<br>
 Crash Comics Adventures<br>
-Crash Course<br>
 Crash Course in Romance<br>
+Crash Course<br>
 Crash of the Titans (DS)<br>
+Crash Season 2: Fury Road<br>
 Crayon Shin-chan: My Moving Story! Cactus Large Attack!<br>
 Crayon Shin-chan: Pursuit of the Balls of Darkness<br>
 Crazy Cheebo: Puzzle Party<br>
 Crazy Climber<br>
 Crazy Coital Death Party<br>
-Crazy Frog Racer<br>
 Crazy Frog Racer 2<br>
+Crazy Frog Racer<br>
 Crazy Galaxy<br>
 Crazy Love<br>
 Crazy Taxi 2<br>
 Crazy Taxi 3: High Roller<br>
 Crazy Taxi: World Tour<br>
+Creatures of Sonaria<br>
 Creep 2<br>
 CreepCast<br>
-Creepy<br>
 Creepy Pharmacist: All My Patients Are Horrific<br>
+Creepy<br>
 Crew Girl<br>
 Crime Boss: Rockay City<br>
 Crime Zone<br>
@@ -3061,9 +3261,10 @@ Crimebuster<br>
 CRIMEHOT<br>
 Crimezone<br>
 Criminal Girls X<br>
-Crimson Waves on the Emerald Sea<br>
 Crimson Waves on the Emerald Sea: Amaranthine Moon<br>
+Crimson Waves on the Emerald Sea<br>
 Crisis on the Planet of the Apes VR<br>
+Criticom<br>
 Croc 2<br>
 Crocodile Dundee<br>
 Cronos: The New Dawn<br>
@@ -3072,9 +3273,11 @@ Cross Dressing Therapy<br>
 Cross Impact<br>
 Cross Love<br>
 Cross Manage<br>
+Cross My Heart \~Tsundere Fuuki Iin to Kinpatsu Bishoujo Ryuugakusei\~<br>
 CROSS TAILS<br>
-Crossed<br>
+Crossed 3D<br>
 Crossed: Psychopath<br>
+Crossed<br>
 Crosses<br>
 Crossfire<br>
 Crossing Souls<br>
@@ -3090,28 +3293,32 @@ Crush and Burn<br>
 Crush the Castle 2<br>
 Crushing Force<br>
 CRYMELIGHT<br>
-Crypt<br>
 Crypt Killer<br>
+Crypt<br>
 Crysis 2<br>
 Crysis 3<br>
 Crysis Warhead<br>
 Crystal Castles<br>
 Crystal Crisis<br>
+Crystal Defenders<br>
 Crystal Lake<br>
 Crystal Maze<br>
 Crystal of Atlan<br>
 Crystal Story<br>
 Crystalis<br>
+CtG -Zero kara Sodateru Dennou Shoujo-<br>
 Cthulhu Saves Christmas<br>
 CU-NO<br>
 Cube (1997)<br>
 Cubic Ninja<br>
+Cueio<br>
 Cujo<br>
 Cul-de-Sac Smash<br>
 Culdcept Revolt<br>
 Cult Jump<br>
 Cult of Chucky<br>
 CULTIC<br>
+Cum Zone<br>
 Cumming Your Way<br>
 Cunk On Everything<br>
 Cunt Boy, Slit Boy<br>
@@ -3130,9 +3337,15 @@ Cy Girls<br>
 Cyberdillo<br>
 Cyberpunk 2013<br>
 Cyberpunk 2020<br>
+Cyberpunk 2077: Kickdown<br>
+Cyberpunk 2077: Trauma Team<br>
+Cyberpunk 2077: XOXO<br>
+Cyberpunk 2077: Your Voice<br>
 Cyberpunk RED<br>
+Cyberpunk TCG<br>
 Cyberpunk: Edgerunners MADNESS<br>
 CyberTiger<br>
+Cyborg Jiichan G<br>
 Cyborg Roggy<br>
 Cybot Robotchi<br>
 Cylcia=Code<br>
@@ -3140,6 +3353,7 @@ Cypher<br>
 Czarface<br>
 Cédric<br>
 D (Game)<br>
+D.P.<br>
 D12<br>
 D1AL-ogue<br>
 D4DJ -4-koma mix!-<br>
@@ -3155,10 +3369,10 @@ Da Li Si Rizhi<br>
 Da Vinci's City Hall<br>
 Da Vinci's Inquest<br>
 Dachou Juujin no Hachamecha Musou: Aho Kawaii Saikyou Shuzoku no Leader ni Narimashita<br>
-Dad<br>
 Dad 'n Me<br>
 Dad (1989)<br>
 Dad Joins the Chat<br>
+Dad<br>
 Daddy Issues<br>
 Daddy Longlegs<br>
 Daddy Love<br>
@@ -3166,26 +3380,29 @@ Daddy's Boy (Hotcha)<br>
 Dadish 2<br>
 Dadish 3<br>
 Dadish 3D<br>
-Daemon<br>
-Daemon X Machina<br>
 Daemon X Machina: Titanic Scion<br>
+Daemon X Machina<br>
+Daemon<br>
 Daffy Duck in Hollywood<br>
 Daffy Duck: Fowl Play<br>
 Daffy Duck: The Marvin Missions<br>
+Dai 2 Ji Super Robot Taisen OG<br>
 Dai no Otoko o Physical de Makashichau Futanari Musume<br>
 Daiakutou Shonen<br>
 Daigaku no Senpai to Nori de Kiss Shitetara Sono Hi no Uchi ni Issen Koechatta Hanashi<br>
-Daigasso! Band Brothers<br>
 Daigasso! Band Brothers P<br>
+Daigasso! Band Brothers<br>
 Daikensha-sama to Uma no Himitsu Recipe<br>
 Daily Dadish<br>
 Daily life with my succubus boss<br>
 Dairy Farmers Wei And Tao<br>
 Daisuki datta Senpai ga AV Haiyuu da nante Gaman dekiru to Omoimasu ka (Muri datta!!)<br>
+Daisuki Teddy<br>
 Daisuki! Yuri<br>
 Dakkoshite Gyu! \~Ore no Yome wa Dakimakura\~<br>
 Dame Kanshu x Shuujin -Gyakuten-<br>
 Damien: Omen II<br>
+Damien<br>
 DAMON and BABY<br>
 Dan Cooper<br>
 Dan Dare, Pilot of the Future<br>
@@ -3194,10 +3411,11 @@ Dance Dance Revolution: Winx Club<br>
 Dance of Death<br>
 Danchi Days<br>
 Danchi Gal wa Kyou mo Oya no Kaeri o Matte Inai<br>
+Dancing Birds<br>
 Dancing in the Dust<br>
-Dancing☆Star PreCure The Stage<br>
 Dancing☆Star PreCure The Stage 2<br>
 Dancing☆Star PreCure The Stage 3<br>
+Dancing☆Star PreCure The Stage<br>
 Dandelion (Hideaki Sorachi)<br>
 Dandy Ace<br>
 Dang!<br>
@@ -3238,12 +3456,15 @@ Dark Escape 4D<br>
 Dark Kingdom: Ingyaku no Himekishi to Gouyoku no Maou<br>
 Dark Lotus<br>
 Dark Ninja<br>
+Dark Pals<br>
 Dark Phoenix<br>
 Dark Rose Valkyrie<br>
+Dark Scavenger<br>
 Dark SNOW<br>
 Dark Star<br>
 Dark Water<br>
 Dark Widow<br>
+Darkbound<br>
 DarkElf<br>
 Darkened Skye<br>
 Darkenstein 3D<br>
@@ -3269,14 +3490,14 @@ Daughter-in-Law to the Mad Dog of Honor<br>
 Dauntless<br>
 Daunya-san to Kainushi-kun<br>
 Davey and Goliath<br>
-David<br>
 David, el Gnomo<br>
+David<br>
 Dawn of the Breakers<br>
-Dawn of the Dead<br>
 Dawn of the Dead (2004)<br>
-Dawn of the Planet of the Apes<br>
+Dawn of the Dead<br>
 Dawn of the Planet of the Apes (Comic)<br>
 Dawn of the Planet of the Apes: Firestorm<br>
+Dawn of the Planet of the Apes<br>
 Daxter<br>
 Day 7<br>
 Day Dreamin' Davey<br>
@@ -3284,18 +3505,20 @@ Day of the Dead<br>
 DayJobÜ<br>
 Days of Being Wild<br>
 Days with Ollie<br>
+Daystone<br>
+Daywalker<br>
 Daze Before Christmas<br>
 Dazed and Confused<br>
 Dazzling Breath<br>
-DC League of Super-Pets<br>
 DC League of Super-Pets: The Adventures of Krypto and Ace<br>
+DC League of Super-Pets<br>
 DC Nation Shorts<br>
-DC Super Hero Girls<br>
 DC Super Hero Girls: Hero of the Year<br>
 DC Super Hero Girls: Intergalactic Games<br>
 DC Super Hero Girls: Legends of Atlantis<br>
 DC Super Hero Girls: Super Hero High<br>
 DC Super Hero Girls: Teen Power<br>
+DC Super Hero Girls<br>
 DC Worlds Collide<br>
 DC X Sonic the Hedgehog<br>
 DC's Justice League: Cosmic Chaos<br>
@@ -3310,8 +3533,8 @@ Dead Cross<br>
 Dead Dating<br>
 Dead Format<br>
 Dead Island: Riptide<br>
-Dead Man<br>
 Dead Man's Bones<br>
+Dead Man<br>
 Dead Men Don't Wear Plaid<br>
 Dead of the Brain<br>
 Dead or Alive: Dimensions<br>
@@ -3324,7 +3547,9 @@ Dead Sara<br>
 Dead Shell<br>
 Dead Silence<br>
 Dead Sushi<br>
+Dead-End Job<br>
 Deadlock (Manga)<br>
+Deadly 30<br>
 Deadly Eyes<br>
 Deadly Towers<br>
 Deadpool & Wolverine<br>
@@ -3354,6 +3579,7 @@ Death of a Unicorn<br>
 Death on the Nile<br>
 Death Proof<br>
 Death Race 2000<br>
+Death Ray Manta<br>
 Death Stranding Mosquito<br>
 Death Weekend<br>
 Deathdream<br>
@@ -3382,6 +3608,7 @@ Defendor<br>
 Defense Mechanism<br>
 Defunct<br>
 Deiland<br>
+Dekachichi Gal na Shinyuu no Imouto ni Nukaremakuutta nante Zettai ni Ienai!<br>
 Dekachin Futanari Gal<br>
 Dekakute Eroi Doukyuusei<br>
 Dekakute Eroi Gal<br>
@@ -3389,7 +3616,9 @@ Dekanomos<br>
 Dekapai Atashiko Haishinsha ni Nama Dildo no Pet ni Sarechaimashita \~Anta no Chinpo mo Jinsei mo Atashira no Mon dakara ne\~<br>
 Dekapai Kakutouka no Kutsujyokuteki Haiboku Monogatari<br>
 Dekapai♥Namaiki♥Imouto Maou♥ \~Dekachin♂Gachi Iki Toubatsuki\~<br>
+Dekiai Koubi<br>
 Dekka wa Kuuruna Osananajimi wa, Boku wo Dorodoro ni Amayakasu<br>
+Dekkai Gyaru to Chicchai Gyaru ga Shitsuren Shita Ore no Shinkyo ni Iribitatteiru<br>
 Delibunny<br>
 Delicate Condition<br>
 Delicious Party♡PreCure: Dreaming♡Children's Lunch!<br>
@@ -3398,22 +3627,26 @@ DeliHeal Yondara, Choroi Ouji-sama ga Kita Hanashi<br>
 Deliver Us to Evil<br>
 Deliverance<br>
 Delivery Man<br>
+Delivery Matching<br>
 Dellamorte Dellamore<br>
 Delta-17<br>
+Delusion<br>
 Dementia<br>
+Demian: The Story of Emil Sinclair's Youth<br>
 Demiourgos no Musume: Hitomi no Naka no Miko Hime<br>
 Demon Chaos<br>
 Demon City Shinjuku<br>
 Demon Seed<br>
 Demon Slayer: Kimetsu no Yaiba - Sweep the Board!<br>
-Demon Slayer: Kimetsu no Yaiba - The Hinokami Chronicles<br>
 Demon Slayer: Kimetsu no Yaiba - The Hinokami Chronicles 2<br>
+Demon Slayer: Kimetsu no Yaiba - The Hinokami Chronicles<br>
 Demon Tides<br>
 Demon's Crest<br>
 Demoniac<br>
 Demonic Kiss: Unleashed<br>
-Demons<br>
 Demons 2<br>
+DEMONS' NIGHT FEVER<br>
+Demons<br>
 Demonwarp<br>
 DemVAMPS<br>
 Dengeki Bunko: Fighting Climax<br>
@@ -3437,6 +3670,7 @@ Dersu Uzala<br>
 Descendants of the Sun<br>
 Descendants: The Rise of Red<br>
 Descendants: Wicked Wonderland<br>
+Desert Child<br>
 Desert Demolition Starring Road Runner and Wile E. Coyote<br>
 Desert Sessions<br>
 Desert Speedtrap Starring Road Runner and Wile E. Coyote<br>
@@ -3451,6 +3685,7 @@ Destined With You<br>
 Destino<br>
 Destiny's Child<br>
 Destrega<br>
+Destro 246<br>
 Destroy All Monsters<br>
 Detective Conan: Black Iron Submarine<br>
 Detective Conan: Captured in Her Eyes<br>
@@ -3509,32 +3744,34 @@ Diary of a Wimpy Kid (2010)<br>
 Diary of a Wimpy Kid (2021)<br>
 Diary of a Wimpy Kid Christmas: Cabin Fever<br>
 Diary of a Wimpy Kid: Dog Days<br>
-Diary of a Wimpy Kid: Rodrick Rules<br>
 Diary of a Wimpy Kid: Rodrick Rules (2022)<br>
+Diary of a Wimpy Kid: Rodrick Rules<br>
 Diary of a Wimpy Kid: The Last Straw<br>
 Diary of a Wimpy Kid: The Long Haul<br>
+Dice de Chocobo<br>
 Dice Gambit<br>
 Dice with Death<br>
 Dick Donovan: The Glasgow Detective<br>
 Dick Me Deeply Even Though You're Hung and Scary<br>
 Did it Work<br>
+Did You Hear About Mimi Green?<br>
 Diddl<br>
 Diddy Kong Pilot<br>
 Didi - Der Doppelgänger<br>
-DIE<br>
 Die Abenteuer des Prinzen Achmed<br>
 Die Bremer Stadtmusikanten<br>
 Die Hard (Game)<br>
-DIE!Namite<br>
 DIE!Namite Lives!<br>
+DIE!Namite<br>
 Die2Nite<br>
+DIE<br>
 Diego (Manhwa)<br>
 Dies Iræ<br>
 Diet-trooper! Carrotman! \~ The Invasion of Lardron! Unhealthy Food Takes Over The World!? \~<br>
 Digimon Adventure 01<br>
-Digimon Adventure 02<br>
 Digimon Adventure 02: Digimon Hurricane Touchdown!! Supreme Evolution!! The Golden Digimentals<br>
 Digimon Adventure 02: THE BEGINNING<br>
+Digimon Adventure 02<br>
 Digimon Adventure tri.<br>
 Digimon Adventure: Last Evolution Kizuna<br>
 Digimon Crusader<br>
@@ -3547,10 +3784,11 @@ Digimon Savers the Movie: Ultimate Power! Activate Burst Mode!!<br>
 Digimon Savers: Another Mission<br>
 Digimon Story: Lost Evolution<br>
 Digimon World 3<br>
+Digital Circus: SIDESHOW<br>
 Digital Underground<br>
 Diletto secret of eden<br>
 Dilwale Dulhania Le Jayenge<br>
-Diner<br>
+Din-Din<br>
 Diner Dash (2014)<br>
 Diner Dash (Facebook)<br>
 Diner Dash 3: Flo on the Go<br>
@@ -3559,6 +3797,7 @@ Diner Dash 5: BOOM!<br>
 Diner DASH Adventures<br>
 Diner Dash: Grilling Green<br>
 Diner Dash: Rush<br>
+Diner<br>
 DinerTown Detective Agency<br>
 DinerTown Tycoon<br>
 Dink Smallwood<br>
@@ -3577,8 +3816,8 @@ Dirty Dancing<br>
 Dirty Laundry<br>
 Dirty Pair: Affair of Nolandia<br>
 Dirty Pair: Flight 005 Conspiracy<br>
-Dirty Pair: Project Eden<br>
 Dirty Pair: Project Eden (Game)<br>
+Dirty Pair: Project Eden<br>
 Dirty Talk Buddies<br>
 Disenchanted<br>
 Disgaea Infinite<br>
@@ -3632,6 +3871,8 @@ Do Sukebe Kunoichi Momoka-san Chibi Deshi no Dekachin ga Kimochi Yosugite Dekash
 Do the Right Thing<br>
 Do You Like Brahms?<br>
 Do! Run Run<br>
+Do-M Gyaru no Himekawa-san ♡<br>
+Do-M Joshi to Gakkari Joou-sama<br>
 DOA: Dead or Alive<br>
 Doctor Aybolit<br>
 Doctor De Soto<br>
@@ -3639,8 +3880,9 @@ Doctor Dolittle<br>
 Doctor Doom's Fearfall<br>
 Doctor Hauzer<br>
 Doctor Omega<br>
-Doctor Proctor's Fart Powder<br>
+Doctor on the Edge<br>
 Doctor Proctor's Fart Powder: Time-Travel Bath Bomb<br>
+Doctor Proctor's Fart Powder<br>
 Doctor Snuggles<br>
 Doctor Strange (2016)<br>
 Doctor Strange in the Multiverse of Madness<br>
@@ -3676,6 +3918,8 @@ Dog Day Afternoon<br>
 Dog Eat Dog World<br>
 Dog Needs Owner<br>
 Dog on Patrol<br>
+Dog Soldier<br>
+Dog Soldiers<br>
 Dog's Life<br>
 Doga of the Great Arch<br>
 Dogengers<br>
@@ -3696,6 +3940,7 @@ Dokibird Ch.<br>
 Dokidoki★Girls Dance Club<br>
 Dokkaebi Ritual<br>
 Dokkiri Donkey<br>
+Doku Doku Mori Mori<br>
 Dokushin Kizoku wa Isekai o Ouka Suru \~Kekkon Shinai Otoko no Yuuga na Ohitori-sama Life\~<br>
 Dolan<br>
 Dolfje Weerwolfje<br>
@@ -3712,10 +3957,10 @@ Don Camillo<br>
 Don Juan des Flots<br>
 Don't Bother to Knock<br>
 Don't Breathe<br>
-Don't Escape<br>
 Don't Escape 2<br>
 Don't Escape 3<br>
 Don't Escape: 4 Days to Survive<br>
+Don't Escape<br>
 Don't Fall for the Villainess<br>
 Don't Get Me Wrong, Boss!<br>
 Don't Let It Starve<br>
@@ -3734,12 +3979,12 @@ Donkey Kong Circus<br>
 Donkey Kong Hockey<br>
 Donkey Kong Jr. Math<br>
 Donkey Kong Jungle Action Special<br>
-Donkey Kong Land<br>
 Donkey Kong Land 2<br>
 Donkey Kong Land III<br>
-Donkey Konga<br>
+Donkey Kong Land<br>
 Donkey Konga 2<br>
 Donkey Konga 3: Tabehōdai! Haru Mogitate 50 Kyoku<br>
+Donkey Konga<br>
 Donkey Xote<br>
 Donna Onegai demo Kiite Kureru Doukyusei to Tsukiattara Noumiso Hakai Sareta Ohanashi<br>
 Donner and Blitzen<br>
@@ -3758,8 +4003,8 @@ Doppio Senso<br>
 Dora and Friends: Into the City!<br>
 Dora and the Lost City of Gold<br>
 Dorabase: Doraemon Super Baseball Gaiden<br>
-Doraemon Story of Seasons<br>
 Doraemon Story of Seasons: Friends of the Great Kingdom<br>
+Doraemon Story of Seasons<br>
 Doraemon Yuujou Densetsu<br>
 Dorami & Doraemons: Robot School's Seven Mysteries<br>
 Dorami & Doraemons: Space Land's Critical Event<br>
@@ -3809,13 +4054,13 @@ Dr. Rin ni Kiite Mite!<br>
 Dr. Slump (1997)<br>
 Dr. Slump and Arale-chan: N-cha! Clear Skies Over Penguin Village<br>
 Dr. Slump and Arale-chan: N-cha!! Excited Heart of Summer Vacation<br>
-Dr. Slump Arale-chan<br>
 Dr. Slump Arale-chan: Hello! Wonder Island<br>
 Dr. Slump Arale-chan: Hoyoyo! The City of Dreams, Mechapolis<br>
 Dr. Slump Arale-chan: Hoyoyo! The Treasure of Nanaba Castle<br>
 Dr. Slump Arale-chan: Hoyoyo!! Follow the Rescued Shark...<br>
 Dr. Slump Arale-chan: Hoyoyo, The Great Race Around the World<br>
 Dr. Slump Arale-chan: N-cha! From Penguin Village With Love<br>
+Dr. Slump Arale-chan<br>
 Dr. Slump: Arale's Surprise Burn<br>
 Dr. Slump: Dr. Mashirito and Abale-chan<br>
 Dr. Slump: Hoyoyo! Space Adventure<br>
@@ -3828,15 +4073,15 @@ Dr.B-PANG<br>
 DRACOMATON<br>
 Dracula A.D. 1972<br>
 Dracula: Sovereign of the Damned<br>
+Draculius<br>
 Drag'n Wash<br>
-Dragon<br>
 Dragon Ball 3: Gokuden<br>
 Dragon Ball Gekishin Squadra<br>
 Dragon Ball GT: Final Bout<br>
 Dragon Ball GT: Transformation<br>
 Dragon Ball Kai: Ultimate Butoden<br>
-Dragon Ball Origins<br>
 Dragon Ball Origins 2<br>
+Dragon Ball Origins<br>
 Dragon Ball Super Divers<br>
 Dragon Ball Z (Arcade)<br>
 Dragon Ball Z 2: Super Battle<br>
@@ -3846,10 +4091,10 @@ Dragon Ball Z II: Gekishin Freeza<br>
 Dragon Ball Z III: Ressen Jinzouningen<br>
 Dragon Ball Z: Attack of the Saiyans<br>
 Dragon Ball Z: BATTLE OF Z<br>
-Dragon Ball Z: Budokai<br>
 Dragon Ball Z: Budokai 3<br>
-Dragon Ball Z: Budokai Tenkaichi<br>
 Dragon Ball Z: Budokai Tenkaichi 3<br>
+Dragon Ball Z: Budokai Tenkaichi<br>
+Dragon Ball Z: Budokai<br>
 Dragon Ball Z: Burst Limit<br>
 Dragon Ball Z: Buu's Fury<br>
 Dragon Ball Z: Buyuu Retsuden<br>
@@ -3865,21 +4110,21 @@ Dragon Ball Z: Infinite World<br>
 Dragon Ball Z: Kyoushuu! Saiyan<br>
 Dragon Ball Z: Legendary Super Warriors<br>
 Dragon Ball Z: Sagas<br>
-Dragon Ball Z: Shin Budokai<br>
 Dragon Ball Z: Shin Budokai - Another Road<br>
+Dragon Ball Z: Shin Budokai<br>
 Dragon Ball Z: Shin Butoden<br>
-Dragon Ball Z: Super Butoden<br>
 Dragon Ball Z: Super Butoden 2<br>
 Dragon Ball Z: Super Butoden 3<br>
+Dragon Ball Z: Super Butoden<br>
 Dragon Ball Z: Super Gokuden — Kakusei-Hen<br>
 Dragon Ball Z: Super Gokuden — Totsugeki-Hen<br>
-Dragon Ball Z: Supersonic Warriors<br>
 Dragon Ball Z: Supersonic Warriors 2<br>
+Dragon Ball Z: Supersonic Warriors<br>
 Dragon Ball Z: Taiketsu<br>
 Dragon Ball Z: Tenkaichi Tag Team<br>
 Dragon Ball Z: The History of Trunks<br>
-Dragon Ball Z: The Legacy of Goku<br>
 Dragon Ball Z: The Legacy of Goku II<br>
+Dragon Ball Z: The Legacy of Goku<br>
 Dragon Ball Z: The Return of Cooler<br>
 Dragon Ball Z: Ultimate Battle 22<br>
 Dragon Ball Z: Ultimate Tenkaichi<br>
@@ -3887,8 +4132,8 @@ Dragon Ball: Advanced Adventure<br>
 Dragon Ball: Daimaō Fukkatsu<br>
 Dragon Ball: Dragon Daihikyou<br>
 Dragon Ball: Mystical Adventure<br>
-Dragon Ball: Raging Blast<br>
 Dragon Ball: Raging Blast 2<br>
+Dragon Ball: Raging Blast<br>
 Dragon Ball: Revenge of King Piccolo<br>
 Dragon Ball: Shenlong no Nazo<br>
 Dragon Ball: Sparking! ZERO<br>
@@ -3898,41 +4143,53 @@ Dragon Ball: Zenkai Battle<br>
 Dragon Boy (Manga)<br>
 Dragon Boy 2<br>
 Dragon Bros<br>
-Dragon Buster<br>
 Dragon Buster II: Yami no Fuuin<br>
+Dragon Buster<br>
 Dragon Hopper<br>
 Dragon Land<br>
+Dragon Mania Legends<br>
 Dragon Milk!!<br>
 Dragon Musume ni Naritaku nai!<br>
 Dragon Musume no Dokodemonai Zone<br>
 Dragon no I de Oyasumi<br>
+Dragon Poker<br>
+Dragon Prince Trilogy<br>
 Dragon Providence<br>
-Dragon Quest Monsters<br>
+Dragon Quest & Final Fantasy in Itadaki Street Portable<br>
 Dragon Quest Monsters 2<br>
+Dragon Quest Monsters<br>
 Dragon Route R<br>
 Dragon Sized!<br>
 Dragon Slayer IV: Drasle Family<br>
-Dragon Slayer: The Legend of Heroes<br>
 Dragon Slayer: The Legend of Heroes II<br>
+Dragon Slayer: The Legend of Heroes<br>
+Dragon Spirit: Legendary Tale of Mythical Adventure Chronicles<br>
+Dragon Spirit: The New Legend<br>
+Dragon Spirit<br>
 Dragon Story<br>
 Dragon Traveler<br>
 Dragon Valor<br>
 Dragon Waifu<br>
 Dragon's First Crush<br>
+DRAGON: A Game About a Dragon<br>
+Dragon<br>
 Dragonball Evolution (Game)<br>
 Dragons Forever<br>
+Dragons: Rise of Berk<br>
 Dragonslayer<br>
 Drain Gang<br>
 Drakan: The Ancients' Gates<br>
-Drake<br>
 Drake of the 99 Dragons<br>
+Drake<br>
 Draw a Stickman Epic<br>
-Drawful<br>
 Drawful 2<br>
+Drawful<br>
 Drawn to Life: SpongeBob SquarePants Edition<br>
 DRC Music<br>
 Dread Weight<br>
+Dream Along With Me<br>
 Dream of Gluttony<br>
+Dream of the Red Chamber<br>
 Dream Scenario<br>
 Dream SMP<br>
 Dream Street<br>
@@ -3943,10 +4200,12 @@ Dreams of Aether<br>
 Dreams on a Pillow<br>
 Dreams to Reality<br>
 Dreamville<br>
+DreamWorks Dragons: Dawn of New Riders<br>
 DreamWorks Theatre<br>
 Dredd<br>
 Dreek's Heat<br>
 Dress-Up With Helene<br>
+Dressed to Impress<br>
 Dressed to Kill<br>
 Dressmaker<br>
 Drifting Home<br>
@@ -3957,6 +4216,7 @@ Drop Dead Fred<br>
 Dropping Ranks to Get Married<br>
 Druaga Online: The Story of Aon<br>
 Drunken Master<br>
+DT ga Dosukebe Gal ni Fella Nuki Sakusei Namahame Sex de Moteasobareru.<br>
 Dual Heroes<br>
 Duchess Debauchery<br>
 Duck Detective: The Ghost of Glamping<br>
@@ -3983,6 +4243,7 @@ Dumb and Dumber<br>
 Dungeon & Girls<br>
 Dungeon Defenders 2<br>
 Dungeon Family<br>
+Dungeon Hotpot<br>
 Dungeon Link<br>
 Dungeon Toilet<br>
 Dungeons & Degenerate Gamblers<br>
@@ -3999,9 +4260,9 @@ Dynasties<br>
 Dynasty Warriors 6<br>
 Dynasty Warriors Gundam Reborn<br>
 Dynasty Warriors: Godseekers<br>
-Dynasty Warriors: Gundam<br>
 Dynasty Warriors: Gundam 2<br>
 Dynasty Warriors: Gundam 3<br>
+Dynasty Warriors: Gundam<br>
 Dynasty Warriors: Strikeforce<br>
 Démonistes<br>
 Déraciné<br>
@@ -4011,9 +4272,9 @@ E.T. Adventure<br>
 E.T. the Extra-Terrestrial (Atari)<br>
 E.T.: Interplanetary Mission<br>
 Early Summer<br>
-Earth<br>
 Earth to Echo<br>
 Earth to Luna<br>
+Earth<br>
 Earthworm Jim 2<br>
 Earthworm Jim 3D<br>
 Earthworm Jim: Menace 2 the Galaxy<br>
@@ -4028,12 +4289,13 @@ Ebisu-san to Hotei-san<br>
 Ebony Castle<br>
 Ecchi na Fuushuu ga aru Kaso Shuuraku no Ohanashi<br>
 Ecchi na Menu Hajimemashita! \~Yariman JK no FamiRes Gohoushi Arbeit\~<br>
+Ecchi na Onee-san wa, Suki desu ka?<br>
 Ecchi na Otokonoko to Ichaicha Shite Iyasaretai<br>
 Ecchi na Otokonoko to Papakatsu Shite Iyasaretai<br>
 Ecchi na Otokonoko to Vacance ni Itte Iyasaretai<br>
 Ecchi na Shippo, Sawarasero! - Kedamono Shinshi no Dekiai Sex<br>
-Ecco Jr.<br>
 Ecco Jr. and the Great Ocean Treasure Hunt<br>
+Ecco Jr.<br>
 Ecco the Dolphin: Defender of the Future<br>
 Ecco: The Tides of Time<br>
 Echo: Route 65<br>
@@ -4054,7 +4316,10 @@ Education!! Succubus♂-kun<br>
 Eetu ja Konna<br>
 Eevee & Friends<br>
 Effigy<br>
+Effing Worms<br>
+Egghead<br>
 Eiga 5-toubun no Hanayome \~Kimi to Sugoshita Itsutsu no Omoide\~<br>
+Eight Billion Genies<br>
 Eighth Grade<br>
 Eigyou Mahou Shoujo ga Kiss Shitara<br>
 Eiketsu Taisen<br>
@@ -4078,20 +4343,23 @@ Eldritch Break<br>
 Election<br>
 Electra Glide in Blue<br>
 Electric Reverse Love<br>
+Electro Andes<br>
 Elegant Desire<br>
 Elektra (2005)<br>
 Elena et les hommes<br>
 Elephant & Piggie<br>
 Elephant Quest<br>
-Elephant Rave<br>
 Elephant Rave 2<br>
+Elephant Rave<br>
 Elevator Action<br>
 Elf (Band)<br>
 Elf Bowling (1999)<br>
 Elf Comic<br>
 Elf no Kuni no Shuboba<br>
+Elf no Mukotori<br>
 Elf Oyako to Pakopako Ibunka Kouryuu!<br>
 Elf Paradise<br>
+Elf Refle<br>
 Elf-san no Mahou Ryouriten: Yousei Joou to shite Tensei Shita keredo, Mazu wa Nonbiri Oryouri Tsukurimakurimasu!<br>
 Elf-sensei no Toire wa Doko desu ka?<br>
 Elf: Buddy's Musical Christmas<br>
@@ -4112,11 +4380,12 @@ Emily is Away <3<br>
 Emily is Away Too<br>
 Emiru no Bouken<br>
 Emiya-san Chi no Kyou no Gohan<br>
-Emmanuelle<br>
 Emmanuelle (2024)<br>
 Emmanuelle: L'antivierge<br>
+Emmanuelle<br>
 Emperor Fu Manchu<br>
 Emperor of Steel<br>
+Empire Earth<br>
 Empire of the Sharks<br>
 Empire of the Sun<br>
 Empires SMP<br>
@@ -4132,6 +4401,7 @@ Enemy Zero<br>
 Engacho!<br>
 Engan no Cyclops<br>
 Enigmatica<br>
+Enjoy the Diner<br>
 Enkou Now (\*＾ε＾\*) \~Donna Ecchi na Onegai mo Suppo Shidai de OK♪\~<br>
 Enomoto-senpai wa Tenshi Nanka Janai<br>
 Enter the Dragon<br>
@@ -4139,6 +4409,7 @@ Enter the Gungeon 2<br>
 Enter the Matrix<br>
 Enter the Void<br>
 Enthiran<br>
+Enviro-Bear 2000<br>
 Envy of None<br>
 Eol<br>
 Epic Adventure!<br>
@@ -4147,17 +4418,19 @@ Epic Battle Fantasy 4.4: Bullet Heaven 2<br>
 Epic Battle Fantasy 5<br>
 Epic Battle Fantasy: Adventure Story<br>
 Epic Mickey: Power of Illusion<br>
-Equilibrium<br>
 Equilibrium (Comic)<br>
+Equilibrium<br>
 Ergi<br>
 Eriksholm: The Stolen Dream<br>
 Ero Samurai Junjouha<br>
 Erogaki to Kasshoku Seidorei<br>
 Eroge no Sekai de Slow Life: Issho ni Isekai Ten'i Shitekita Yarisaa no Daigakusei-tachi ni Tsuihou Sareta node, Henkyou de Muteki ni Natte Shin no Heroine-tachi to Yoroshiku Yarimasu<br>
 Erokawa Bitch Sisters<br>
+Erokawa YouCha no Amase-san wa InCha Otaku no Boku ni Shika Kyoumi ga Nai<br>
 Eromugen<br>
 Erotical NIGHT<br>
 Error Analysis Report<br>
+Error: The Echo<br>
 Erunowa!: Renai Jakusha to Peke Tenshi<br>
 Es Vedrá<br>
 Escape Dead Island<br>
@@ -4178,6 +4451,7 @@ Et Cetera<br>
 Et Dieu... créa la femme<br>
 Eternal Anima<br>
 Eternal Champions<br>
+Eternal God Emperor<br>
 Eternal Ring<br>
 Eternal Strands<br>
 Eternals (2021)<br>
@@ -4194,14 +4468,17 @@ Everdine - A Lost Girl's Tale<br>
 Eveready Harton in Buried Treasure<br>
 Evergrace<br>
 Everhood 2<br>
-Everybody's Golf<br>
+Evershifting Girlfriends<br>
+Eversion<br>
 Everybody's Golf 5<br>
 Everybody's Golf 6<br>
 Everybody's Golf: Hot Shots<br>
+Everybody's Golf<br>
 Everyday Lily<br>
 Everyone's Hero<br>
-Everything<br>
+Everything Dead & Dying<br>
 Everything is Illuminated<br>
+Everything<br>
 Evil Bong 2: King Bong<br>
 Evil Bong 3D: The Wrath of Bong<br>
 Evil Bong 420<br>
@@ -4217,8 +4494,8 @@ Evil Dead: Hail to the King<br>
 Evil Dead: Regeneration<br>
 Evil Dead: The Game<br>
 Evil Elves<br>
-Evil Genius<br>
 Evil Genius 2<br>
+Evil Genius<br>
 Evil God Korone<br>
 EVNNE<br>
 Evo SMP<br>
@@ -4232,11 +4509,10 @@ Excitebike: Bun Bun Mario Battle<br>
 Exclusive Fairytale<br>
 Exclusive Maid of the Evil Empress<br>
 Executor Script<br>
-Exes Assault!!<br>
 Exit Path<br>
 Exit the Gungeon<br>
-Exodus<br>
 Exodus UK<br>
+Exodus<br>
 Exorcist II: The Heretic<br>
 Exorcist: The Beginning<br>
 Expendable<br>
@@ -4251,6 +4527,7 @@ Extreme Exorcism<br>
 Extreme Ghostbusters (Game)<br>
 Extreme Ghostbusters: Code Ecto-1<br>
 Extreme Ghostbusters: The Ultimate Invasion<br>
+Eyepatch Wolves<br>
 Eyes of Wakanda<br>
 Eyes Wide Shut<br>
 Eyes Without a Face<br>
@@ -4263,8 +4540,10 @@ F1 Race Stars<br>
 Fable (2027)<br>
 Fables of the Green Forest<br>
 Faccia a faccia<br>
+Face Raiders<br>
 Face-Off<br>
 Face2Face<br>
+Fact Attack Adventures<br>
 Faction Paradox<br>
 Fading Echo<br>
 Fading Gigolo<br>
@@ -4272,6 +4551,8 @@ Faery: Legends of Avalon<br>
 Fafhrd and the Gray Mouser<br>
 Fahrenheit 451 (Game)<br>
 Fairy Girls<br>
+Fairy Tail Gaiden<br>
+Fairy Tail S<br>
 FAIRY TAIL ZERØ<br>
 Fairy Tail: Blue Mistral<br>
 Fairytale Police Hoe Department<br>
@@ -4290,7 +4571,6 @@ Famicom Grand Prix: F1 Race<br>
 Famicom Jump II: Saikyō no Shichinin<br>
 Famicom Jump: Hero Retsuden<br>
 Famicom Mukashibanashi: Yuyuki<br>
-Family<br>
 Family Gameshow<br>
 Family Guy Video Game!<br>
 Family Guy: Another Freakin' Mobile Game<br>
@@ -4299,11 +4579,13 @@ Family Guy: The Quest for Stuff<br>
 Family Matters<br>
 Family Ties<br>
 Family Time<br>
+Family<br>
 Famiresu Senshi Purin<br>
 Famous 5: On the Case<br>
 Fancy Nancy<br>
 Fancy Snowboarding<br>
 Fangbone!<br>
+Fangface<br>
 Fanny<br>
 Fantasista Asuka<br>
 Fantastic Four (2005 Game)<br>
@@ -4311,8 +4593,8 @@ Fantastic Four (2005)<br>
 Fantastic Four (2015)<br>
 Fantastic Four (PS1)<br>
 Fantastic Four: Flame On<br>
-Fantastic Four: Rise of the Silver Surfer<br>
 Fantastic Four: Rise of the Silver Surfer (Game)<br>
+Fantastic Four: Rise of the Silver Surfer<br>
 Fantastic Four: The Animated Series<br>
 Fantastic Four: World's Greatest Heroes<br>
 Fantasy Strike<br>
@@ -4321,15 +4603,15 @@ Fantasy Zone Gear<br>
 Fantasy Zone II: The Tears of Opa-Opa<br>
 Fantasy Zone: The Maze<br>
 Fantax<br>
-Fantomah<br>
 Fantomah (1940)<br>
-Fantomas<br>
+Fantomah<br>
 Fantomas contre Scotland Yard<br>
 Fantomas se déchaîne<br>
+Fantomas<br>
 Fantômas (Band)<br>
 Fantômette<br>
-Fap Queen<br>
 Fap Queen II<br>
+Fap Queen<br>
 Far East of Eden III: Namida<br>
 Far East of Eden: Kabuki Klash<br>
 Far East of Eden: Ziria<br>
@@ -4356,8 +4638,8 @@ Fatal Fury: Wild Ambition<br>
 Fatale Game<br>
 Fate/Grand Order From Lostbelt<br>
 Fate/Grand Order: Fujimaru Ritsuka wa Wakaranai<br>
-Fate/tiger colosseum<br>
 Fate/tiger colosseum UPPER<br>
+Fate/tiger colosseum<br>
 Fate/unlimited codes<br>
 Father Christmas<br>
 Father Ted<br>
@@ -4390,11 +4672,12 @@ FIFA Street<br>
 Fifi: Cat Therapist<br>
 Fifth Business<br>
 Fifth Harmony<br>
-Fight<br>
+Fifty Shades of Grey<br>
 Fight Club (Manhwa)<br>
 Fight My Monster<br>
 Fight Night Round 3<br>
 Fight of Gods<br>
+Fight<br>
 Fighter Mage Bard<br>
 Fighter's History: Mizoguchi Kiki Ippatsu!!<br>
 Fighting EX Layer<br>
@@ -4410,16 +4693,25 @@ Final Destination 5<br>
 Final Fantasy Airborne Brigade<br>
 Final Fantasy All the Bravest<br>
 Final Fantasy Artniks<br>
+Final Fantasy Crystal Chronicles: My Life as a Darklord<br>
+Final Fantasy Crystal Chronicles: My Life as a King<br>
 Final Fantasy Dimensions II<br>
+Final Fantasy Explorers<br>
+Final Fantasy Legend III<br>
+Final Fantasy Tactics S<br>
 Final Fantasy Trading Card Game<br>
 Final Fantasy VII Ever Crisis<br>
+Final Fantasy VII G-Bike<br>
 Final Fantasy VII Revelation<br>
+Final Fantasy World Wide Words<br>
+Final Fantasy X-2: Last Mission<br>
 Final Fight Revenge<br>
 Final Fight: Streetwise<br>
 Final Flavor<br>
 Final Girl (One Shot)<br>
-Find Mii<br>
 Find Mii 2<br>
+Find Mii<br>
+Find The Chomiks<br>
 Find the Lady<br>
 Finder Goshi no Ano Ko<br>
 Finding Assistant Manager Kim<br>
@@ -4427,6 +4719,7 @@ Finding Nemo (Game)<br>
 Finding Nemo: Escape to the Big Blue<br>
 Finding Nemo: The Continuing Adventures<br>
 Finding the Invisible Star<br>
+Fingered<br>
 Finnigan Fox<br>
 Finny the Fish & the Seven Waters<br>
 Fire and Ice<br>
@@ -4438,10 +4731,14 @@ Firefox<br>
 Firing the Cathedral<br>
 Firo & Klawd<br>
 First Class Entertainment<br>
+First Love Story<br>
+First Love x Lust. Three Days Drowned in Desire, Never Able to Go Back to Being Friends<br>
 First Reformed<br>
 First Snow<br>
 First Time in the Tiger's Den<br>
 Fish N Chips<br>
+Fish Out Of Water<br>
+Fishflies<br>
 Fist of Fury<br>
 FIST OF THE NORTH STAR: LEGENDS ReVIVE<br>
 Fitness Boxing feat. HATSUNE MIKU<br>
@@ -4474,18 +4771,20 @@ Fleet Foxes<br>
 Flesh & Wire<br>
 Fletch<br>
 Flex Appeal<br>
-Flex X Cop<br>
 Flex X Cop 2<br>
+Flex X Cop<br>
 Flexible Business Hours<br>
 Flic Story<br>
 Flicky<br>
 Flight into Danger<br>
 Flight of the Hippogriff<br>
 Flink<br>
+Flip-Or and the Champions of Nefarity<br>
 Flipper<br>
 Float Play<br>
 Floating Runner: Quest for the 7 Crystals<br>
 Floogals<br>
+Floopaloo, Where Are You?<br>
 Flotsam and Jetsam<br>
 Flower Princess Elulu<br>
 Flower that Blooms at Night<br>
@@ -4502,14 +4801,17 @@ FNF: VS Sunday<br>
 Focker In-Law<br>
 Folha Seca<br>
 Following<br>
+Food Devils<br>
 Fool's Gold<br>
 Football Manager<br>
 Footlight Parade<br>
 Footloose<br>
 For a Fairytale Ending<br>
 For Better or For Worse (1978)<br>
+For Better or Guess<br>
 For Each Retweet, Two Straight Girls Who Don't Get Along Will Kiss for One Second<br>
 For Some Reason Suddenly I Wanted to… With the Coworker Who Sits Next to Me<br>
+For the Birds<br>
 For The Goddess!<br>
 For the Shattered Things<br>
 Forbidden Arms<br>
@@ -4525,8 +4827,8 @@ Foreign Creature Scene<br>
 Foreign Creature: The Unforgotten Mistake<br>
 Foretales<br>
 Forever Knight<br>
-Forgive Me Father<br>
 Forgive Me Father 2<br>
+Forgive Me Father<br>
 Fort Minor<br>
 Fortissimo<br>
 Fortress Saga<br>
@@ -4552,6 +4854,7 @@ Fraymakers<br>
 Freak Power<br>
 Freak the Mighty<br>
 Freaked Fleapit<br>
+Freakin' Funky Fuzzballs<br>
 Freaks<br>
 Freakyforms: Your Creations, Alive!<br>
 Fred 2: Night of the Living Fred<br>
@@ -4559,36 +4862,39 @@ Fred: The Movie<br>
 Freddy & Friends: On Tour<br>
 Freddy In Space 2<br>
 Freddy in Space 3: Chica in Space<br>
-Freddy vs. Jason<br>
 Freddy vs. Jason vs. Ash<br>
+Freddy vs. Jason<br>
 Freddy's Nightmares<br>
 Free Fire Daybreak<br>
 Free Willy (TV)<br>
-Freedom Fighters<br>
 Freedom Fighters: The Ray<br>
+Freedom Fighters<br>
 Freelance<br>
 Freeman<br>
 French Connection II<br>
 Frenzy Train<br>
+Freshman at Forty<br>
 Freshman Yulmoo's Club Life<br>
 Friday the 13th (2009)<br>
 Friday the 13th (NES)<br>
 Friday the 13th Part VIII: Jason Takes Manhattan<br>
+Friday the 13th: Jason vs. Jason X<br>
 Friday the 13th: Killer Puzzle<br>
+Friday the 13th: The Computer Game<br>
 Friday the 13th: The Series<br>
 Fried Green Tomatoes<br>
 Friend or Faux<br>
 Friends With Benefits (Manhwa)<br>
-Fright Night<br>
 Fright Night Part 2<br>
+Fright Night<br>
 Frightmare<br>
 Frindle<br>
 Frnck<br>
 Frog Detective 2: The Case of the Invisible Wizard<br>
 Frog Detective 3: Corruption at Cowboy County<br>
 Frogger (1997)<br>
-Frogger 2<br>
 Frogger 2: Swampy's Revenge<br>
+Frogger 2<br>
 Frogger 3D<br>
 Frogger and the Rumbling Ruins<br>
 Frogger Beyond<br>
@@ -4612,16 +4918,19 @@ From Now On, Showtime!<br>
 Frost Will Always Fall<br>
 Frosty Returns<br>
 Frou Frou<br>
+Frozen Hearts<br>
 Frozen III<br>
 Frozen Planet<br>
 Fruit Defense<br>
-Fruit Ninja<br>
 Fruit Ninja 2<br>
 Fruit Ninja: Frenzy Force<br>
+Fruit Ninja<br>
 Fruit, Gateau au Chocolat<br>
 Fruits Basket -prelude-<br>
 Fu-fu<br>
 FUBUKI \~zero in on Holoearth\~<br>
+Fucked Into Submission<br>
+Fucking Hot Futanari-chan<br>
 Fudajo! - Otome Shoukan Datsui Taisen<br>
 Fudanshi Tenshi<br>
 Fuga: Melodies of Steel 3<br>
@@ -4638,20 +4947,24 @@ Fun and Fancy Free<br>
 Funan<br>
 Funeral in Berlin<br>
 Funeral Parade of Roses<br>
+Funhouse<br>
 Funko Fusion<br>
 Funky Cops<br>
 Funky Koval<br>
 Funky Winkerbean<br>
 Funny Face<br>
+Funny Game<br>
 Funsou deshitara Hatta made<br>
 Fur Fighters<br>
 Furballs<br>
 Furi2Play!<br>
+Furifure<br>
 Furiosa: A Mad Max Saga<br>
 Furrlough<br>
 Furry Big Wave<br>
 Fursan al-Aqsa: The Knights of the Al-Aqsa Mosque<br>
 Furueru Yoru ni...: Ichika ga Kouhai Kuzu Otoko ni Karada wo Yurushita Wake<br>
+Furuhonya no Onee-san to<br>
 Furyou JK Saimin<br>
 Furyou Musume to Sex<br>
 Furyou-chan to Kotatsu de Nukunuku Suru Oomisoka.<br>
@@ -4668,6 +4981,7 @@ Futa Pra 5R Futanari Senmon Ohirune Salon<br>
 Futaba-kun Change!<br>
 Futago Complex<br>
 Futago no Danjo ga Wakaranai<br>
+Futago-chan ni wa Sakaraenai!<br>
 Futagox TS Ani to Otokonoko no Otouto ga Zukobako Yarimakuru Hanashi<br>
 Futaman!<br>
 Futanari Batoru Sanbanshoubu<br>
@@ -4725,19 +5039,24 @@ Futanarikko Shintai Kensa<br>
 Futanarikko Succubus Lovely Days<br>
 Futanarikko Succubus Unbalance<br>
 Futari dake no Himitsugoto<br>
+Futari de Issho ni Tsukurimashou<br>
 Futari no Hi<br>
 Futari no Kuro Gal Yankee<br>
 Futari wa PreCure Max Heart: The Movie<br>
 Futari wa Pretty Cure Max Heart 2: Yukizora no Tomodachi<br>
+Futari wa Sekai to Kamiawanai<br>
 Futsuu no Koitte Nani?<br>
 Futsuu to Bakemono<br>
 Future Card Buddyfight Hundred<br>
 Fuuki Iin no Deka Oppai ga Ore o Shuuden ni Ma ni Awasenai<br>
 Fuuki Iin no Oshigoto<br>
+Fuukiiin no Harenchi Yuugi<br>
 Fuusui Shoujo<br>
 FUWAMOCO Ch.<br>
 Fuyuki Senpai to Natsui<br>
+Fuyuuku<br>
 Fuzzy McFluffenstein!<br>
+FX Fighter<br>
 Fyre<br>
 G-On Riders<br>
 G-Unit<br>
@@ -4757,7 +5076,7 @@ Gadget Trial<br>
 Gagamba<br>
 Gajuu<br>
 Gakeppuchi Reijou wa Mukiryoku Akuma de Otome o Sutetai<br>
-Gakeppuchi Reijou wa Mukiryoku Akuma de Otome o Sutetai\~Devil's Nightmare\~<br>
+Gakeppuchi Reijou wa Mukiryoku Akuma de Otome o Sutetai～Devil's Nightmare～<br>
 Gakkou de Guuzen Onnanoko no 'Himitsu' o Shitte Shimatta Ohanashi<br>
 Gakkou Ichi no Bishoujo to Shinyuu Doushi no Renai Soudan ni Notte Itara, Itsunomanika Kanojo ga Dare Yori mo Chikai Sonzai ni Natteta Ken<br>
 Gakuen Game Neptune: Katsudou Diary<br>
@@ -4768,6 +5087,7 @@ Gakuen Sensuikan-tai: Mermaid Girls<br>
 Gakusan<br>
 Gakusei Jidai, Boku o Ijimeteita Yankee ga Buka toshite Haittekita Ken<br>
 Gal Metal<br>
+Gal no Kawaii Mieppari<br>
 Gal no Kondou-san<br>
 Gal Oshi JK wa Gal ni Naritai<br>
 Gal to Otaku no Idenshi Aishou Batsugun H<br>
@@ -4780,13 +5100,14 @@ Galaxy Fantasy<br>
 Gale of the God<br>
 Galfro \~Gal's Frontier\~<br>
 Gal☆Cleaning!<br>
-Game & Watch Gallery<br>
 Game & Watch Gallery 2<br>
 Game & Watch Gallery 3<br>
 Game & Watch Gallery 4<br>
+Game & Watch Gallery<br>
 Game Boy (Comic)<br>
 Game Center no Kanojo<br>
 Game Changer (Dropout)<br>
+Game For Peace<br>
 Game Night<br>
 Game of Death<br>
 Game Over<br>
@@ -4816,16 +5137,17 @@ Garden Dash<br>
 Garden Hunt<br>
 Garden Story<br>
 Gardenscapes<br>
+Garfield (2026)<br>
 Garfield and Friends<br>
-Garfield Kart<br>
 Garfield Kart 2: All You Can Drift<br>
+Garfield Kart<br>
 Garfield's Fun Fest<br>
 Garfield: The Movie<br>
 Gargoyles (SLG)<br>
-Garouden Breakblow<br>
 Garouden Breakblow: Fist or Twist<br>
-Garten of Banban RP<br>
+Garouden Breakblow<br>
 Garten of Banban RP X<br>
+Garten of Banban RP<br>
 Garten of Banban VR: Distorting Clay<br>
 Garten of Banban: Punchrush<br>
 Garth Marenghi's Darkplace<br>
@@ -4839,21 +5161,27 @@ Gavis Bettel Ch.<br>
 Gawr Gura Ch.<br>
 Gawr Gura: Quest for Bread<br>
 Gay Harem<br>
+Gear that's Way Too Good<br>
 Gears of War: E-Day<br>
 Gears Tactics<br>
 Geek Girl Gwen<br>
+GEEKROWN<br>
 Geiger<br>
 Geisha Girls<br>
 Gekijouban CLANNAD<br>
 Gekijouban Mahou Shoujo Madoka☆Magica The Battle Pentagram<br>
 Gekizumi Dungeon Desu ga 'Skill: Hanshoku' de Gyakuten Shitai to Omoimasu<br>
+Gel-Tank<br>
 Gem'X<br>
+Gemini Home Entertainment<br>
 Gemini<br>
 Gen'eki Monyo Monyo Top Idol o Naka Kara Sasaeru Oshigoto Desu<br>
 Generation X<br>
+Generic Fighter Maybe<br>
 Genesis Noir<br>
 Genie for a Change<br>
 Genie, Make a Wish<br>
+Genikasuri<br>
 Genjitsu no Yohane: BLAZE in the DEEPBLUE<br>
 Genjitsu no Yohane: NUMAZU in the MIRAGE<br>
 Genkai JK Kirimi Sanjuuni-sai<br>
@@ -4863,6 +5191,8 @@ Genkai Tokki: Monster Monpiece NAKED<br>
 Genki Bakuhatsu Ganbaruger<br>
 Genocider<br>
 Genocyber<br>
+Genpei Touma Den<br>
+Gensou Rougoku no Kaleidoscope<br>
 Gentle Forest<br>
 Gentleman's Proposal<br>
 Gentlemen Prefer Blondes<br>
@@ -4876,6 +5206,8 @@ Germs<br>
 Gertie the Dinosaur<br>
 Gesu Mama Futei Nikki<br>
 Get Carter<br>
+Get Going! Godzilland<br>
+Get In My Bed, Supporting Male Leads!<br>
 Get Pumped<br>
 Get Shorty<br>
 Get to Know Your Rabbit<br>
@@ -4887,7 +5219,12 @@ Gex: Enter the Gecko<br>
 Ghidorah, the Three-Headed Monster<br>
 Ghost Case<br>
 Ghost Doctor<br>
+Ghost Hammer<br>
 Ghost in the Shell (Game)<br>
+Ghost in the Shell 1.5: Human-Error Processor<br>
+Ghost in the Shell 2: Innocence<br>
+Ghost in the Shell 2: Man-Machine Interface<br>
+Ghost in the Shell: ARISE<br>
 Ghost in the Shell: S.A.C. 2nd GIG<br>
 Ghost in the Shell: Stand Alone Complex<br>
 Ghost Master<br>
@@ -4897,6 +5234,7 @@ Ghost Rider (Game)<br>
 Ghost Rider: Spirit of Vengeance<br>
 Ghost Shark<br>
 Ghost Suburb II<br>
+Ghost Sweeper Mikami: Joreishi wa Nice Body<br>
 Ghost Tale<br>
 Ghost: Yoru no Hate<br>
 Ghostbusters (2016 Game)<br>
@@ -4910,6 +5248,7 @@ Ghostbusters: Sanctum of Slime<br>
 Ghostbusters: Spirits Unleashed<br>
 Ghostbusters: The Video Game<br>
 Ghostkeeper<br>
+Ghostland Yard<br>
 Ghostrunner II<br>
 Ghosts of Greywoods<br>
 Ghosts of Mars<br>
@@ -4924,9 +5263,11 @@ Gibo no Toiki \~Haitokushin ni Tadayou Haha no Iroka\~<br>
 Gibo Ochi<br>
 Gichigichi-kun<br>
 Gidget<br>
+Gift (Manhwa)<br>
 Gift (Moonstone)<br>
 GiFTPiA<br>
 Gig of the Day<br>
+Gigantes<br>
 Gigantic (Disney)<br>
 Gigi Murin Ch.<br>
 Gikei ni Haiboku Cool na Hitozuma<br>
@@ -4944,13 +5285,16 @@ Ginga Shippuu Sasuraiger<br>
 Gingerdead Man vs. Evil Bong<br>
 Gingerly in Love<br>
 Gintama: THE FINAL<br>
+Ginza Uradoori Kouban no Hizuki-san<br>
 GioGio's Bizarre Adventure II: Golden Heart, Golden Ring<br>
+Girl Fight<br>
 Girl Genius: Adventures in Castle Heterodyne<br>
 Girl Meets World<br>
 Girl Saurus<br>
 Girl tutor who is kind to only me\~<br>
 Girl Under Trial<br>
 Girl's Blossom Project \~Unbelievable Real Love\~<br>
+Girl's Ride<br>
 Girlfriend From Abroad<br>
 Girlfriend Who Absolutely Doesn't Want to Take a Bath VS Boyfriend Who Absolutely Wants Her to Take a Bath<br>
 Girls and the King's Tea Party<br>
@@ -4958,6 +5302,7 @@ Girls Bravo Romance15's<br>
 Girls Kissing<br>
 Girls Night Out<br>
 Girls' Frontline: Fire Control<br>
+Girls' Frontline: The Lunasia Covenant<br>
 GirlsMons<br>
 Girly Debut<br>
 Giubbe rosse<br>
@@ -4966,10 +5311,12 @@ Gladiator II<br>
 Glanni Glæpur í Latabæ<br>
 Glass (Movie)<br>
 Glaucos<br>
+Glenn Martin, DDS<br>
 Gli specialisti<br>
 Glisten and the Merry Mission<br>
 GLITCH KARTS<br>
 Glitch Stars<br>
+GLITCH WITCH<br>
 Global Candy Cup 2015<br>
 Global Ghost, Billions of Ghosts Inside Me!<br>
 Global Trotters<br>
@@ -4981,6 +5328,7 @@ Glory of the Defeated<br>
 Glory to the Filmmaker<br>
 Gluttony Gods<br>
 Glycerine<br>
+Glyos<br>
 GO (2001)<br>
 Go Go Dynamites<br>
 Go Vacation<br>
@@ -4988,19 +5336,24 @@ Go! Go! Ackman (GB)<br>
 Go! Go! Ackman (SNES)<br>
 Go! Go! Ackman 2<br>
 Go! Go! Ackman 3<br>
+Go! Go! Mile Smile<br>
 Go! Go! Pogo Cat<br>
+Go! Godman<br>
+Go! Greenman<br>
 Go! My Favorite Sports Team<br>
 Go! Princess PreCure - The Sugar Kingdom and the Six Princesses!<br>
 Go! Princess PreCure the Book: Hana and Refi's Adventure<br>
 Go! Princess PreCure The Movie: Go! Go!! Gorgeous Triple Feature!!!<br>
 Go!! Southern Ice Hockey Club<br>
+Go, Hosik, Go!<br>
 Goat Simulator 3<br>
 Goat Story 2<br>
 Goblin Reijou to Tensei Kizoku ga Shiawase ni Naru Made<br>
+Goblin Slayer Another Adventurer: Nightmare Feast<br>
 Goblin Slayer Gaiden: Year One<br>
 Goblin Slayer! TRPG<br>
-Goblin Slayer: Another Adventure Nightmare Feast<br>
 God Eater Mobile<br>
+God Game<br>
 God of Ecstasy<br>
 God of Gamblers<br>
 God of War (Comic)<br>
@@ -5018,6 +5371,7 @@ Godzilla Aftershock<br>
 Godzilla Against Mechagodzilla<br>
 Godzilla Final Wars<br>
 Godzilla Galaxy Odyssey<br>
+Godzilla Island<br>
 Godzilla Minus Zero<br>
 Godzilla Raids Again<br>
 Godzilla vs. Biollante<br>
@@ -5025,8 +5379,8 @@ Godzilla vs. Destoroyah<br>
 Godzilla vs. Gigan<br>
 Godzilla vs. Hedorah<br>
 Godzilla vs. King Ghidorah<br>
-Godzilla vs. Mechagodzilla<br>
 Godzilla vs. Mechagodzilla II<br>
+Godzilla vs. Mechagodzilla<br>
 Godzilla vs. Megaguirus<br>
 Godzilla vs. Megalon<br>
 Godzilla vs. Mothra<br>
@@ -5069,6 +5423,7 @@ Golf (NES)<br>
 Gomer Pyle, U.S.M.C.<br>
 Gomibako-gurashi no Seijo-sama \~Gomi Atsukai no Kodai Mahou Dougu wo Naoshitari, Tsuihou Boukensha wo Naoshitari no Slow Life\~<br>
 GON (Game)<br>
+GON: God Of Nothing<br>
 Gone Girl<br>
 Gone Golfing<br>
 Gone with the Wind (Novel)<br>
@@ -5081,14 +5436,15 @@ Good Boy (K-Drama)<br>
 Good Job!<br>
 Good Luck, Have Fun, Don't Die<br>
 Good Mood of Dragon Girl<br>
-Good Morning<br>
 good morning, 'sweetie'<br>
+Good Morning<br>
 Good Neighbor Sam<br>
 Good Night, Gorilla<br>
 Good-Bye Dystopia<br>
 Goodbye to Rock you<br>
 Goodie, the Gremlin<br>
 GoofyGodsComics<br>
+Goong<br>
 Goosebumps (2015)<br>
 Goosebumps (TV)<br>
 Goosebumps 2: Haunted Halloween<br>
@@ -5111,13 +5467,14 @@ Goshujin-sama ni wa Suwasemasen<br>
 Gosti iz galaksije<br>
 Got Carrot?<br>
 GOT the beat<br>
+GOTCHA!<br>
 Gotham Girls<br>
-Gotham Knights<br>
 Gotham Knights (TV)<br>
+Gotham Knights<br>
 GothBoiClique<br>
 Gotta Dance!<br>
-Gotta Protectors<br>
 Gotta Protectors: Cart of Darkness<br>
+Gotta Protectors<br>
 Goukon de Deatta Onnanoko to Ii Kanji ni Naru Yuri<br>
 Gouman Seitokaichou<br>
 Gouryella<br>
@@ -5165,7 +5522,10 @@ Greetings<br>
 Gregory's Girl<br>
 Gremlins 3<br>
 Gremlins: Secrets of the Mogwai<br>
+Grenimal no Shokeinin<br>
 Grey Daze<br>
+Grimind<br>
+Grimm's Fairy Tale Classics<br>
 Grimstone<br>
 Grizzly Tales for Gruesome Kids<br>
 Grom: Terror in Tibet<br>
@@ -5177,6 +5537,7 @@ Grow a Girlfriend<br>
 Grow Up<br>
 Grown-ish<br>
 Grumpy Old Men<br>
+GTO: Shonan 14 Days<br>
 GTR<br>
 GTS - Great Teacher Sayoko<br>
 Guacamelee! 2<br>
@@ -5198,8 +5559,8 @@ Guilty Gear -Dust Strikers-<br>
 Guilty Gear -STRIVE- Dual Rulers<br>
 Guilty Gear Begin<br>
 Guilty Gear Judgment<br>
-Guilty Gear Petit<br>
 Guilty Gear Petit 2<br>
+Guilty Gear Petit<br>
 Guilty Gear Series Story Digest Comics<br>
 Guilty Gear Vastedge XT<br>
 Guilty Gear X Lightning the Argent<br>
@@ -5216,11 +5577,13 @@ Guitar Hero: Metallica<br>
 Guitar Hero: On Tour<br>
 Guitar Hero: Smash Hits<br>
 Guitar Hero: Van Halen<br>
+Gumshoe<br>
 Gun Blaze West<br>
 Gun Godz<br>
 Gun Gun Pixies<br>
 Gun Honey<br>
 Gunbird<br>
+Gunbrick<br>
 Gungrave G.O.R.E<br>
 Gunjou<br>
 Gunman Clive<br>
@@ -5233,8 +5596,8 @@ Gurupu de Ichiban Kankei-Sei no Usui Futari<br>
 Gussun Oyoyo<br>
 Guuzen Tasuketa Bishoujo ga Nazeka Ore ni Natsuiteshimatta Ken ni tsuite<br>
 Guy of Warwick<br>
-Guy's Grocery Games<br>
 Guy's Grocery Games: All-Star Invitational<br>
+Guy's Grocery Games<br>
 Guy's Ranch Kitchen<br>
 Guyframe<br>
 Guys and Dolls<br>
@@ -5245,6 +5608,7 @@ Gyaru Milk<br>
 Gyaru mo Yasai mo Kuwazugirai<br>
 Gyaru Shinkan wa Rizare ga Darui<br>
 Gyaru to Couture: Ariake Momo wa Fuku wo Tsukutte Yuushou suru Koto ni shita<br>
+Gyaru to Otaku wa Wakari Aenai.<br>
 Gyaru to Papakatsu \~Yarichin Chuunen Oji no Enjoy PacoPaco Life\~<br>
 Gyeongseong Creature<br>
 Gyeonwoo and Fairy<br>
@@ -5278,6 +5642,7 @@ Haha no Omanko ni Mosaic o Kakeru Boku \~Okaa-san wa Shakkin Dorei\~<br>
 Haha, You Clowns<br>
 Hai Hai Shidou Shidou<br>
 Haiboku. \~Boku no Aya-nee ga Ochiru made\~<br>
+Haikaburi no Tenshi<br>
 Haikaburi Ojisan to Neko Ouji<br>
 Haikei, Arishi Hi ni Saku Hanatachi e<br>
 Haikyo de Jirai Joshi to Yonaka-juu Nakadashi Sex Shita Hanashi<br>
@@ -5295,6 +5660,7 @@ Hakaijuu<br>
 Haken to Barikyari<br>
 Hakodate Youjin Buraichou Himegami<br>
 Hakoiri Succubus, Shota ni Deau.<br>
+Hakoniwa no Gakuen<br>
 Hakos Baelz Ch.<br>
 Hakubou no Dendoushi<br>
 Hakui Koyori Ch.<br>
@@ -5302,11 +5668,16 @@ Hakujaden<br>
 Hakuouki: Bakumatsu Musou Roku<br>
 Hakusen ni Tenten<br>
 Hal Formula<br>
-Half-Dead<br>
 Half-Dead 2<br>
 Half-Dead 3<br>
+Half-Dead<br>
 Halford<br>
 Halloween 5: The Revenge of Michael Myers<br>
+Halloween Art Contest 2021<br>
+Halloween Art Contest 2022<br>
+Halloween Art Contest 2023<br>
+Halloween Art Contest 2024<br>
+Halloween Art Contest 2026<br>
 Halloween Forever<br>
 Halloween H20: 20 Years Later<br>
 Halloween Horror Nights<br>
@@ -5365,19 +5736,21 @@ Happy Seven<br>
 Happy Together<br>
 Happy-Go-Lucky (1997)<br>
 Haraguro Sister x Kusogaki<br>
+Harajuku Himegoto House<br>
 Harajuku★Takenoko Kouban<br>
 Haramase Sakunyuu Jisshuu<br>
 Harami no Kuni no Arisu<br>
 Haramimura - Tsuma wa Mura no Mono<br>
 Harassment ga Kowai Maki-senpai!<br>
+Harbinger<br>
 Hard Boiled<br>
-Hard Core Logo<br>
 Hard Core Logo 2<br>
+Hard Core Logo<br>
 Hard Eight<br>
 Hard Target<br>
-Hardcore<br>
 Hardcore Leveling Warrior: Earth Game<br>
 Hardcore Vanilla<br>
+Hardcore<br>
 Hardspace: Shipbreaker<br>
 Hare no Kuni no Apparedan<br>
 Harem Manga no Shujinkou daga Gay nano de Mainichi ga Tsurai<br>
@@ -5395,6 +5768,7 @@ Harry Dickson, le Sherlock Holmes Américain<br>
 Harry Potter and the Battle at the Ministry<br>
 Harry Potter and the Escape from Gringotts<br>
 Harry Potter and the Forbidden Journey<br>
+Harry Potter and the Philosopher's Stone (PS1)<br>
 Harry Potter: Quidditch World Cup<br>
 Harry the Dirty Dog<br>
 Hart Valley Drifters<br>
@@ -5449,18 +5823,21 @@ Hawkwind<br>
 Hayaku Kaette Anata to Canelé o Tabetai<br>
 Hayaku Yuusha ni Taiji Saretai Maou-sama<br>
 Hayop Ka!<br>
+Haze Reverb<br>
 He Is That Guy<br>
+He Who Fights With Monsters<br>
 He Who Gets Slapped<br>
 He-Man and the Masters of the Universe: Dragon Pearl of Destruction<br>
-Head<br>
+Head AS Code<br>
 Head In The Game<br>
+Head<br>
 Headhunter<br>
 Healing Paradox<br>
 Heart Break Comics<br>
 Heart Eyes<br>
 Heart no Kuni no Alice \~Wonderful Twin World\~<br>
-Heart of Darkness<br>
 Heart of Darkness (Novel)<br>
+Heart of Darkness<br>
 Heart of Thorns<br>
 Heart Racer<br>
 Heart Stealer<br>
@@ -5470,6 +5847,7 @@ HeartBeat (K-Drama)<br>
 Heartbreak High<br>
 Heartcatch PreCure! the Movie: Fashion Show in the Flower Capital... Really?!<br>
 Hearts of the World<br>
+Heartscape<br>
 Heartstopper Forever<br>
 Heartworm<br>
 Heat Protectant<br>
@@ -5478,6 +5856,7 @@ Heated Rivalry (Book)<br>
 Heatwave: Sam's Stay<br>
 Heaven's Gate<br>
 Heavenly Bodies<br>
+Heavenly Exorcism<br>
 Heavy Hearts<br>
 Heavy Metal 2000<br>
 Heavy Traffic<br>
@@ -5488,13 +5867,22 @@ Hedwig and the Angry Inch<br>
 Heiankyo Alien<br>
 Heidi. El rescate del lince<br>
 HEIR OF LIGHT: ECLIPSE<br>
+Heiten wa Dokidoki no Hajimari<br>
 Helen of Wyndhorn<br>
+HELL by ROCK!<br>
 Hell High<br>
 Hell in the Pacific<br>
 Hell of the Living Dead<br>
+Hell Screen<br>
 Hell's Angels (Film)<br>
+Hellbound 2: The Resurrected<br>
 Hellbound Boobies<br>
 Hellbound: Hellraiser II<br>
+Hellbound<br>
+Hellboy (2019)<br>
+Hellboy (Film)<br>
+Hellboy II: The Golden Army<br>
+Hellboy: Dogs of the Night<br>
 HellHeart Breaker<br>
 Hello Engineer: Scrap Machines Constructor<br>
 Hello Guest<br>
@@ -5527,11 +5915,13 @@ Henry IV, Part 1<br>
 Henry IV, Part 2<br>
 Henshin Heroine Team no Yuukan de Nakama Omoi de Zettai Makenai Pink<br>
 Henshin Heroine Team no Zunou-ha de Majime de Hinnyuu no Blue<br>
+Hentai Otokonoko no Dokidoki Josou Gaishutsu Debut<br>
 Her Bodyguard<br>
 Her Bucket List<br>
 Her Life is Comicalized<br>
 Her Love, Like Poison<br>
 Her Majesty's Night<br>
+Her Private Life<br>
 Herbert West—Reanimator<br>
 Herbie Goes Bananas<br>
 Herbie Goes to Monte Carlo<br>
@@ -5547,12 +5937,13 @@ Heretic II<br>
 Hermie and Friends<br>
 Hermie Hopperhead: Scrap Panic<br>
 Hermitcraft<br>
-Hero<br>
 Hero Blitz<br>
 Hero Core<br>
+Hero Girl and Demon Lord Call It Quits<br>
 Hero Must Die Again<br>
 Hero Wars<br>
 Hero's Party Want to Experience LOVE<br>
+Hero<br>
 Heroes of Mana<br>
 Heroes of Might and Magic I<br>
 Heroes of Might and Magic V<br>
@@ -5567,6 +5958,7 @@ Hexed<br>
 Hexen II<br>
 Hextech Mayhem<br>
 Hey A.J.!<br>
+Hey Duggee<br>
 Hey, Cinderella!<br>
 Heyyy, It's the King!<br>
 Hi Izuru Tokoro no Tenshi<br>
@@ -5576,10 +5968,10 @@ Hi, Nair!<br>
 Hi-5<br>
 Hibernatus<br>
 Hiccup's Wing Gliders<br>
-Hidden<br>
 Hidden Addiction [Entertainment Industry]<br>
 Hidden Block<br>
 Hidden Mysteries: Titanic<br>
+Hidden<br>
 Hifuu Nightmare Diary \~ Violet Detector<br>
 Higan de Rendezvous<br>
 Higawari Wig no Katsura-san<br>
@@ -5600,7 +5992,9 @@ Highlander II: The Quickening<br>
 Highlander III: The Sorcerer<br>
 Highlander: Endgame<br>
 Highlander: The Source<br>
+Highlights<br>
 Highpoint<br>
+Highschool Romance<br>
 Higurashi Daybreak<br>
 Higurashi no Naku Koro ni (i-mode)<br>
 Higurashi no Naku Koro ni Jan<br>
@@ -5628,6 +6022,7 @@ Hilda and Twig: Hide from the Rain<br>
 Hill Climb Racing<br>
 Himbo 101<br>
 Hime to Boin<br>
+Himegitsune<br>
 Himei -Chikashitsu ni Torawareta 11 Nin-<br>
 Himejima Gakuen Shimaikou \~Ochikobore no Kyoushitsu\~<br>
 Himekishi Alicia no Junan<br>
@@ -5644,12 +6039,14 @@ Hinokio: Inter Galactic Love<br>
 Hip Hop Harry<br>
 Hirameki Action: Chibikko Wagyan no Ōkina Bōken<br>
 Hiroshima mon amour<br>
+HIROTONFA's American Revolution Smuggler<br>
 His Perfect Guide<br>
+Hisabisa ni Kisei shitara Imouto ga Dosukebe Mesugaki ni Natteta Ken \~Imouto to Sugosu H na Natsuyasumi\~<br>
 Hissatsu Onee-san<br>
 Histamine Heartbreak<br>
 Histoires extraordinaires<br>
-HISTORY<br>
 History of the World, Part I<br>
+HISTORY<br>
 Hit Me Hard<br>
 Hit Single<br>
 Hitai ni Furu Shiro<br>
@@ -5667,6 +6064,8 @@ Hitozuma Hisako no Choukyou Netorare Seikatsu<br>
 Hitozuma Joushi no Wakarasekata<br>
 Hitozuma Life: One Time Gal<br>
 Hitozuma Mahou Senshi Sakura \~Shinobiyoru Saisei Maou no Shokushu\~<br>
+Hitozuma no Takuhaibin Otodokesaki no Dekachin de Watashi wa Mesu ni Narimashita<br>
+Hitozuma no Zenra Ryouri Kyoushitsu<br>
 Hitozuma Ochi Yokkyuu Fuman no Wakazuma<br>
 Hitozuma OnaPet Yukino-san Chounaikai Onsen Ryokou Zenra Bus Guide!<br>
 Hitozuma Sentai Aisaiger<br>
@@ -5707,6 +6106,7 @@ Hollywood Rose<br>
 Hollywood Vampires<br>
 Holo ADV: SakuraSingularity.exe<br>
 Holo Hidden - My Lovely Fans Can't Be This Hidden<br>
+holo no graffiti<br>
 Holo Pop<br>
 Holo vs Robo<br>
 Holo X Break<br>
@@ -5728,12 +6128,15 @@ HOLY BREAKER!2 -THE WISH IN THE NIGHT OF THE STAR TALERS.-<br>
 Holy Diver<br>
 Holy Girl Paradigm<br>
 Holy Motors<br>
+Holy Night Happy Bell<br>
+Holy Night Invader<br>
 Holy Vice<br>
 Home (Manhwa)<br>
 Home Alone 2: Lost in New York<br>
 Home Center-goto Yobidasareta Watashi no Daimeikyuu Renovation!<br>
 Home Delivery<br>
 Home Movies (1979)<br>
+Home Zomewhere Else<br>
 Homerun Hearts<br>
 Homerun in Berzerk Land: Berzerk Ball<br>
 Homescapes<br>
@@ -5755,6 +6158,7 @@ HoneyCombat<br>
 Hongmao and Lantu<br>
 Honkimiseteyo<br>
 Honkytonk Man<br>
+Honmei wa Himitsu<br>
 Honor X Tool<br>
 Honshin wa Makuramoto ni Kakushite.<br>
 Hood: Outlaws & Legends<br>
@@ -5768,12 +6172,14 @@ Horny Arcana<br>
 Horny Suika: Wet Watermelon<br>
 Horowitz Horror<br>
 Horror of Dracula<br>
+Horror Skunx<br>
 Horseland<br>
 Hosekibako Ni Ai o Tsumeyo<br>
 Hoshi de Hakken!! Tamagotchi<br>
 Hoshi wo Miru Hito<br>
 Hoshigari Sugi Desho!? Inaba-san<br>
 Hoshimachi Suisei Ch.<br>
+Hoshizora Tea Party<br>
 Hoshizuki Asuna to Inyoku no Chikagai<br>
 Hoshoku Shoujo<br>
 Hosoi-kun no Kanojo, Netorase OK datte yo<br>
@@ -5793,6 +6199,7 @@ Hotel Transylvania: Transformania<br>
 HOTSHOT<br>
 HOTSHOTTOON<br>
 Houkago Houshi-bu (Kari) \~Seifu Kounin!? Kyoushi Senyou Gakuen Fuuzoku\~<br>
+Houkago Mesu Occhi Shidou<br>
 Houkago Nijigenme!<br>
 Houkago, Android to Sucubbus wa<br>
 Houmurareta Kimi e<br>
@@ -5807,6 +6214,7 @@ House of Petals<br>
 House of the Beast<br>
 House Party (1990)<br>
 Houshi iin no Oshigoto<br>
+Houshoku Club<br>
 Houshou Marine Ch.<br>
 Housing Complex C<br>
 Hover<br>
@@ -5815,6 +6223,7 @@ How About a Special Course?<br>
 How Green Was My Valley<br>
 How Murray Saved Christmas<br>
 How the Broken Love<br>
+How to Build a Better Boy<br>
 How to Destroy Angels<br>
 How to Escape the Clutches of an Obsessive Top<br>
 How to Grow Your Sausage<br>
@@ -5846,6 +6255,7 @@ HUMAN EXPENDITURE PROGRAM<br>
 Human Resources<br>
 Human Target (1992)<br>
 Human Target (2010)<br>
+Humanity<br>
 Humble Pie<br>
 Humphrey the Hamster<br>
 Hunchback (Game)<br>
@@ -5853,8 +6263,8 @@ Huncho Jack<br>
 Hundred Years Game<br>
 Hungry Horace<br>
 Hungry Knight<br>
-Hungry Lamu<br>
 Hungry Lamu 2<br>
+Hungry Lamu<br>
 Hungry Shark<br>
 Hunks, Harems, and Hardcore Habits<br>
 Hunky City<br>
@@ -5872,6 +6282,7 @@ Hyacinth and Sal<br>
 Hyakume no Hananie<br>
 Hyakushou Kizoku<br>
 Hydra Castle Labyrinth<br>
+Hyena JK Doutei Hunting<br>
 Hyouryuu Kangoku Chronos<br>
 Hyouryuu Net Cafe<br>
 Hyouza Goes to the Nude Beach Actually<br>
@@ -5894,6 +6305,7 @@ I Am a Cat Barista<br>
 I am a teacher: Super Mario Sweater<br>
 I Am a Wolf, After All<br>
 I Am Fish<br>
+I Am Frankie<br>
 I Am Groot<br>
 I Am Legend<br>
 I Am Mary Dunne<br>
@@ -5901,6 +6313,8 @@ I Am My Wife!?<br>
 I Banged All My Classmates After Graduation<br>
 I Became a First-Class Guide Thanks to My Childhood Friends<br>
 I Became a Mage in a Medieval Fantasy World<br>
+I Became the Duke's Male Servant<br>
+I Became the Emperor's Cat<br>
 I Became the Master of the Devil<br>
 I Became the Tyrant's Chambermaid<br>
 I Confess<br>
@@ -5914,10 +6328,12 @@ I Hate My Waifu Streamer<br>
 I Hate Running Backwards<br>
 I Hired a Contract Killer<br>
 I Just Haven't Done My Best Yet<br>
+I Kidnapped the Youngest Daughter of the Sichuan Tang Clan<br>
 I Know What You Did Last Summer (2025)<br>
 I Love Katamari<br>
 I Love You yori Aishiteru<br>
 I Married A Naga<br>
+I Married the Dragon I Killed<br>
 I My Me! Strawberry Eggs<br>
 I not Stupid<br>
 I really just want to do more.<br>
@@ -5936,6 +6352,7 @@ I Walked with a Zombie<br>
 I Want Kaede to be NTR'd<br>
 I Want My Hat Back<br>
 I Want To Be A Cute Anime Girl<br>
+I Want to Kiss 100 Monster Girls!<br>
 I Want to Punch Women!<br>
 I Want To Work Quietly<br>
 I Was the Real Head of the House<br>
@@ -5950,7 +6367,6 @@ I'm Living Happily, So Please Leave Me Alone!<br>
 I'm not a Succubus!<br>
 I'm Not Your Fated Guide, But…<br>
 I'm the Male Lead's Patron<br>
-I'm the Only Man in this Clan?!<br>
 I'm the Rain<br>
 I've Been Proposed to by a Villain<br>
 I, Robot (1939)<br>
@@ -5967,12 +6383,16 @@ Ice Age on the World of Magic: The Gathering<br>
 Ice Age: Boiling Point<br>
 Ice Age: Scrat Tales<br>
 Ice Age: Scrat's Nutty Adventure<br>
+Ice Cream Man (Image)<br>
 Ice Cream Man<br>
 Ice Love<br>
 Ichi Hatsu Matome<br>
+Ichiban Toukute, Chikai Aitsu. Kimi ni Koi wo Suru Nante, Arienai Hazu Datta<br>
 Ichidaiji<br>
+Ichiha<br>
 Ichiokunen Shugyou no Mujikaku Kensei<br>
 Ichiya Kagiri no Yukizuriman<br>
+Idle Champions of the Forgotten Realms<br>
 Idle Civilizations<br>
 Idle Harem Dungeon<br>
 Idle Magic School<br>
@@ -5981,6 +6401,8 @@ Idol Refle Sex.<br>
 Idol Showdown<br>
 Idols of Starlight<br>
 Ie, Tatemasu!<br>
+Iede Gal ni Nama Nakadashi Shimakutte, Dousei Seikatsu Hajimemashita<br>
+If Destruction Be Our Lot...<br>
 If the Fairy is Heartless, Then Let her Become a Furnace!<br>
 If There Was An Endpoint.<br>
 If This Book Exists, You're in the Wrong Universe<br>
@@ -5998,7 +6420,7 @@ Ijimete Ijirarete<br>
 Ikachan<br>
 Ikari III: The Rescue<br>
 Ikari Warriors II: Victory Road<br>
-IkeKan: Will He Turn Out Handsome? Dating on Pure Gut Feeling!<br>
+Ikemen Big Bang: A Dating Game About Potentially Hot Guys<br>
 Ikemen Futanari Kuzu Ouji<br>
 Ikenai Naisho no Kankei \~Mama to Musume to Ore no Kaikan\~<br>
 Ikenie Seijo \~Charlotte\~<br>
@@ -6015,15 +6437,15 @@ Il grande silenzio<br>
 Il mio nome è Nessuno<br>
 Illuminati Adventure<br>
 Illumination's Villain-Con Minion Blast<br>
-Illusion<br>
 Illusion of Gaia<br>
+Illusion<br>
 Ilsa, She Wolf of the SS<br>
 Ima kara Hajimete Nani ga Warui<br>
 Ima mo Eien no Une Fille<br>
 Imagination Movers<br>
 Imagine: Babies<br>
-Imagine: Fashion Designer<br>
 Imagine: Fashion Designer New York<br>
+Imagine: Fashion Designer<br>
 Imaro<br>
 Immoral Quartet \~4-nin no Seiyoku ga Karamiau, Ai to Netorare no Monogatari\~<br>
 Immoral Romantic Comedy<br>
@@ -6031,6 +6453,7 @@ Imouto ga Watashi o Okazu ni Shitate Onanie o Shite ita Hanashi<br>
 Imouto Kansatsu Nikki<br>
 Imouto no Doukyuusei ga Oshi no K-cup Haishinsha de Saoyaku ni Erabarete Shimatta Boku<br>
 Imouto no Tomodachi ga Akogare no G-Cup Gal Cosplayer Datta Hanashi<br>
+Imouto Omoi<br>
 Imouto Swap!<br>
 Imouto to Game o suru, Soshite Oba to Sex o suru<br>
 Imouto wa Onii-chan to Ecchi ga Shitai<br>
@@ -6057,12 +6480,14 @@ Inakax<br>
 Inazuma Eleven (Manga)<br>
 Inazuma Eleven 2: Kyoui no Shinryakusha<br>
 Inazuma Eleven 3: Sekai e no Chousen!!<br>
+Inazuma Eleven GO: Chrono Stone (Game)<br>
 Inazuma Eleven SD<br>
 Incarnations of Immortality<br>
 Incision<br>
 Incomplete Combustion<br>
 Incredible Crisis<br>
 Incredibles 3<br>
+Incredipede<br>
 Indiana Jones and his Desktop Adventures<br>
 Indiana Jones and the Dial of Destiny<br>
 Indie Game Battle<br>
@@ -6078,6 +6503,7 @@ Infernal Affairs<br>
 Inferno Cafe<br>
 Infinite Evolution from Zero<br>
 Infinite Flow<br>
+Infinite Stratos: Sugar and Honey<br>
 Infinity Blade III<br>
 INFINITY BULLETS<br>
 Ingoku Danchi<br>
@@ -6087,7 +6513,7 @@ Initial D The Arcade<br>
 Injustice (Movie)<br>
 Injustice 2<br>
 Injustice: Gods Among Us<br>
-Injuu Kangoku \~DIRTY PRISON SHIP\~<br>
+Injuu Kangoku ～DIRTY PRISON SHIP～<br>
 Inked<br>
 Inki na Imouto o 'Kyouiku' shite Kairaku Chuudoku no Nikubenki ni suru<br>
 Inkou Kyoushi no Saimin Seikatsu Shidouroku Kashimura Miyuki Hen Sensei no Idenshi de Watashi no Onaka o Fukuramasete, Kaigai Shingaku o Tomete Kudasai...<br>
@@ -6120,22 +6546,26 @@ Intelli Hitozuma Amamiya Touko Sensei no Hatsujou<br>
 Intelligence<br>
 Intense Gaze<br>
 Interdimensional Vending Machine<br>
+Interloper<br>
 Interstellar Wrestling League<br>
+interViolence<br>
 Into The Horizon<br>
 Into the Sea<br>
 Into the Void<br>
 Intolerable Cruelty<br>
 Intolerance<br>
 Inu mo Arukeba Hime ni Ataru<br>
+Inu mo Kuwanai<br>
 Inu o Hiroimashita<br>
 Inugami Korone Ch.<br>
+Inukubo Noa to Nakayoshi suru made<br>
 InuYasha the Movie: Affections Touching Across Time<br>
 InuYasha: Feudal Combat<br>
 InuYasha: Secret of the Divine Jewel<br>
-Invasion<br>
 Invasion of Astro-Monster<br>
-Invasion of the Body Snatchers<br>
 Invasion of the Body Snatchers (1978)<br>
+Invasion of the Body Snatchers<br>
+Invasion<br>
 Investigation of a Citizen Above Suspicion<br>
 Invincible Presents: Atom Eve<br>
 Invincible Universe (Comic)<br>
@@ -6154,6 +6584,7 @@ Inwai Rinne \~Bijukujo Rinko\~<br>
 Ion Fury<br>
 Ippaku Futsuka Onaho Tsuki 500G<br>
 Ippaku Futsuka, Mama Yamemasu.<br>
+Ippitsu Ayaru<br>
 IR8<br>
 Iris and Luna<br>
 Iris Wildthyme<br>
@@ -6163,8 +6594,8 @@ Irodori Kazoku<br>
 Iron Man (2008 Game)<br>
 Iron Man (2008)<br>
 Iron Man (2010)<br>
-Iron Man 2<br>
 Iron Man 2 (Game)<br>
+Iron Man 2<br>
 Iron Man 3: The Official Game<br>
 Iron Man and Captain America: Heroes United<br>
 Iron Man and His Awesome Friends<br>
@@ -6183,19 +6614,24 @@ IRyS Ch.<br>
 Is a Friend of a Friend a Guy?<br>
 Is It Fate?<br>
 Is Lupin Still Burning?<br>
+Is This Your First Time as a Death Metal Siren?<br>
 Isekai de Mizu no Dai Seirei Yattemasu<br>
 Isekai de Tadahitori no Mamono Tsukai \~Tenshoku Shitara Maou ni Machigawa Remashita\~<br>
+Isekai Douraku ni Akitara<br>
 Isekai H Eiyuuden \~Bishoujo Senshi-tachi wa Saikyou Gunshi no Muchana Onegai ni Sakaraenai\~<br>
 Isekai Heat Massage \~Ken to Mahou no Sekai o H na Shiatsu Skill de Musou Seiatsu!!\~<br>
 Isekai Kita no de Mahou o Sukebe na Koto ni Riyou Shiyou to Omou<br>
 Isekai Mesu Yuusha<br>
 Isekai Mofumofu Cafe<br>
 Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku<br>
+Isekai ni Tensin Shitara, Bishoujo Koujo to Kekkon Shite Koutei ni Natta node, Nonbiri Harem Seikatsu wo Tanoshimimasu<br>
 Isekai Papakatsu<br>
 Isekai Quartet<br>
 Isekai Revitalizer<br>
 Isekai Teni Shita Oji-san Majo Mura e<br>
+Isekai Teni Shite Elf no Omocha ni Natta Ore<br>
 Isekai Tensei Yuusha Yoshida Haruo wa Koi o Suru<br>
+Isekai Toushou no Maken Seisaku Gurashi<br>
 Isekai∞Isekai<br>
 Ishmael<br>
 Ishu Renai<br>
@@ -6218,13 +6654,15 @@ It's a Very Merry Muppet Christmas Movie<br>
 It's All Gone Pete Tong<br>
 It's Happy Bunny<br>
 It's Mr. Pants<br>
+It's Not Like I Like You!!<br>
 It's Not Your Baby!<br>
 It's Raining After All<br>
+It's You, Out of the Blue<br>
 IT: Welcome to Derry<br>
 Itadaki Joshi, Itadakimasu \~Papa Katsu Joshi Korashime Keikaku\~<br>
 Itadaki Street DS<br>
-Itadakimasu<br>
 Itadakimasu (Mura)<br>
+Itadakimasu<br>
 Itsu made mo Mama to Issho! \~Yuuwaku Mama no Oppai ni Amaete Ippai Shasei Shitai!\~<br>
 Itsudemo Jitaku Ni Kaereru Ore Wa, Isekai De Gyoushounin O Hajimemashita<br>
 Itsuka Minoreba<br>
@@ -6242,10 +6680,11 @@ Ivor the Engine<br>
 IZ\*ONE<br>
 Izon Taishitsu na Yandere Kanojo wa Ore no Iinari<br>
 Izure Shinwa no Ragnarok<br>
-Izzy<br>
 Izzy & Earl<br>
+Izzy<br>
 J-Stars Victory VS<br>
 Jack 64<br>
+Jack and the Beanstalk<br>
 Jack Bros.<br>
 Jack Frost (1997)<br>
 Jack Frost (1998)<br>
@@ -6267,9 +6706,10 @@ Jak X: Combat Racing<br>
 Jake & Milo<br>
 Jakou no Lyla \~Allure of MUSK\~<br>
 Jakusha Futanari Kintama Hayashite Toshishita Wakarase Tanetsuke<br>
+Jam the Housnail<br>
 James Bond Jr.<br>
-James Cameron's Avatar: The Game<br>
 James Cameron's Avatar: The Game (Wii)<br>
+James Cameron's Avatar: The Game<br>
 James Pond: Underwater Agent<br>
 Jammer Splash<br>
 Jane and the Dragon<br>
@@ -6279,6 +6719,7 @@ Janitor Joe<br>
 Janken Horn<br>
 Janoschs Traumstunde<br>
 Japanese School Life<br>
+Jashin no Kusogaki<br>
 Jason Goes to Hell: The Final Friday<br>
 Jason Newsted and the Chophouse Band<br>
 Jason vs. Leatherface<br>
@@ -6294,12 +6735,13 @@ JBVO<br>
 JC Wakarase Seikyouiku<br>
 Jean de Florette<br>
 Jedidja<br>
+Jeff & Some Aliens<br>
 Jeff and His Super Hero Friends<br>
 Jeff Waring<br>
 Jelly Boy<br>
 Jelly Jamm<br>
-Jen<br>
 Jen And Amber Don't Get Along<br>
+Jen<br>
 Jenna and Lena<br>
 Jenny and Lena<br>
 Jerma Rumble<br>
@@ -6348,7 +6790,9 @@ Jiyi Guanli Ju<br>
 JK Couple ga Asedaku de Ecchi Suru Dake<br>
 JK Jingai Gal wa Ningen ga Kaitai!<br>
 JK Mei no Karada wa Oji no Mono<br>
+JK Ojou-sama no Real Dasshutsu Game<br>
 JK Senshi Bunny<br>
+JK to Eroriman 2 \~Meikko JK o Mou Hitori Loveho ni Tsurekonde, Sara ni Yaritai Houdai\~<br>
 JK-ka Refle<br>
 JLA Adventures: Trapped in Time<br>
 Job Job<br>
@@ -6359,6 +6803,7 @@ John Carpenter's Cathedral<br>
 John Carpenter's Toxic Commando<br>
 John Denver & the Muppets: A Christmas Together<br>
 John Dies at the End<br>
+JOHN GLEEP<br>
 John Henry<br>
 John Silence, Physician Extraordinary<br>
 John Wick Hex<br>
@@ -6380,6 +6825,7 @@ JoJo's Pitter-Patter Pop!<br>
 Joke Boat<br>
 Joken Kokka ni Okeru Konin to Kazoku Seikatsu<br>
 Joker: Folie à Deux<br>
+Jokyoushi 5-nin to Boku 1-ri<br>
 Jolyne, Fly High with GUCCI<br>
 Jonah Hex (2010)<br>
 Jones in the Fast Lane<br>
@@ -6399,7 +6845,9 @@ Josou Sennen Oukoku<br>
 Josou Shinwa<br>
 Josou Souseiki<br>
 Josou Yuriarashi<br>
+Josoukko Ninja ga Bunshin ni Kakomareta!<br>
 Josuiji Shinri Ch.<br>
+Jouba Joshi ni Kijouraretai!<br>
 Joukyou Seikatsuroku Ichijou<br>
 Joulupukki ja noitarumpu<br>
 Journey to Silius<br>
@@ -6413,8 +6861,8 @@ Judex<br>
 Judge Dredd: Dredd vs. Death<br>
 Judge Priest<br>
 Judgement Day!<br>
-Judith<br>
 Judith of Bethulia<br>
+Judith<br>
 Jugemu<br>
 Juheiso-gata Joshikosei<br>
 Juicy Realm<br>
@@ -6436,8 +6884,8 @@ Jumanji: The Video Game<br>
 Jumanji: The VR Adventure<br>
 Jumanji: Wild Adventures<br>
 Jumborg Ace<br>
-JUMP HERO<br>
 JUMP HERO Gaiden<br>
+JUMP HERO<br>
 Jump Rope Challenge<br>
 JUMP SUPER STARS<br>
 JUMP ULTIMATE STARS<br>
@@ -6462,8 +6910,8 @@ Junji Ito Collection<br>
 Junji Ito Maniac: An Infinite Gaol<br>
 Junji Ito Maniac: Japanese Tales of the Macabre<br>
 Junkzero Monster Girl<br>
-Juno<br>
 Juno (Film)<br>
+Juno<br>
 Jurard Run<br>
 Jurassic Park (Arcade)<br>
 Jurassic Park (Genesis)<br>
@@ -6486,9 +6934,9 @@ Jurassic Park: Operation Genesis<br>
 Jurassic Park: Rampage Edition<br>
 Jurassic Park: Survival<br>
 Jurassic Park: Trespasser<br>
-Jurassic World Evolution<br>
 Jurassic World Evolution 2<br>
 Jurassic World Evolution 3<br>
+Jurassic World Evolution<br>
 Jurassic World: Aftermath<br>
 Jurassic World: Alive<br>
 Jurassic World: The Game<br>
@@ -6499,7 +6947,6 @@ Just Between Us<br>
 Just Cause 2<br>
 Just Cause 4<br>
 Just Dance (2009)<br>
-Just Dance 2<br>
 Just Dance 2014<br>
 Just Dance 2015<br>
 Just Dance 2016<br>
@@ -6513,14 +6960,15 @@ Just Dance 2023 Edition<br>
 Just Dance 2024 Edition<br>
 Just Dance 2025 Edition<br>
 Just Dance 2026 Edition<br>
+Just Dance 2<br>
 Just Dance 3<br>
 Just Dance 4<br>
 Just Dance China<br>
 Just Dance Now<br>
 Just Dance VR<br>
-Just Dance Wii<br>
 Just Dance Wii 2<br>
 Just Dance Wii U<br>
+Just Dance Wii<br>
 Just Dance: Decades of Hits<br>
 Just Dance: Greatest Hits<br>
 Just Dance: Party<br>
@@ -6528,8 +6976,8 @@ Just Deserts<br>
 Just4fun<br>
 Justice League (2017)<br>
 Justice League Action<br>
-Justice League Dark<br>
 Justice League Dark: Apokolips War<br>
+Justice League Dark<br>
 Justice League vs. Teen Titans<br>
 Justice League vs. the Fatal Five<br>
 Justice League x RWBY: Super Heroes and Huntsmen, Part One<br>
@@ -6544,6 +6992,7 @@ Justice League: The New Frontier<br>
 Justice League: Throne of Atlantis<br>
 Justice League: War<br>
 Justice League: Warworld<br>
+Justice Monsters Five<br>
 Justice Society: World War II<br>
 JusticeBattler Proudia<br>
 Justin Bieber: Never Say Never<br>
@@ -6554,8 +7003,10 @@ Juujin Guuwa<br>
 Juumonji-kun shika mienai!!<br>
 Juuni Senshi Bakuretsu Eto Ranger<br>
 Juusho Futei Camper wa Dungeon de Nonbiri to Kurashitai \~Kiken na Shinsou Monster mo Ore ni Totte wa Shokuzai desu\~<br>
+Jão: Memórias Póstumas<br>
 K-12<br>
 K-9 and Company<br>
+K-Pop Group Mascots<br>
 K.C. Munchkin!<br>
 K9<br>
 Kaa-san wa Home Helper<br>
@@ -6578,6 +7029,8 @@ Kageyama-kun no Anyaku × Seishun Direction<br>
 Kagi Hime Monogatari: Eikyuu Alice Rondo<br>
 Kaginado (Series)<br>
 Kaichou to Fukukaichou no Fujun na Otsukiai<br>
+Kaidan Toshidensetsu Shinya no Eki de Mesugaki ni Totsuzen Ecchi o Semarare Shiboritorareru Hon<br>
+Kaidan Toshidensetsu Totsuzen Seikaku ga Kawatta Osananajimi to Icha Love shite tara Haramasete shimatta Hanashi<br>
 Kaifuku Lotion de Maou wo Taosu Koto ni Natta. \~Isekai Byurubyuru Kouryakuki\~<br>
 Kaigai no Ero Douga Site de Ore Dake Mushuusei Dungeon Haishin: Musou shite Super Chat No.1 ni Nattara Ssekaiju no Josei Performer kara barizogon ga DM de Todokimashita<br>
 Kaigai Shusshin no Shinkon Tsuma ga Hoka no Otoko to Yaritai to Dogeza Shite Kimashita<br>
@@ -6589,11 +7042,12 @@ Kaijyu<br>
 KAIMA<br>
 Kaito Ruby<br>
 Kaitou Tenshi Twin Angel \~Toki to Sekai no Labyrinth\~<br>
-Kaizou Choujin Shubibinman<br>
 Kaizou Choujin Shubibinman Zero<br>
+Kaizou Choujin Shubibinman<br>
 Kajko i Kokosz<br>
 Kajtek i Koko<br>
 Kajyo-Sapo<br>
+Kakan Ruirui: The Caged Lantern of Yomi<br>
 Kakko Tsukete Eroi Koto ni Kyoumi Nai Furi Shitetara Ore no Hou ga Saki ni Suki datta Osananajimi o Erozaru no Tomodachi ni Torareru Ohanashi<br>
 KAKU: Ancient Seal<br>
 Kakure Kyonyuu no Bungaku Shoujo Toshoshitsu no Haitoku Jugyou<br>
@@ -6619,6 +7073,7 @@ Kanae Channel<br>
 KanColle Movie<br>
 Kanda Alice mo Suiri Suru.<br>
 Kane & Lynch 2: Dog Days<br>
+Kanente-san to Onawa-kun<br>
 Kang & Kodos' Twirl 'n' Hurl<br>
 Kangaroo Jack<br>
 Kangokujou \~Ingyaku no Shihai\~<br>
@@ -6634,8 +7089,8 @@ Kanojo no Imouto wa Jirai-kei. \~Onee-chan ni Naisho de Honki no Uwaki Koubi… 
 Kanojo no Kinpatsu Mama ga Sukebe Sugiru Ken<br>
 Kanojo no Tomodachi wa Dosukebe Kasshoku Gyaru<br>
 Kanojo o Netorase Fuuzoku ni Nante Tsurete-kun ja Nakatta<br>
-Kanojo Saimin<br>
 Kanojo Saimin Revenge<br>
+Kanojo Saimin<br>
 Kanojo wa Mizumizushii<br>
 Kanojo wa Okane no Tame ni…<br>
 Kanojo wo Ubatta Ikemen Bishoujo ga Nazeka Oremade Nerattekuru<br>
@@ -6660,17 +7115,19 @@ Karappo no Aine<br>
 Karasu Tengu Kabuto<br>
 Karate Baka Ichidai<br>
 Karate Kid: Legends<br>
-Karateka<br>
 Karateka (2012)<br>
+Karateka<br>
 Kare Nanka yori Watashi no Houga Iidesuyo?<br>
 Karen Girl's<br>
 Kareshi no Amerikajin Mama ga Futanari datta Ken ni Tsuite<br>
+Kareshi no Tame ni Nugimasu.<br>
 Kareshi-mochi Shoufu Ikusei RPG<br>
 Kariage-chan<br>
 Karizuma - Kon'ya, Aniyome to Nemasu -<br>
 KARLSON<br>
 Karlsson-on-the-Roof<br>
 Karma's World<br>
+KARMA: The dark world<br>
 Karmachakra<br>
 Karnov's Revenge<br>
 Karting of Banban<br>
@@ -6695,6 +7152,7 @@ Katuri<br>
 Katy, la oruga<br>
 Kawa Entertainment<br>
 Kawaii Kouhai ga SeFri ni Natte Agemasu ne<br>
+Kawaii no wa Zurui<br>
 Kawaikute Zankoku<br>
 Kawariyuku Kanojo \~Osananajimi wa Dou Agaite mo Netorareru\~<br>
 Kazama Iroha Ch.<br>
@@ -6704,8 +7162,8 @@ Kaze no Klonoa 4Koma Manga Gekijou<br>
 Kaze wo Tsugumono<br>
 Keep in Touch, Okay?<br>
 Keep the Likes Private<br>
-Keeper<br>
 Keeper of the King<br>
+Keeper<br>
 Keeping Up Appearances<br>
 Keeping Up with the Joneses<br>
 Keisatsu-kan to Onee-san<br>
@@ -6713,6 +7171,7 @@ Keitai de Muchimuchi na Chounyuu JD ni Chinpo o Shigoki Agete Morau Hanashi<br>
 Keitai Denjū Telefang<br>
 Kekkou Kamen<br>
 Kemo Cafe<br>
+Kemo Otokonoko Lovers<br>
 Kemokko Dobutsuen!<br>
 Kemomimi Shoujo no Shiawase Gohan<br>
 Kemono Friends (2015 Mobile Game)<br>
@@ -6731,6 +7190,7 @@ Kenzoku e no Sentaku<br>
 Keppeki Fuukiiin Succubus no Internship<br>
 Keric's Komplex<br>
 Kermit's Swamp Years<br>
+Kero Kero Bonito<br>
 Kes<br>
 Keshikasu-kun<br>
 Key & Peele<br>
@@ -6741,29 +7201,36 @@ Khimera: Puzzle Island<br>
 Khumba<br>
 Ki ni Naru Kanojo no Mama wa Gen'eki Mahou Shoujo - Shiborare Sandwich Seikatsu<br>
 Kichiku: Oyako Choukyou Nikki<br>
-Kick Off<br>
 Kick Off (Manga)<br>
+Kick Off<br>
 Kickassia<br>
+KickFlip<br>
+KickMaster<br>
 Kid Chameleon<br>
 Kid Icarus: Of Myths and Monsters<br>
-Kid Klown in Crazy Chase<br>
 Kid Klown in Crazy Chase 2: Love Love Hani Soudatsusen<br>
+Kid Klown in Crazy Chase<br>
+Kid Niki: Radical Ninja<br>
 Kid Thing<br>
+Kidbash: Super Legend<br>
 Kidnapped<br>
 Kidnapping, Caucasian Style<br>
-Kids<br>
 Kids Return<br>
 KIDS SEE GHOSTS<br>
+Kids<br>
 Kidz Bop Comic Adventures<br>
+KiiiKiii<br>
 Kijouin Sensei no Harem LIVE<br>
 KIK<br>
 Kikaiteki Futanari Shasei Kanri<br>
 KiKi KaiKai<br>
+Kikkake wa Natsuyasumi<br>
 Kill Heel<br>
 Kill la Kill - IF<br>
 Kill the Lights<br>
 Killer Device and Never End<br>
 Killer Joe<br>
+Killer Junkyard<br>
 Killer Queen and Deep End<br>
 Killer Whale Protocol<br>
 Killer's Kiss<br>
@@ -6771,8 +7238,8 @@ Killers of Kilimanjaro<br>
 Killers of the Flower Moon<br>
 Killing<br>
 Killjoy<br>
-Killzone<br>
 Killzone 3<br>
+Killzone<br>
 Kimajime Kyouei Joshi, Sei ni Oboreru<br>
 Kimeseku \~Namaiki Sister Kusurizuke!\~<br>
 Kimi Dake no Ponytail<br>
@@ -6814,8 +7281,8 @@ King Kong Escapes<br>
 King Kong vs. Godzilla<br>
 King Koopa's Kool Kartoons<br>
 King Kull<br>
-King Lear<br>
 King Lear (1987)<br>
+King Lear<br>
 King of Comedy<br>
 King of Fighters R-1<br>
 King of Fighters R-2<br>
@@ -6827,6 +7294,7 @@ King of Thieves<br>
 King of Tokyo<br>
 King or Fail<br>
 King Series<br>
+King Star King<br>
 King's Knight<br>
 King's Quest (2015)<br>
 King's Quest IV: The Perils of Rosella<br>
@@ -6842,6 +7310,7 @@ Kingdom Rush 5: Alliance<br>
 Kingdom Rush: Origins<br>
 Kingdom Rush: Vengeance<br>
 Kingpin<br>
+Kingsglaive: Final Fantasy XV<br>
 Kingsley's Adventure<br>
 Kinjo no Jimi na JC ni Otona no Asobi o Oshiete mita Hanashi<br>
 Kinjo no Onnanoko<br>
@@ -6852,6 +7321,7 @@ Kinnikuman: The Stolen Championship Belt<br>
 KinnikuNeko: SUPER MUSCLE CAT<br>
 Kinou no Teki wa Kyou mo Teki<br>
 Kinpatsu Chounyuu Gal ni Gyaku DeliHeal Atsukai Sarete Iru Ore no Hanashi<br>
+Kinpatsu Tsuma no Otomodachi<br>
 Kirai Doushi no Watashitachi wa Ichiya no Ayamachi de<br>
 Kirameki no Kyoudai: Sex Crime<br>
 Kirameku Kaben.<br>
@@ -6871,6 +7341,7 @@ Kirenu Hai Nado Anmari Nai!<br>
 Kiroileva siili<br>
 Kiryu Coco Ch.<br>
 Kiss de Egaku Ittousei<br>
+Kiss For Tomorrow<br>
 Kiss Me In The Dark Of Night<br>
 Kiss Me, Stupid<br>
 Kiss of the Tarantula<br>
@@ -6884,7 +7355,9 @@ Kite Liberator<br>
 Kite Man: Hell Yeah!<br>
 Kite ne! Mahou Senshi no Gakuensai \~Fandisc no Otome-tachi\~<br>
 Kitsch Wedding<br>
+Kitsune Winter<br>
 Kitty Kart 64<br>
+Kiyota-san wa Yogosaretai!?<br>
 Kiyoubinbou, Jou wo Tateru \~Kaitaku Gakuen no Rettousei na no ni, Joukyuu-shoku no Skill to Mahou ga Subete Tsukaemasu\~<br>
 Kizuguchi to Houtai<br>
 KLAP!! \~Kind Love And Punish\~<br>
@@ -6911,6 +7384,7 @@ KOF Sky Stage<br>
 KOF: Maximum Impact Regulation A<br>
 Kofi Quest<br>
 Koha-Ace<br>
+Kohaku-san Osouji<br>
 Kohitsuji-tachi no Tokubetsu Koushuu<br>
 Koi ga Michitara<br>
 Koi mo Sugireba<br>
@@ -6922,8 +7396,10 @@ Koi wa Hare Mono Sawarubekarazu<br>
 Koi wo Omoide ni Suru Houhou wo, Watashi ni Oshiete yo<br>
 Koi wo Suru Hi no Lingerie<br>
 Koihime†Enbu<br>
+Koiito Island e Youkoso<br>
 Koisuru Gokudou Oniisan<br>
 Koisuru Kuroyagi<br>
+Koisuru Nante Baka no Yamai<br>
 Kojirase Junai Monster<br>
 Koko wa Tengoku ja Nai kedo<br>
 Kokoro Connect: Yochi Random<br>
@@ -6940,8 +7416,8 @@ KOLONI Their Story<br>
 Komada-san wo Komarasetai<br>
 Kon's Lesson<br>
 Kon'yakusha no Hahaoya wa, Ore no Motokano Deshita. \~Mama ni Natta Kara ni wa, I\~ppai Ogyarasete Ageru♪\~<br>
-Kona<br>
 Kona II: Brume<br>
+Kona<br>
 Konami Krazy Racers<br>
 Konchuki<br>
 Konga<br>
@@ -6960,6 +7436,7 @@ Kono Yo de Ichiban Suteki na Owarikata<br>
 Kono, Hikyoumono!!<br>
 Konpou Shoujo<br>
 Konyaku Haki Saremashite (Wara)<br>
+Kopfstand<br>
 Kore Ijou wa Yurushite...<br>
 Korean Actors & Actresses<br>
 Koro-san's Home Wan! Derby<br>
@@ -6981,6 +7458,7 @@ Koujo Tensei: Densetsu no Dai Madoushi (♂), Hime Kishi to Narite Densetsu no R
 Koukando Zero no Onnanoko ni Saimin o Kakete Icha Love Ecchi.<br>
 Koukinaru Meidensu \~Ankoku ni Somari Yuku Kizuna\~<br>
 Koukotsu no Ori<br>
+Koukroseatro: Yūkyū no Hitomi<br>
 Koukyuu Ichiban no Akujo<br>
 Koumajou Densetsu II: Stranger's Requiem<br>
 Koumajou Densetsu: Scarlet Symphony<br>
@@ -6990,6 +7468,8 @@ Koushinchou Volley-bu no Seisokei Kanojo ga Senpai no Mono ni Natte Shimau Ichib
 Kousou Senki Christia<br>
 Kousuke x Natsuki<br>
 Kouzuki-san to Mizukura-kun<br>
+Kowloon City Love Rhapsody<br>
+KOZO<br>
 Kozue's Strange Journey 2<br>
 Kozukuri Youkai H Henka \~Otome o Okasu Hyoui Gattai\~<br>
 Kozure Omega to Boukun Yakuza<br>
@@ -7003,6 +7483,7 @@ Krypto the Superdog (TV)<br>
 Krypton<br>
 Krän<br>
 Kubuś Piekielny<br>
+Kubz Scouts<br>
 Kuchibeta Shokudou<br>
 Kuchidome no Gohoubi wa Dansou Otome to Ichaero Desu!<br>
 Kuchiwaru Shio Taiou no Shiotani-san wa, Naze ka Ore o Nuite Kureru<br>
@@ -7013,6 +7494,7 @@ KUKL<br>
 Kuky se vrací<br>
 Kulipari<br>
 KuloNiku: Bowl Up!<br>
+Kuma Senshi no Bokki Christmas Special<br>
 KUMAPAPA<br>
 Kumiko, the Treasure Hunter<br>
 Kumo no Mukou Yakusoku no Basho<br>
@@ -7032,17 +7514,23 @@ Kuro Gal Hokeni Jisshuu Chu\~!<br>
 Kuro Gal Kyonyuu Gimai wa Boku o Yasashiku Sakusei Shitai<br>
 Kuro Gal Maid Inma, Goshu O Kuu.<br>
 Kuro Gal to Kimodameshi<br>
+Kuro Gal á La Carte<br>
 Kuro Gal-chan wa Echiechi Caba-jou♥<br>
 Kuro Gyaru Bitch-ka Keikaku! \~Hikikomori Imouto o Inran Kousei\~<br>
 Kuro Gyaru no Denshanai Ingi \~Batsu Game no Hyouteki ni Sareta Boku\~<br>
 Kurokami no Maria-sama<br>
+Kurokamitsuma no Otomodachi<br>
+Kurone's Feelings \~Apprentice Witch of Starfall Village\~<br>
 Kuru Kuru Kururin<br>
 Kururin Paradise<br>
 Kururin Squash!<br>
+Kusareen Zakochikubi<br>
 Kuso Namaiki na Gyaru Kouhai Azato Kawaii Yuuwaku \~Senpaitte, Konnanode Bocchaun Desu kaa♪\~<br>
 Kuso Namaiki na Loli Kyonyuu Mesugaki o Otona Chinpo de Wakaraseru<br>
+Kusoge Online (Kari)<br>
 Kusozako Sourou Maou wa Chouanzangata no Mucchi Muchi Elf Mama ni Makeppanashi<br>
 Kusozako Sourou Maou wa Chouchoushin no Mucchimuchi Dekashiri Majo ni mo Makeppanashi<br>
+Kusuriya no Hitorigoto \~Itsuwari no Outei\~<br>
 Kusuriya no Hitorigoto Movie: Bouhi no Hihou<br>
 Kuuchuu Sampo<br>
 Kwak Ha-jun's Observation Diary<br>
@@ -7067,6 +7555,7 @@ Kyou mo Kurosaki-san no Turn!<br>
 Kyou wa Nani Shou?<br>
 Kyoudai, Ryokousuru.<br>
 Kyougaku ni Natta Moto Danshikou ni Choroi Seikaku no Onna no Ko ga Tatta Hitori dake Nyuugaku Shitara<br>
+Kyougoku Natsuhiko: Kousetsu Hyaku Monogatari<br>
 Kyounyuu Nee-chan to Asobanai no?<br>
 Kyouran Makaism<br>
 Kyoutou Project<br>
@@ -7074,6 +7563,7 @@ Kyuss<br>
 Kyuujitsu no Chichizuri<br>
 Kyuukatsu o Josou Suru<br>
 Kyuusekkin!! \~Koi wa Oshiire no Naka de\~<br>
+Kyuuten Chokka no Holy Night☆<br>
 Käpt'n Blaubär Club<br>
 Käpt'n Blaubärs Seemannsgarn<br>
 Kōya no Shōnen Isamu<br>
@@ -7121,10 +7611,12 @@ La Mandragore<br>
 La maschera del demonio<br>
 La maudite Québécoise<br>
 La Máquina de Hacer Pájaros<br>
+La Nausée<br>
 La nave delle donne maledette<br>
 La Petite Mort<br>
 La Petite Vie<br>
 La Poison<br>
+La rivière à l'envers<br>
 La règle du jeu<br>
 La Science des rêves<br>
 La strada<br>
@@ -7148,23 +7640,29 @@ Lady Vengeance<br>
 Ladybug & Cat Noir: The Movie<br>
 Lagim<br>
 Lagtrain<br>
+Laidbackers<br>
 Laina<br>
 Lake<br>
 Lala-Oopsies: A Sew Magical Tale<br>
 Lalaloopsy Girls: Welcome to L.A.L.A. Prep School<br>
 Lalaloopsy Ponies: The Big Show<br>
 Lamb<br>
+Lamezone<br>
 Lamia's Game Room<br>
 Lancelot Link, Secret Chimp<br>
 Land of Illusion Starring Mickey Mouse<br>
 Land of Monsters<br>
-Land of the Dead<br>
 Land of the Dead: Road to Fiddler's Green<br>
+Land of the Dead<br>
 Land of the Lost<br>
 Landstalker<br>
 Langrisser: Sea of Sword<br>
 Lanterns<br>
+Lara Croft and the Guardian of Light<br>
+Lara Croft and the Temple of Osiris<br>
 Lara Croft GO<br>
+Lara Croft: Relic Run<br>
+Larry Potter and His Best Friend Lilly<br>
 Larryboy: The Cartoon Adventures<br>
 Las Aventuras de El Halcón Negro<br>
 Las sergas de Esplandián<br>
@@ -7176,16 +7674,18 @@ Last Action Hero<br>
 Last Armageddon<br>
 Last Night Last Call<br>
 Last of the Red Hot Lovers<br>
+Last Order -Final Fantasy VII-<br>
 Last Tango in Paris<br>
 Lastikman<br>
-Late Night<br>
 Late Night Delight<br>
+Late Night<br>
 Late Spring<br>
 LATENCY<br>
 Laugh-Out-Loud Cats<br>
 Laura<br>
 Layer Kanojo<br>
 Layers of Fear (Ito)<br>
+LazarBeam<br>
 Lazarus (Comic)<br>
 Lazor Wulf<br>
 Lazy Jones<br>
@@ -7195,8 +7695,8 @@ Le Bureau des affaires occultes<br>
 Le Bâtard de Kosigan<br>
 Le Casse<br>
 Le Cerveau<br>
-Le Chat<br>
 Le Chat du rabbin<br>
+Le Chat<br>
 Le Château des Animaux<br>
 Le clan des Siciliens<br>
 Le Collège noir<br>
@@ -7224,6 +7724,7 @@ Le Mépris<br>
 Le notti bianche<br>
 Le Pacha<br>
 Le Petit Nicolas<br>
+Le pouvoir de M<br>
 Le Prix du danger<br>
 Le professionnel<br>
 Le père noël est une ordure<br>
@@ -7232,6 +7733,7 @@ Le Roman d'un tricheur<br>
 Le Royaume sans nom<br>
 Le Salaire de la peur<br>
 Le Sauvage<br>
+Le Scorpion<br>
 Le Scrameustache<br>
 Le Secret du Roi<br>
 Le Signe du Lion<br>
@@ -7260,24 +7762,24 @@ Legend of Horang<br>
 Legend of the Three Caballeros<br>
 Legendary Sword<br>
 Legends of Oz: Dorothy's Return<br>
-Legion<br>
 Legion of Mary<br>
 Legion of Super Heroes<br>
 Legion of Super-Heroes (Movie)<br>
+Legion<br>
 LEGO Agents<br>
-LEGO Batman 2: DC Super Heroes<br>
 LEGO Batman 2: DC Super Heroes (Handheld)<br>
+LEGO Batman 2: DC Super Heroes<br>
 LEGO Batman 3: Beyond Gotham<br>
 LEGO Batman: Legacy of the Dark Knight<br>
-LEGO Batman: The Videogame<br>
 LEGO Batman: The Videogame (Handheld)<br>
-LEGO Battles<br>
+LEGO Batman: The Videogame<br>
 LEGO Battles: Ninjago<br>
+LEGO Battles<br>
 LEGO Black Falcons<br>
 LEGO Black Knights<br>
 LEGO Brawls<br>
-LEGO City<br>
 LEGO City Undercover: The Chase Begins<br>
+LEGO City<br>
 LEGO DC Batman: Family Matters<br>
 LEGO DC Comics Super Heroes: Aquaman: Rage of Atlantis<br>
 LEGO DC Comics Super Heroes: Batman Be-Leaguered<br>
@@ -7306,10 +7808,10 @@ LEGO Marvel Avengers: Code Red<br>
 LEGO Marvel Avengers: Loki in Training<br>
 LEGO Marvel Avengers: Mission Demolition<br>
 LEGO Marvel Avengers: Time Twisted<br>
-LEGO Marvel Super Heroes<br>
 LEGO Marvel Super Heroes – Black Panther: Trouble in Wakanda<br>
 LEGO Marvel Super Heroes: Maximum Overload<br>
 LEGO Marvel Super Heroes: Universe in Peril<br>
+LEGO Marvel Super Heroes<br>
 LEGO Marvel's Avengers<br>
 LEGO Masters<br>
 LEGO Monster Fighters<br>
@@ -7318,9 +7820,11 @@ LEGO Ninjago: Shadow of Ronin<br>
 LEGO Party!<br>
 LEGO Pirates of the Caribbean: The Video Game<br>
 LEGO Racers<br>
-LEGO Star Wars III: The Clone Wars<br>
 LEGO Star Wars III: The Clone Wars (Handheld)<br>
+LEGO Star Wars III: The Clone Wars<br>
+LEGO Star Wars: The Empire Strikes Out<br>
 LEGO Star Wars: The Force Awakens<br>
+LEGO Star Wars: The Padawan Menace<br>
 LEGO The Hobbit<br>
 LEGO The Incredibles<br>
 LEGO The Lord of the Rings<br>
@@ -7381,7 +7885,9 @@ Les Tribulations d'un Chinois en Chine<br>
 Les Trois Mousquetaires<br>
 Les Vampires<br>
 Les vécés étaient fermés de l'intérieur<br>
+Les Xipéhuz<br>
 Lesbian Space Princess<br>
+Lesbian Vampire Killers<br>
 Lesfes Co Candid Reporting<br>
 Lesser-kun and Panda-kun<br>
 Lesson Learnt 2<br>
@@ -7405,7 +7911,9 @@ Let's wait for tomorrow to take down the Demon Lord<br>
 Lethal Weapon<br>
 Letter Quest: Grimm's Journey<br>
 Letterkenny<br>
+Letters From a Rainy Day -Oceans and Lace-<br>
 Letyat zhuravli<br>
+Levelmaker -Level-age Shinagara Isekai Seikatsu-<br>
 Lewd Leaf Land - Mapple Tea Ecstasy<br>
 Li Zi and Nian Nian<br>
 Liar Liar (Movie)<br>
@@ -7443,26 +7951,30 @@ Like Father, Like Daughter<br>
 Lil i Put<br>
 Lil Jon & the East Side Boyz<br>
 Lilac<br>
-LILIES<br>
 Lilies Complex<br>
 Lilies in The Graveyard<br>
+LILIES<br>
 Lilium x Triangle<br>
 Lilla spöket Laban<br>
 Lilo & Stitch 2: Stitch Has a Glitch<br>
 Lily Lily La La Land<br>
 Lily's Night Off<br>
 Limelight<br>
-Limitless<br>
 Limitless (2015)<br>
+Limitless<br>
 Lincoln<br>
 Lindemann<br>
-Link<br>
 Link and Ring<br>
 Link's Crossbow Training<br>
 Link: Eat, Love, Kill<br>
+Link<br>
 Linkle Liver Story<br>
+Lion's Heart<br>
 Lioncops<br>
 Liora Torawareta Onna Kishi<br>
+Lipstick Devil<br>
+LipTrip \~My Boss Is My Heat Suppressant?!\~<br>
+Lisa and the Grimoire<br>
 Lit a Light<br>
 Litany<br>
 LitMedia<br>
@@ -7484,6 +7996,7 @@ Little Nicky<br>
 Little Nightmares VR: Altered Echoes<br>
 Little Orphan Annie<br>
 Little Otik<br>
+Little Princess GO!<br>
 Little Red Riding Hood's Zombie BBQ<br>
 Little Robots<br>
 Little Samson<br>
@@ -7493,6 +8006,7 @@ Little Vampire<br>
 Little Women (K-Drama)<br>
 LittleBigPlanet Karting<br>
 Littlest Pet Shop: New Puppy on the Block<br>
+liv (IRL)<br>
 Live Forever As You Are Now With Alan Resnick<br>
 Live on Cardliver Kakeru<br>
 LiveRevolt<br>
@@ -7500,6 +8014,7 @@ Living As A Maid in Prison<br>
 Living With the Dangerous Beast<br>
 Liyla and the Shadows of War<br>
 Loaded<br>
+Loadstar: The Legend of Tully Bodine<br>
 Loca juventud<br>
 Local Hero<br>
 Lock 'n' Chase<br>
@@ -7510,17 +8025,20 @@ LocoRoco Cocoreccho!<br>
 LocoRoco: Midnight Carnival<br>
 Locuras de Isidoro<br>
 Loeki de Leeuw<br>
-Logan<br>
 Logan Lucky<br>
 Logan's Run<br>
+Logan<br>
 Lois & Clark: The New Adventures of Superman<br>
+Lollipop Factory<br>
 Lollipop Officer<br>
 London After Midnight<br>
 London: Echoes of the Past<br>
 Lonely Wolf, Lonely Sheep<br>
+Long as We Have Loved<br>
 Long Awaited Feelings<br>
 Long Day's Journey into Night<br>
 Long Live Hatred<br>
+Long Live the Black Parade<br>
 Long Night Comes<br>
 Longlegs<br>
 Look Who's Talking<br>
@@ -7533,19 +8051,19 @@ Looney Tunes (GB)<br>
 Looney Tunes B-Ball<br>
 Looney Tunes Cartoons<br>
 Looney Tunes Collector: Martian Alert!<br>
-Looney Tunes Collector: Martian Revenge!<br>
 Looney Tunes Dash!<br>
 Looney Tunes Galactic Sports<br>
-Looney Tunes Racing<br>
 Looney Tunes Racing (GBC)<br>
+Looney Tunes Racing<br>
 Looney Tunes World of Mayhem<br>
 Looney Tunes: Acme Antics<br>
 Looney Tunes: Acme Arsenal<br>
-Looney Tunes: Back in Action<br>
 Looney Tunes: Back in Action (Game)<br>
+Looney Tunes: Back in Action<br>
 Looney Tunes: Cartoon Conductor<br>
 Looney Tunes: Dizzy Driving<br>
 Looney Tunes: Duck Amuck<br>
+Looney Tunes: Marvin Strikes Back!<br>
 Looney Tunes: Sheep Raider<br>
 Looney Tunes: Space Race<br>
 Looney Tunes: Wacky World of Sports<br>
@@ -7566,6 +8084,7 @@ Los dos golfillos<br>
 Los Fruittis<br>
 Los Hijos de los Magos Muertos<br>
 Los Lobotomys<br>
+Los Payasos de la Tele<br>
 Lose to be Loose<br>
 Loser Girl<br>
 LOST EPIC<br>
@@ -7576,8 +8095,8 @@ Lost Order<br>
 Lost Words: Beyond the Page<br>
 LOST: Via Domus<br>
 Lovage<br>
-Love Alarm<br>
 Love Alarm 2<br>
+Love Alarm<br>
 Love Allergy Syndrome<br>
 Love and Risk<br>
 Love and Roll<br>
@@ -7596,14 +8115,16 @@ Love is an Illusion! - The Queen<br>
 Love is Overkill<br>
 Love Kiss! Anchor<br>
 Love Live! Nijigasaki High School Idol Club: TOKIMEKI Roadmap to Future<br>
+Love Live! School idol festival 2 MIRACLE LIVE!<br>
+Love Live! School idol festival \~after school ACTIVITY\~<br>
 Love Love Sexy Salaryman<br>
 Love Love ☆ Strange Days<br>
-Love Me<br>
 Love Me Again<br>
 Love Me Not<br>
 Love Me, Revive Me<br>
-Love n War: Hero by Chance<br>
+Love Me<br>
 Love n War: Hero by Chance II<br>
+Love n War: Hero by Chance<br>
 Love n War: Warlord by Chance<br>
 Love of Cloud and Rain<br>
 Love on Hold<br>
@@ -7611,8 +8132,10 @@ Love on the Brain<br>
 Love Order<br>
 Love Phobia<br>
 Love Position - The Legend of Halley<br>
+Love Score<br>
 Love Songs♪ADV: Futaba Riho 14-sai \~Natsu\~<br>
 Love Tavern<br>
+Love WiFi-Palace<br>
 Love Without Borders<br>
 Love You to Bits<br>
 Love Your Enemy<br>
@@ -7646,10 +8169,12 @@ Luenna: School of the Magi<br>
 Luigi's Mansion Arcade<br>
 LumenTale: Memories of Trey<br>
 LUMINARA<br>
+Lumines Arise<br>
 Luminous=Blue<br>
 Luna Knight<br>
 Lunacy (Manhwa)<br>
 Lunar Drifter<br>
+Lunar Maria<br>
 LunarLux<br>
 Lunch Time with Tim<br>
 Lunchtime Little Theatre<br>
@@ -7659,8 +8184,8 @@ Lunolita<br>
 Lupin III Episode 0: The First Contact<br>
 Lupin III Part IV: The Italian Adventure<br>
 Lupin III Part V: Misadventures in France<br>
-Lupin III vs. Detective Conan<br>
 Lupin III vs. Detective Conan: The Movie<br>
+Lupin III vs. Detective Conan<br>
 Lupin III: Alcatraz Connection<br>
 Lupin III: Bank of Liberty<br>
 Lupin III: Blood Seal - Eternal Mermaid<br>
@@ -7700,15 +8225,16 @@ Lupin III: The Secret Page of Marco Polo<br>
 Lupin III: Tokyo Crisis<br>
 Lupin III: Voyage to Danger<br>
 Lupin Shanshei<br>
-Lupin the 3rd<br>
 LUPIN THE 3rd vs. CAT'S EYE<br>
+Lupin the 3rd<br>
 Lupin VIII<br>
 Lupin Zero<br>
 Lust<br>
 Lustful Flowers<br>
-Luther<br>
 Luther the Geek<br>
+Luther<br>
 Luv<br>
+Lyla to Shinita Gari no Kemono<br>
 Léonard<br>
 M (1931)<br>
 M&M's Adventure<br>
@@ -7723,10 +8249,12 @@ Ma vie en rose<br>
 Ma-Ma-Go-To<br>
 Mabel Greer's Toyshop<br>
 Mac and Me<br>
+Mac Hall<br>
 MacGuffin & Alan Smithee<br>
 MacGuffin's Curse<br>
 MacGyver<br>
 Mach Breakers: Numan Athletics 2<br>
+Machinarium 2<br>
 Maciste<br>
 Mack & Moxy<br>
 Mackenzie Queen<br>
@@ -7747,7 +8275,9 @@ Madame Web<br>
 Made 2 Order Cup O' Style<br>
 Made in Abyss: Binary Star Falling into Darkness<br>
 Madman<br>
+Madness WhiteHank<br>
 Mado Monogatari: Fia and the Wondrous Academy<br>
+Madohi Shiroki no Kamikakushi<br>
 Madou Monogatari (Saturn)<br>
 Madou Monogatari 1-2-3<br>
 Madou Monogatari: Chaotic Final Exam<br>
@@ -7757,15 +8287,17 @@ Madoushi Lulba<br>
 Madvillain<br>
 Maestra: Strings of Truth<br>
 Mafioso<br>
+Magalumina<br>
 Magarinari ni mo Futanari DAYS<br>
 Mage Seat Scramble<br>
-Magic<br>
 Magic Garden<br>
 Magic Mixies Pixlings<br>
 Magic: The Gathering - The Spell Thief<br>
 Magic: The Gathering – Battlegrounds<br>
+Magic<br>
 MAGICA<br>
 Magical Bakery (Card Game)<br>
+Magical Boy<br>
 Magical Dance<br>
 Magical Drop F: Daibouken mo Rakujyanai!<br>
 Magical Drop I<br>
@@ -7784,6 +8316,7 @@ Magical Pop'n<br>
 Magical Quest 3 Starring Mickey and Donald<br>
 Magical Taruruto<br>
 Magical Tetris Challenge<br>
+Magical Thief Silky<br>
 Magical Truck Adventure<br>
 Magnolia<br>
 Magnum Force<br>
@@ -7824,19 +8357,26 @@ Mahou Shoujo-tachi vs Shokushu-san<br>
 Mahou Shoujo? Naria☆Girls<br>
 Mahou Shounen Natsuki x Loveits<br>
 Mahou wa Isekai ni Oite Kimashita. \~ Tensai Madoushi Datta Imouto no Yowakute New Game \~<br>
+MAHOUTEQ!<br>
 Mahoutsukai no Yome: Seika no Maboroshi to Yumemiru Tabiji<br>
 Mahoutsukai PreCure! The Movie: Miraculous Transformation! Cure Mofurun!<br>
 Mahoutsukai Rubedo-kun<br>
 Mai no Heya<br>
 Maid Mint Ch.<br>
+Maid ni Chikaramake Suru Nante Hazukashikunain desu ka?<br>
 Maid ni Omakase!!<br>
+Maid of Sker<br>
 Maid of the Dead<br>
+Maiden Blood<br>
+Maiden Singularity<br>
+Maidolce<br>
 Maids Fighting Over Their Master<br>
 Maigret<br>
 Main Men<br>
 Mainichi ga Merry Christmas<br>
 Mainichi Ie ni Kuru Gal ga Kyorikan Zero Demo Yasashiku nai<br>
 Mairimashita to Iwasetai<br>
+Mairimashita! Iruma-kun if: Episode of Ma-fia<br>
 Mais où est donc passée la 7ème Compagnie ?<br>
 Maison de Maid<br>
 Maison Ikkoku: Photograph of Memories<br>
@@ -7867,8 +8407,8 @@ Makoto-senpai no Mae de wa Kakko Tsukerarenai!<br>
 Makutsu no Ou \~Yomei Ikkagetsu no Doutei, Mahou Shoujo Harem o Kizuite Ou e Kunrinsu\~<br>
 Malatesta's Carnival of Blood<br>
 Malcatras' Maiden<br>
-Maleficent<br>
 Maleficent: Mistress of Evil<br>
+Maleficent<br>
 Malignant<br>
 Mallard Fillmore<br>
 Maltti ja Valtti<br>
@@ -7877,6 +8417,7 @@ Mama tte Yonde mo Ii no ka na? \~Watashi ga Aka-chan ni Naru made\~<br>
 Mama Vaca<br>
 Mama x Kano EX \~Ryoushu Kizoku ni Totsugitakunai Musume no Tame ni, Okaa-san ga Ecchi na Tehodoki Itashimasu\~<br>
 Mama-san Volley de Mama Onaho Kaimakusen!<br>
+Mamanyonyo<br>
 Mamma Mia!<br>
 Mamma Mu och Kråkan<br>
 Mamma Yamma and Friends<br>
@@ -7892,12 +8433,13 @@ Mandabi<br>
 Mandrake<br>
 Mandy<br>
 Manful<br>
+Manga For Success<br>
 Mangaka to Yakuza<br>
 Mangjong<br>
 Manhattan Baby<br>
 Manhunter<br>
-Maniac<br>
 Maniac Cop<br>
+Maniac<br>
 Manic Mimic<br>
 Manko wa Baka ni Narimasen!<br>
 Manly Appetites: Minegishi Loves Otsu<br>
@@ -7912,6 +8454,7 @@ Mao-sama!<br>
 Maou Golvellius<br>
 Maou Reijou no Kyouiku Gakari \~Yuusha Gakuin o Tsuihou Sareta Heimin Kyoushi wa Maou no Musume-Tachi no Katei Kyoushi to Naru\~<br>
 Maou to Odore! Code:Arcana<br>
+Maou wo Taoshita Ato no Kaerimichi de<br>
 Maou-sama wa Yuusha no Ken de Midaretai<br>
 Maou-sama, Re Re Revenge!<br>
 Maougun wa Kaimetsu Shimashita<br>
@@ -7928,14 +8471,15 @@ Margo's Got Money Troubles<br>
 Mari's Sexual Circumstances<br>
 Maria Full of Grace<br>
 Mariachi Legends<br>
+Marian Heretic<br>
 Mariandal<br>
 Marie and Alex<br>
 Mariko-san to Boku \~Beit Saki no Hitozuma to no Furin Kankei\~<br>
 Marin's Corruption Quest<br>
 Mario & Luigi: Paper Jam<br>
 Mario & Sonic at the London 2012 Olympic Games<br>
-Mario & Sonic at the Olympic Games<br>
 Mario & Sonic at the Olympic Games Tokyo 2020<br>
+Mario & Sonic at the Olympic Games<br>
 Mario & Sonic at the Rio 2016 Olympic Games<br>
 Mario & Sonic at the Sochi 2014 Olympic Winter Games<br>
 Mario & Wario<br>
@@ -7958,8 +8502,8 @@ Mario Kart Tour<br>
 Mario Kart World<br>
 Mario Kart: Bowser's Challenge<br>
 Mario Kart: Super Circuit<br>
-Mario Party 1<br>
 Mario Party 10<br>
+Mario Party 1<br>
 Mario Party 4<br>
 Mario Party 9<br>
 Mario Party Advance<br>
@@ -7975,16 +8519,16 @@ Mario Strikers Charged<br>
 Mario Strikers: Battle League<br>
 Mario Super Sluggers<br>
 Mario Superstar Baseball<br>
-Mario Teaches Typing<br>
 Mario Teaches Typing 2<br>
+Mario Teaches Typing<br>
 Mario Tennis Open<br>
 Mario Tennis: Power Tour<br>
 Mario Tennis: Ultra Smash<br>
-Mario vs. Donkey Kong<br>
 Mario vs. Donkey Kong 2: March of the Minis<br>
 Mario vs. Donkey Kong: Mini-Land Mayhem!<br>
 Mario vs. Donkey Kong: Minis March Again!<br>
 Mario vs. Donkey Kong: Tipping Stars<br>
+Mario vs. Donkey Kong<br>
 Mario's Bombs Away<br>
 Mario's Cement Factory<br>
 Mario's Tennis<br>
@@ -7996,6 +8540,7 @@ Marmaduke (2022)<br>
 Marmalade (2024)<br>
 Marriage Black<br>
 Marriage Is An Option<br>
+Marriage Under Wraps<br>
 Married into Hell<br>
 Married Woman Cosplay Life<br>
 Married Women's Exclusive Sauna<br>
@@ -8022,24 +8567,24 @@ Marvel Puzzle Quest<br>
 Marvel Rising: Secret Warriors<br>
 Marvel Rivals<br>
 Marvel Snap<br>
-Marvel Super Hero Adventures<br>
 Marvel Super Hero Adventures: Frost Fight!<br>
+Marvel Super Hero Adventures<br>
 Marvel Super Hero Squad (Game)<br>
 Marvel Super Hero Squad Online<br>
 Marvel Super Hero Squad: Comic Combat<br>
 Marvel Super Hero Squad: The Infinity Gauntlet<br>
-Marvel Super Heroes<br>
 Marvel Super Heroes 3D: Grandmaster's Challenge<br>
 Marvel Super Heroes in War of the Gems<br>
+Marvel Super Heroes<br>
 Marvel Tōkon: Fighting Souls<br>
 Marvel Ultimate Alliance 3: The Black Order<br>
 Marvel Villainous<br>
 Marvel vs. Capcom 3: Fate of Two Worlds<br>
 Marvel vs. Capcom: Clash of Super Heroes<br>
 Marvel War of Heroes<br>
-Marvel Zombies<br>
 Marvel Zombies: The Fist of Khonshu<br>
 Marvel Zombies: The Winter Soldier<br>
+Marvel Zombies<br>
 Marvel's Ant-Man<br>
 Marvel's Avengers<br>
 Marvel's Blade<br>
@@ -8049,8 +8594,8 @@ Marvel's Hit-Monkey<br>
 Marvel's Hulk: Where Monsters Dwell<br>
 Marvel's Inhumans<br>
 Marvel's Iron Fist<br>
-Marvel's Iron Man<br>
 Marvel's Iron Man VR<br>
+Marvel's Iron Man<br>
 Marvel's Jessica Jones<br>
 Marvel's Luke Cage<br>
 Marvel's M.O.D.O.K.<br>
@@ -8064,8 +8609,8 @@ Marvel's The Invincible Iron Man<br>
 Marvel's The Punisher<br>
 Marvel's Wolverine<br>
 Marvel: Avengers Alliance<br>
-Marvel: Ultimate Alliance<br>
 Marvel: Ultimate Alliance 2<br>
+Marvel: Ultimate Alliance<br>
 Marvin the Tap-Dancing Horse<br>
 Maryoku Yummy<br>
 Maryokugire shita Incubus o Hirotta Hanashi<br>
@@ -8119,8 +8664,8 @@ Max Steel: Covert Missions<br>
 Max the Mighty<br>
 Maximo: Ghosts to Glory<br>
 Maximum Overdrive<br>
-May<br>
 May's Mysteries: The Secret of Dragonville<br>
+May<br>
 Mayday Mayday Mayday!<br>
 Mayme Angel<br>
 Mayonaka ni Aishiteyo<br>
@@ -8137,14 +8682,15 @@ MD.45<br>
 MDFC<br>
 MDK<br>
 Me and Uncle Jack<br>
+Me, a Genius? I Was Reborn Into Another World and I Think They've Got the Wrong Idea!<br>
 Me, The Family Pet?<br>
 Meaheim<br>
 Mean Streets<br>
 Meantime<br>
 Meat Boy (Flash)<br>
 Meat Puppets<br>
-Meatballs<br>
 Meatballs III<br>
+Meatballs<br>
 Mecha Climax Soldier<br>
 Mechakucha Jiraippoi kedo Ne wa Yasashisouna Ko<br>
 Mechamato<br>
@@ -8183,13 +8729,14 @@ Megpoid the Music♯<br>
 MEIJI GARAKUTA SCRAP MARCH<br>
 MeiKura \~Zokusei Morisugi Maidroid to, Maketakunai Classmate no Gohoushi Seikatsu\~<br>
 MeiQ: Labyrinth of Death<br>
+Meitantei Marnie<br>
 Meitantei PreCure!: Fushigi na Niwa to Futari no Himitsu<br>
 Mei☆Katsu<br>
 Mejoku<br>
 Mekki Kawa Ruiko no Junan<br>
 Mekko Rarekko<br>
-Melody<br>
 Melody Time<br>
+Melody<br>
 Meloetta's Moonlight Serenade<br>
 Melting Flirting Cookie<br>
 Melty Blood: Twi-Lumina<br>
@@ -8197,13 +8744,16 @@ Melty Blood: Type Lumina<br>
 Melvin Goes to Dinner<br>
 Melware Rises<br>
 Members Only<br>
+Memoirium<br>
 Memoirs of an Invisible Man<br>
 Memories of Murder<br>
 Memories of Underdevelopment<br>
 MEMORIST<br>
+Memory Trees: forget me not<br>
 Men in Black 3<br>
 Men in Black: Alien Attack<br>
 Men's Time<br>
+MENACE<br>
 Mendoukusai Ko no Yuri no Ohanashi<br>
 Meow, the Secret Boy<br>
 Meowgic<br>
@@ -8211,6 +8761,7 @@ Mephisto<br>
 Merge Dragons!<br>
 Merge Gardens<br>
 Merge Inn<br>
+Merge Mansion<br>
 Mermaid Magic<br>
 Merry Bunny Garden<br>
 Merry Christmas Mr. Lawrence<br>
@@ -8220,6 +8771,7 @@ Messi and the Giants<br>
 Messiah of Evil<br>
 Mesu Gaki Sakyubasu no Wakara se Tyoukyou Kurabu \~Kuri ze me × Nyoudou ze me × Zako Manko ka\~<br>
 Mesu Ochi Daigaku \~Inran Josou Dorei ni Otosareta Yuutousei no Matsuro\~<br>
+Mesu Ogre wa Kentauros Chinpo o Musabori Okasu<br>
 Mesu ♂ Gaki<br>
 Mesu ♂ Kami<br>
 Mesugaki Elf ni Natta Don Elf-ka no Kusuri<br>
@@ -8229,9 +8781,11 @@ Mesugaki Rina-chan<br>
 Mesugaki Wakarase Saimin<br>
 Mesugaki Yuma-chan Manga<br>
 Mesugaki Yuma-chan ni Aisareru<br>
+Mesujishi no Ikenie \~Futanari Ladies no Ejiki ni Natta Moto Head\~<br>
 Metafight EX<br>
 Metal Dead<br>
 METAL GEAR AC!D<br>
+Metal Gear: Ghost Babel<br>
 Metal Machine Trio<br>
 Metal Skin Panic MADOX-01<br>
 Metal Slug 3<br>
@@ -8240,7 +8794,10 @@ Metal Slug 5<br>
 Metal Slug 6<br>
 Metal Slug 7<br>
 Metal Slug Advance<br>
+Metal Slug Soldiers<br>
 Metal Slug Tactics<br>
+Metal Slug: 1st Mission<br>
+Metal Slug: 2nd Mission<br>
 Meteor 60 Seconds!<br>
 Meteoros<br>
 Methuselah's Children<br>
@@ -8253,11 +8810,13 @@ Metropolitan<br>
 Mexikid<br>
 Mezlok's Challenge<br>
 Mi ni Tsukareshi Miko no Hate<br>
+Miami Guns<br>
 Mianite<br>
 Miboujin Elf no Kanamori-san<br>
 Mice & Murder<br>
 Michael Jackson: The Experience<br>
 Michelle to Icha Love<br>
+Mickey and the Beanstalk<br>
 Mickey Mania: The Timeless Adventures of Mickey Mouse<br>
 Mickey Mouse (2013)<br>
 Mickey Mouse Clubhouse+<br>
@@ -8273,6 +8832,7 @@ Mickey's Speedway USA<br>
 Mickey's Twice Upon a Christmas<br>
 Mickey, Donald, Goofy: The Three Musketeers<br>
 Microman<br>
+Microsoft Office Assistants<br>
 Midara na Sensei wa Kirai desu ka? \~Sakura Aimi no Baai\~<br>
 Midarahna Kyonyuu Senki<br>
 Midnight Approach<br>
@@ -8281,6 +8841,7 @@ Midnight Grand Orchestra<br>
 Midnight Men<br>
 Midnight Pale<br>
 Midori Neko Kano<br>
+Midori no Yubi wo Motsu Musume \~Majutsushi-sama to Inakamusume to Iyashi no Onshitsu\~<br>
 Mientras Yubooh Duerme<br>
 Might & Magic: Era of Chaos<br>
 MIGHTREYA<br>
@@ -8288,8 +8849,8 @@ Mighty Cat Masked Niyander<br>
 Mighty Cuphead Adventure<br>
 Mighty Final Fight<br>
 Mighty Flip Champs!<br>
-Mighty Gunvolt<br>
 Mighty Gunvolt Burst<br>
+Mighty Gunvolt<br>
 Mighty Joe Young (Movie)<br>
 Mighty Milky Way<br>
 Mighty Mouse<br>
@@ -8310,6 +8871,7 @@ Mike Hammer<br>
 Mike the Knight<br>
 Mikie<br>
 Miko in Maguma<br>
+Miko Miko Yakubarai♥<br>
 Miko Sniper<br>
 Mikoto to Rei<br>
 Mildred Pierce<br>
@@ -8322,9 +8884,8 @@ Milk My Strawberries<br>
 Milk Party!<br>
 Milking Girls in a Fantasy World<br>
 Milky Way<br>
-Millennium<br>
 Millennium Mambo<br>
-Millennium Tour<br>
+Millennium<br>
 Miller's Crossing<br>
 Millie's Math House<br>
 Milly, Molly<br>
@@ -8341,18 +8902,23 @@ Mindcop<br>
 Mine Cart Madness<br>
 Mine-chan to no Nandemonai Dosukebe na Nichijou<br>
 Minecraft Diaries<br>
+Minecraft Dungeons II<br>
 Minecraft Legends<br>
 Mineko's Night Market<br>
 Minesweeper<br>
 Mini & Max<br>
 Mini Mario & Friends: amiibo Challenge<br>
 Mini Yuri<br>
+Minimum Kanojo Wa Oyaji No Seidorei<br>
 MiniMuse<br>
 Minion Rush<br>
 Minions & Monsters<br>
 MINN \~Caprasomnia\~<br>
+Minna no Kiss Club<br>
+Minori to 100-nin no Ojou-sama<br>
 Minority Report: Everybody Runs<br>
 Mint Candy Love<br>
+Mint-Chan in Colorland<br>
 Minute to Win It<br>
 Minutemen<br>
 MIO×REO<br>
@@ -8365,6 +8931,7 @@ Miraculous World: New York, United Heroez<br>
 Miraculous World: Shanghai, The Legend of Ladydragon<br>
 Mirage Noir<br>
 Mirai Nikki: Mosaic<br>
+Mirai Rai Furai<br>
 Mirai Sentai Timeranger<br>
 Mirai's Midnight Training<br>
 Mirai/Coffee: Kanojo no Koi.<br>
@@ -8378,9 +8945,11 @@ Misfile: Next<br>
 Mishiranu Senpai ni Osowareru Hon<br>
 Miss Congeniality<br>
 Miss Fisher's Murder Mysteries<br>
+Miss Granny<br>
 Miss Ji-Hye, The Uncool Adult<br>
-Missing<br>
+Missi<br>
 Missing Banban<br>
+Missing<br>
 Mission Impossible (bkub)<br>
 Mission: Impossible (TV)<br>
 Mission: Impossible - Dead Reckoning<br>
@@ -8396,12 +8965,14 @@ Mitsugoromo<br>
 Mitsuya-sensei no Keikakuteki na Edzuke.<br>
 Mix Gear<br>
 Mixed Vegetables<br>
+Miya-chan no Kyuuin Life!<br>
 Mizu ni Sumu Hana<br>
 Mizugi ga Zurete... Haitteru! \~Porori ja Sumanai Danjo Kongou Synchro-bu\~<br>
 Mizuiro Cinema<br>
 MNF Metropolis<br>
 Moai-kun<br>
 Mob Kousei no Ore demo Boukensha ni Nareba Riajuu ni Naremasuka?<br>
+Mobbles<br>
 Mobile Golf<br>
 Mobile Suit Baba<br>
 Mobile Suit Gundam AGE: Treasure Star<br>
@@ -8431,9 +9002,11 @@ Mohawk & Headphone Jack<br>
 Moi dix Mois<br>
 Moi the Puwa<br>
 Moistboyz<br>
+Moko The Young Explorer<br>
 Mole Mania<br>
 Mom Hid My Game!<br>
 Mom, Can I Keep Her?<br>
+Mombo Combo Legacy<br>
 Momiji to Kouyou<br>
 MOMO Crash<br>
 Momo to Botan to Yuri no Hana<br>
@@ -8445,10 +9018,12 @@ Mona Lisa<br>
 Monban Shoujo to Amayadori no Nichijou<br>
 Monchhichis<br>
 Mondays: A Sisyphean Typing Game<br>
+Money Game<br>
 Money Games<br>
 Mongil: Star Dive<br>
 Monk Little Dog<br>
 Monk to Yuusha to Noroi no Mahou<br>
+Monkart: Legend of Monster Kart<br>
 Monkey Barrels<br>
 Monkey Business<br>
 Monkey Hero<br>
@@ -8468,9 +9043,11 @@ Monster & Ghost<br>
 Monster Buster Club<br>
 Monster By Mistake<br>
 Monster Costume Room<br>
+Monster Crown: Sin Eater<br>
+Monster Crown<br>
 Monster Dash<br>
 Monster Fucker<br>
-Monster Girl Encyclopedia World Guide - Side II Salvarision \~The Dark Knights of Lescatie\~<br>
+Monster Girl Encyclopedia World Guide - Side II Salvarision ～The Dark Knights of Lescatie～<br>
 Monster Girl Quest! (ONA)<br>
 Monster High (2010)<br>
 Monster High (2016)<br>
@@ -8479,6 +9056,7 @@ Monster High: Scary Cool Ghouls<br>
 Monster High: The Movie<br>
 Monster Hunter Wilds: Ascendance<br>
 Monster Hunting... For Love!<br>
+Monster in the Closet<br>
 Monster Manor<br>
 Monster Monpiece<br>
 Monster Party<br>
@@ -8497,6 +9075,7 @@ Moonleap<br>
 Moonlight (2016)<br>
 Moonlight Crush<br>
 Moonlight Dialogue<br>
+Moonlighter 2: The Endless Vault<br>
 Moonlighter<br>
 Moonlighting<br>
 Moonrunners<br>
@@ -8510,6 +9089,7 @@ Mori Calliope Ch.<br>
 Mori no Kuma-san, Toumin-chuu.<br>
 Mori no Oku no Wolf-san<br>
 Morino-san Darugaramu<br>
+Morley Grove<br>
 Morphman<br>
 Mort the Dead Teenager<br>
 Mortal Kombat (1995)<br>
@@ -8525,9 +9105,11 @@ Mortal Kombat: Defenders of the Realm<br>
 Mortal Kombat: Legacy<br>
 Mortal Kombat: Shaolin Monks<br>
 Moruta Hakushaku no Asa Fukashi<br>
+Mosaic no Tenshi<br>
 Mosao-kun and Yankee-kun<br>
 Moshimo Kubiwa ga Hazuseta Naraba<br>
 MoshiMoshiKawaii<br>
+Moshne Project<br>
 Moshu Onna to Akutagawa<br>
 Mostly Martha<br>
 Mother And Daughter's Home<br>
@@ -8536,8 +9118,8 @@ Mother McRee's Uptown Jug Champions<br>
 Mother Russia Bleeds<br>
 mother!<br>
 MOTHERED<br>
-Mothra<br>
 Mothra vs. Godzilla<br>
+Mothra<br>
 Moto Dorei Desu ga, Oni no Dorei o Katte Mitara Seiryoku ga Tsuyosugiru node Sutetai...<br>
 Moto Idol Okusama no Himitsu no Makura Eigyou \~Sex Girai Datta Watashi ga Inran AV Jou ni Naru made\~<br>
 Moto Mahou Shoujo no Kazoku Banashi Tsuki<br>
@@ -8545,8 +9127,8 @@ Moto Mahou Shoujo no Shigoto Hanashi Ao Zenjitsutan<br>
 Moto Onna Kenshi Lyla wa Quest-chuu!<br>
 Moto Teki Kanbu-san wa Mahou Shoujo ni o Netsu<br>
 Moto Yakuza ga BL Sakka ni Nattarashii.<br>
-Motor Toon Grand Prix<br>
 Motor Toon Grand Prix 2<br>
+Motor Toon Grand Prix<br>
 Motto! Ojamajo Doremi: Kaeru Ishi no Himitsu<br>
 Mou Furenai Kimi<br>
 Mou Inai Kara.<br>
@@ -8558,8 +9140,8 @@ Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onnanoko wo Ippai Cl
 Mousey<br>
 Mousou ga Tomaranai Hentai Jukujo no Haruna-san<br>
 Moving Violation<br>
-Mr Bullet<br>
 Mr Bullet 3D<br>
+Mr Bullet<br>
 Mr Standfast<br>
 Mr. Brown Can MOO! Can You?<br>
 Mr. Bungle<br>
@@ -8595,6 +9177,7 @@ Ms. 'Splosion Man<br>
 Ms. Marvel (TV)<br>
 Ms. PAC-MAN Maze Madness<br>
 Ms.LemonS<br>
+Mu Mu Mu<br>
 Mu-ryeong's Spirit<br>
 Muchi Ane -Sei ni Utoi Onee-chan-<br>
 Muchi Muchi Ten'nen Joshidai-sei no Dosukebe Jorei Taiken-roku<br>
@@ -8610,17 +9193,19 @@ Muhyoujou de Dosukebe na Machimiya-san<br>
 Muhyoujou Mesugaki Imouto no Seishori Gakari ni Ninmei sareta Ore ga Chinpo de Wakaraseru Hanashi<br>
 Muhyoujou Onee-san ni OnaSuppo shite Morau Hanashi<br>
 Mukai no Oyako<br>
+Mukuchi de Ecchi na Onee-san ni Pet Atsukai Sareru Boku<br>
 Mukuchi na Gimai o Onaho Gawari ni Suru Hanashi<br>
 Mulaka<br>
 Multiplication Rock<br>
 MultiVersus: Collision Detected<br>
 Mummy Maze<br>
-Muppet Babies<br>
 Muppet Babies (2018)<br>
+Muppet Babies<br>
 Muppet Classic Theater<br>
 Muppet Vision 3D<br>
 Muppets from Space<br>
 Muppets Haunted Mansion<br>
+Muramura OL-san wa Hikouki no Naka demo Seiyoku o Mitashitai<br>
 Murder by Decree<br>
 Murder by the Dozen<br>
 Murder House<br>
@@ -8634,14 +9219,17 @@ Mushoku Tensei: Quest of Memories<br>
 Music Producers<br>
 Musume Kuzushi \~Chichi to Musume no Kyouen\~<br>
 Musume no Tsugi wa Mama Onaho: Onaho Gasshuku #2<br>
+Musunde♥Hiraite<br>
 Mutant Mudds Super Challenge<br>
 Mutants: Genetic Gladiators<br>
 Mutated Pheromones<br>
 Mutchinguapuri \~ Yukitsu Peno<br>
 Muttsuri Futanari-chan wa Tomodachi ni Yokujou shiteru!<br>
 MW (Manga)<br>
+MW:MEU<br>
 My Adventures with Superman<br>
 My Annoying Boss Is... Kinda Sexy?!<br>
+My AR Glasses Can See Various Stats About My Foster Sister?!<br>
 My Bad Boyfriend<br>
 My Beloved Ajeossi<br>
 My Bias, My Boss<br>
@@ -8677,6 +9265,7 @@ My Friends Tigger & Pooh<br>
 My Frogger Toy Trials<br>
 My Girlfriend Is A Gamer!!<br>
 My Girlfriend is the Man!<br>
+My Girlfriend Returned as a Dragon<br>
 My Good-Hearted Darling<br>
 My Guilty Human<br>
 My Heart Is Not a Stone<br>
@@ -8688,13 +9277,14 @@ My Hero Academia: Battle for All<br>
 My Hero Academia: Smash Rising<br>
 My Hero Academia: Smash!!<br>
 My Hero Academia: The Strongest Hero<br>
-MY HERO ONE'S JUSTICE<br>
 MY HERO ONE'S JUSTICE 2<br>
+MY HERO ONE'S JUSTICE<br>
 MY HERO ULTRA IMPACT<br>
 MY HERO ULTRA RUMBLE<br>
 My Honey<br>
 My Hot Harem Has Turned Cold On Me!<br>
 My Husband Never Dies<br>
+My Husband Was Definitely a Paladin<br>
 My Investor is A Vampire<br>
 My Jumbo Babe<br>
 My Last Night in Budapest<br>
@@ -8707,6 +9297,7 @@ My Little Pony (1997)<br>
 My Little Pony (Gameloft)<br>
 My Little Pony Tales<br>
 My Little Pony: Best Gift Ever<br>
+My Little Pony: Pony Life<br>
 My Little Pony: Rainbow Roadtrip<br>
 My Male Friend<br>
 My Mammott<br>
@@ -8729,7 +9320,6 @@ My Roommate is a Straight Man<br>
 My Royal Nemesis<br>
 My Sassy Celebrity<br>
 My Sassy Girl<br>
-My Sex Partners Were Actually Family<br>
 My Singing Monsters Karaoke<br>
 My Singing Monsters Playground<br>
 My Sister the Vampire<br>
@@ -8739,6 +9329,7 @@ My Sweet Home<br>
 My Sweet Psycho Baby<br>
 My Unexpected Roommate<br>
 My Vow to My Liege<br>
+My VTuber Rival is Actually Cute?!<br>
 My Warmonger Husband<br>
 My Wife Came to Her Own Funeral<br>
 My Wife is a Little Intimidating<br>
@@ -8773,10 +9364,12 @@ N++<br>
 N.M.L.<br>
 N.U.D.E.@ Natural Ultimate Digital Experiment<br>
 N.W.A<br>
-N\\*E\\*R\\*D<br>
+N\*E\*R\*D<br>
+Na\*Na\*Ki!!<br>
 Nabuchodinosaure<br>
 Nacho & Jesús<br>
 Nagato Yuki-chan no Shoushitsu<br>
+Nagisa-kun wa Ani ni Dakaretai<br>
 Nagutte Kaiketsu! Magical Knuckle Sanjou!<br>
 Nains<br>
 Naissance du Tigre<br>
@@ -8785,7 +9378,9 @@ Nakayoshi Onna Boukensha<br>
 Naked Lunch<br>
 Nakiri Ayame Ch.<br>
 Nakoruru \~Ano Hito kara no Okurimono\~<br>
+Namaiki Gal o Wakarase Shimasu<br>
 Namaiki Incubus o Mesu Ochi Sasete Wakarasetai<br>
+Namaiki Kanojo wa Kyou mo Aitsu ni Dakareru<br>
 Namaiki na Warugaki Shoujo o Furoba de Tanetsuke! Gyakushuu SEX!!<br>
 Namaiki Sugiru yo, Chigaya-kun<br>
 Namaiki Yankee ga Josou o Shitara<br>
@@ -8801,7 +9396,6 @@ Nanaka 6/17<br>
 Nanami-sensei 39-sai After<br>
 Nanashi Mumei Ch.<br>
 Nanashi no Game<br>
-Nanatsu no Taizai: Origin<br>
 Nancy Clancy<br>
 Nancy Drew: Alibi in Ashes<br>
 Nancy Drew: Curse of Blackmoor Manor<br>
@@ -8849,9 +9443,9 @@ Narisokonai Snow White<br>
 Naruse Chiyuri wa Kosuritai!<br>
 Naruto (One-Shot)<br>
 Naruto Shippuden: Dragon Blade Chronicles<br>
-Naruto: Ultimate Ninja<br>
 Naruto: Ultimate Ninja 2<br>
 Naruto: Ultimate Ninja Online<br>
+Naruto: Ultimate Ninja<br>
 National Health<br>
 National Lampoon's Animal House<br>
 National Lampoon's Christmas Vacation<br>
@@ -8863,9 +9457,11 @@ Natsu ga Owaredo<br>
 Natsu Matsuri<br>
 Natsu no Owari no Kokuhaku \~Osananajimi, Onjou Shizuku no Baai\~<br>
 Natsu no Owari no Yakusoku \~Rikujou Buin Tachibana Natsuki no Baai\~<br>
+Natsu to Umi to Gal ×2<br>
 Natsuiro High School: Seishun Hakusho<br>
 Natsuiro Matsuri Ch.<br>
 Natsumi Diary<br>
+Natsumi Kokochi<br>
 Natsuyasumi Ake no Kanojo wa... \~Charao Gonomi no Kuro Gyaru Bitch ni\~<br>
 Natsu☆Saver<br>
 NATURALCORDE -Aiyoku no Iro ni Somerarete, Watashi wa Arugamama no Jibun ni Naru-<br>
@@ -8877,6 +9473,7 @@ NCT Dream<br>
 NCT WISH<br>
 Ne nous fâchons pas<br>
 Near Dark<br>
+Nebulus<br>
 Necromancy-ro Level-up-haneun Seongjanim<br>
 Necronator<br>
 Ned's Newt<br>
@@ -8898,8 +9495,9 @@ Nekogami Sama<br>
 Nekogami-sama to, Nanatsuboshi -Imouto no Ane-<br>
 Nekojiru Dango<br>
 Nekojiru Gekijou Jirujiru ORIGINAL<br>
-NEKRomantik<br>
+Nekozoku Musume wa Ningen o Kau.<br>
 NEKRomantik 2<br>
+NEKRomantik<br>
 Nelson Lee<br>
 Nemesis 3: The Eve of Destruction<br>
 Nenshou!<br>
@@ -8942,6 +9540,7 @@ Netorareta Bakunyuu Tsuma-tachi<br>
 Netorareta Heroine Shirayuki<br>
 Netorase Kanojo-chan<br>
 Netori Otoko o Mesu ni suru<br>
+Network Adventure Bugsite<br>
 Neuromance<br>
 Neuromancer<br>
 Neurotic Outsiders<br>
@@ -8966,13 +9565,13 @@ Newtopia<br>
 Nexo Knights<br>
 Niagara<br>
 Nibbler<br>
-Nice To See You<br>
+Nice to See You<br>
 Nichiyoubi, Gogo 1-ji<br>
 Nick Carter<br>
 Nick Fury: Agent of S.H.I.E.L.D.<br>
 Nick's Tales<br>
-Nickelodeon All-Star Brawl<br>
 Nickelodeon All-Star Brawl 2<br>
+Nickelodeon All-Star Brawl<br>
 Nicktoons & The Dice of Destiny<br>
 Nicktoons Movin'<br>
 Nicktoons Racing<br>
@@ -8985,20 +9584,20 @@ Night at the Museum: Battle of the Smithsonian - The Video Game<br>
 Night at the Museum: Kahmunrah Rises Again<br>
 Night Moves (Film)<br>
 Night of the Consumers<br>
-Night of the Demon<br>
 Night of the Demon (1957)<br>
+Night of the Demon<br>
 Night of the Juggler<br>
 Night of the Living Dead<br>
 Night of the Soulless Heathens<br>
 Night Slave<br>
-Night Tide<br>
 Night Tide (1961)<br>
+Night Tide<br>
 Nightbeast<br>
 Nightbreed<br>
 Nightfall (Film)<br>
 Nightmare Alley<br>
-Nightmare Creatures<br>
 Nightmare Creatures II<br>
+Nightmare Creatures<br>
 Nightmare Funk<br>
 Nightmare Kart<br>
 Nightmare Shark<br>
@@ -9009,6 +9608,7 @@ Nightwish<br>
 Nihon Futa Reibaishi Oni Yoku Mode.<br>
 Nihon Tsuntsun Futanari Youko o Butabuta ni Shitsukechau Ohanashi<br>
 Nii-chan Sawatte<br>
+Niihama Yui Husband Exclusive Re-debut<br>
 Niizuma Kapriccho!<br>
 Nijigen Otaku no Ore ga Tenkou Shite Kita Kyonyuu Idol ni Otosareru made<br>
 Nijuuyon no Hitomi<br>
@@ -9017,13 +9617,14 @@ Niko ja myrskyporojen arvoitus<br>
 Nikubenki Ganbou JK.<br>
 Nimi Nightmare Ch.<br>
 Ninchanese<br>
+Nine Inch Noize<br>
 Nine Puzzles<br>
 Ningen Maid Robot Meruru<br>
 Ninja Blade<br>
 Ninja Emaki<br>
 Ninja Gaiden 3<br>
-Ninja Gaiden II<br>
 Ninja Gaiden II: The Dark Sword of Chaos<br>
+Ninja Gaiden II<br>
 Ninja Gaiden III: The Ancient Ship of Doom<br>
 Ninja Hunt<br>
 Ninja Launcher<br>
@@ -9038,8 +9639,8 @@ Ninomae Ina'nis Ch.<br>
 Nintendo 3DS Sound<br>
 Nintendo Adventure Books<br>
 Nintendo Labo<br>
-Nintendo Switch Sports<br>
 Nintendo Switch Sports Resort<br>
+Nintendo Switch Sports<br>
 Ninzu Awase De Gokon Ni Sanka Shita Ore Ha, Naze Ka Amarimono Ni Natteta Motoninki Idol De Kokuho Kyu No Bishojo Wo Omochikaeri Shimashita.<br>
 NIPPON DIRTY NOTE<br>
 NIPPON LACTATE<br>
@@ -9065,6 +9666,7 @@ No Players Online (2019)<br>
 No Players Online (2025)<br>
 No Straight Roads 2<br>
 No Taste for Gyaru and Vegetables<br>
+NO! Smoking☆Boogie<br>
 NO/ONE<br>
 NOA Talent<br>
 Nobodies: Murder Cleaner<br>
@@ -9077,6 +9679,7 @@ Noksu<br>
 NOL<br>
 Noli Me Tangere<br>
 Non Anonymous Instruction<br>
+Nononono<br>
 Noodle and Doodle<br>
 Noona Fan<br>
 Normal People<br>
@@ -9109,25 +9712,28 @@ NSYNC<br>
 NT Creature 2<br>
 Nuke! Sentei no Futanari Seiken<br>
 Nukie<br>
+Nullscape<br>
 Numan Athletics<br>
 Nun Massacre<br>
 Nunholy<br>
 Nureyuki<br>
 Nurse Jackie<br>
+Nurse Love Addiction<br>
 Nurse Love Syndrome<br>
 Nurse Witch Komugi R<br>
 Nutri Ventures<br>
+Nyan Café Macchiato \~Neko ga Iru Café no Ecchi Jijou\~<br>
 Nyancology<br>
 nya・ni・nyu・nye・nyon<br>
 Nyonin-jima -Yaru dake Kanrinin no Hame Pako Ijuu Seikatsu-<br>
 Nyotai-ka Hero no Torishimari! Ore-sama wa 'Watashi' ni Nanka Naranai shi. \~Aku no Soshiki ga Chijoku Zenkai Lesson\~<br>
 Nyotaika Shita Ore no Tadareta<br>
 Nyuugyuu Cafe ni Youkoso! Futago no Ecchi na Tokunou Miruku Meshiagare<br>
-O<br>
 O Brother, Where Art Thou?<br>
 O Lucky Man!<br>
 O' Christmas Tree<br>
 O'Malley of the Mounted<br>
+O<br>
 Oba-san Janai, Onna Datta. \~Tonari no Yaoya no Oku-san to Koete wa Ikenai Natsu\~<br>
 Obey! the Game<br>
 Oborete, Aidoku<br>
@@ -9140,6 +9746,7 @@ Ochinpo Ippan Joseito<br>
 Ochita Pride<br>
 Ochita Tensai Mahoutsukai, Naodokoka Elf no Rokujuu Nichikan<br>
 Oci ciornie<br>
+Octopus (2000)<br>
 Octopus Game<br>
 OD (Game)<br>
 Odder<br>
@@ -9162,6 +9769,7 @@ Office Hero<br>
 Office Romance: Women's Division<br>
 Office Worker Who Sees Fate<br>
 OfficeLove -Cool na Senpai-Kanojo to Himitsu no 'Iki-nuki'-<br>
+Officer, Your Tail is Showing<br>
 OFWGKTA<br>
 Ogre tai Dark Elf<br>
 Oh Baby Kart<br>
@@ -9174,6 +9782,7 @@ Ohime-sama no Himitsu<br>
 Ohime-sama no Ohime-sama<br>
 Oichin<br>
 Oide yo! Mizuryuu Kei Land \~Kazoku to Sukebe na Theme Park!\~<br>
+Oikko Erosugi, Jinsei Saikou<br>
 Oil Massage no Toriko ni Natta Watashi<br>
 Oink!<br>
 Oink: Heaven's Butcher<br>
@@ -9184,8 +9793,8 @@ Okama Hakusho<br>
 Okane Daisuki<br>
 Okashiratsuki.<br>
 Okawari Itadaketa Darou ka?<br>
-Okayu Nyumu!<br>
 Okayu Nyumu! R<br>
+Okayu Nyumu!<br>
 Okazu Little Sister\~<br>
 Okazu Touban no Seitai<br>
 Okisaki-sama to Ningyohime no Ohanashi<br>
@@ -9213,6 +9822,7 @@ Omertà<br>
 Omikron: The Nomad Soul<br>
 Omniscient Reader: The Prophecy<br>
 Omochabako no Kuni no Alice<br>
+Omoi no Tsuuji Atta Karen na Gimai wo Netorarete<br>
 On a retrouvé la 7ème Compagnie<br>
 On Golden Pond<br>
 On Happiness Road<br>
@@ -9221,6 +9831,7 @@ On the Hunt<br>
 On the Road<br>
 On the Silver Globe<br>
 On the Waterfront<br>
+On Your Mark<br>
 On'na irezumi-shi Ruri<br>
 Onaho Gasshuku Saimin Dosukebe Interview<br>
 Onaho o Kattara Jinsei Shuuryou \~'Anata' o Sakusei Shimasu\~<br>
@@ -9257,21 +9868,25 @@ One Piece: Pirates' Carnival<br>
 One Potoroo: A Story of Survival<br>
 One Punch Man: A Hero Nobody Knows<br>
 One, Two, Three (Film)<br>
+One-of-a-Kind Romance<br>
 One-Pound Gospel<br>
 One-Way Flight<br>
 One-way Romance<br>
 Onee-chan to, Mama to, Ofuro ni Hairo<br>
 Onee-san to Shiyo? \~Echinpo Card de Yaritai Houdai\~<br>
+OneShota Kazuki-senpai<br>
 Oni and Monk<br>
 Oni Ure Idol ga Kyou mo Watashi wo Oshitekuru<br>
 Onibaba<br>
 Onigashima no Iinazuke<br>
 Onii to Alice<br>
 Onii-chan wa Watashi-tachi no Onapet -Koakuma BroCon Imouto-tachi no Amai Yuuwaku-<br>
+Oniken<br>
 Oniku de CHU<br>
 Onimusha 3: Demon Siege<br>
 Onimusha: Blade Warriors<br>
 Onion Delivery<br>
+Onkey<br>
 Only I Have an EX-Grade Summon<br>
 Only Show Yourself to Me<br>
 Onna Doushi no Sex ga Mitakatta dake nano ni Watashi mo Suru Koto ni Nattan da ga!<br>
@@ -9288,6 +9903,7 @@ Onnakishi Rahel to Suzuiro no Mori no Kiba 2<br>
 Onnanoko-tachi ga Shouhin to Shite Atsukawareru Sekai 2<br>
 Onozuka-senpai wa Warui Hito<br>
 Onryo Joshi to Shio Danshi Kohen<br>
+Onsen Musume<br>
 Onsenshi<br>
 Ontama Lovers<br>
 Oogami-san to Cerberus!<br>
@@ -9301,18 +9917,22 @@ Open Season: Scared Silly<br>
 Open Your Eyes<br>
 Opening Night<br>
 Opera (Film)<br>
-Operation<br>
 Operation Darkness<br>
 Operation Mad Ball<br>
+Operation<br>
 Operator No. 5<br>
 Opoona<br>
 Oppai Taritemasu ka?<br>
+Orange Roulette<br>
 Orb Magazine<br>
 Orbitals<br>
 Orc Breeding Season<br>
 Orc ga Okashite Kurenai!<br>
 Orca<br>
+Order of the Sinking Star<br>
+Ordyne<br>
 Ore ga Dairi Tanetsuke Suru Koto ni Natta Hitozuma Tachibana Shizuka-san wa Nannimo Shiranai!!<br>
+Ore ga Inai to Sugu xxru Hakanagi Kasumi<br>
 Ore ga Otokonoko ni Naru Wake ga Nai!<br>
 Ore ni Dake Chou VIP Taiou Shite Kureru Seikan Esute no Onee-san<br>
 Ore no Class no Chichi Gal<br>
@@ -9345,16 +9965,20 @@ Orient Men<br>
 Oriental Hero<br>
 Orientation Day<br>
 Orion and the Dark<br>
+Orlando Furioso<br>
 Orphans of the Storm<br>
 Ortheo<br>
 Orwell<br>
+Os 12 Signos de Valentina<br>
 Osananajimi BIG LOVE<br>
 Osananajimi DAYS \~Anna to kurasu 14-nich\~<br>
+Osananajimi kara no Renai Soudan. Aite wa Oreppoi kedo Chigaurashii<br>
 Osananajimi no Oppai ga Dekasugiru<br>
 Osananajimi no Saiminjutsu wa Jikosaimin! \~Jibun de Kaketanda kara Monku Nee daro?\~<br>
 Osananajimi Rikujou Shoujo no Minamikami Tsubame, Ossan Kyoushi ni Yogosareru.<br>
 Osananajimi to Musubareru Hazu datta Idol Shibou Momona-chan ga Ojisan no Aijin ni Naru Hanashi.<br>
 Osananajimi wa Bed Yakuza!<br>
+Osananajimi wa Sasoeba Itsu demo Dekiru Kankei<br>
 Osananajimi wa, Nyaa to Naite Skirt no Naka<br>
 Osananajimi wo Huttara 180-do Chara ga Zureta<br>
 Osananajimi Yuri(?)<br>
@@ -9366,6 +9990,7 @@ Oshi ga Hataraku Cafe de Shachiku OL ga Iyasareru<br>
 Oshi ni Yowakute Nagasareyasui Class no Dekkai Kyonyuu Joshi<br>
 Oshi-sama to Irekawatta Genkai Otaku-kun<br>
 Oshiego Maid no Manatsu Jijou♡<br>
+Oshiego no Downer Gal ni Shitsudo Takame ni Semeotosarechau Hanashi<br>
 Oshikake Akuma wa Sakaraenai!<br>
 Oshikake Nyobo, Kodomo Tsuki!<br>
 Oshikake Pet wa Aisaretai<br>
@@ -9385,11 +10010,14 @@ Otaku ni Ninki no Vtuber ga Chinpo Chuudoku no Baka Mesu ni Otosareru Hanashi<br
 Otaku ni Yasashii Gyaru de Osananajimi no Natsuno Hana-san wa Boku Dake ni Ero Sugiru!<br>
 Otaku ni Yasashii Koakuma Bitch Gyaru no Yua-chan Jiman no Dekakute Nagai Oppai de Douteikun o Yuuwaku Chuu<br>
 Otaku-kun no Tame nara Josou mo Suru!<br>
+Otasuke Kyara ni Kanojo ga Iru Wake Nai janai Desu ka<br>
 Othellonia<br>
+Other People's Heartache<br>
 Oto x Maho<br>
 Otogi 2: Immortal Warriors<br>
 Otogi-Juushi Akazukin<br>
 Otogi: Myth of Demons<br>
+Otogirisou<br>
 Otoko Cross: Pretty Boys Breakup!<br>
 Otoko Cross: Pretty Boys Dropout!<br>
 Otoko Cross: Pretty Boys Klondike Solitaire<br>
@@ -9398,7 +10026,9 @@ Otoko Ippiki Gaki Daishou<br>
 Otoko no Ko Mahou Shoujo no Ecchi na Maryoku Hokyuu<br>
 Otokonoko no Yome to Amama Ecchi<br>
 Otome Game no Akuyaku Reijou ni Tensei Shitara Ura Settei de Futanari Deshita<br>
+Otome Game no Hametsu Flag shika Nai Akuyaku Reijou ni Tensei shiteshimatta... Movie<br>
 Otome Nyuujou<br>
+Otomodachi to Oyakodon<br>
 Otona datte Mesugaki ni Naritai mon!!<br>
 Otonari Mama wa Doujin Sakka -Seiyoku Tsuyosugi Araara Mama wa Mainichi Boku o Osotte Genkou no Neta ni Suru-<br>
 Otonari no Darashina Onee-san ni Nagusamerareru Hanashi<br>
@@ -9416,6 +10046,7 @@ Otto no Inu Ma ni... \~Watashi Odosarete, Anata ni Ienai Koto Shimashita\~<br>
 Ouhi no Daraku<br>
 Ouija Shark<br>
 Ouja no Bankuruwase \~Net Shougi no Teiou, Real Taikai de Choujou o Mezasu\~<br>
+Ouji wa Sakete Toorenai!<br>
 Ouke no Monshou<br>
 Oukyuu Kishi no Determination<br>
 Oumpah-Pah<br>
@@ -9437,6 +10068,7 @@ Out of the Ocean<br>
 Out of the Past<br>
 Out of the World<br>
 Out of Words<br>
+Out-Foxed<br>
 Outback Joey<br>
 Outbursts of Everett True<br>
 Outlast: The Murkoff Account<br>
@@ -9450,9 +10082,11 @@ Over The Top<br>
 Overboard<br>
 Overbold<br>
 Overcompensating<br>
-Overnight<br>
+Overcooked! 2<br>
 Overnight (Game)<br>
+Overnight<br>
 OVERNIGHTZ<br>
+OVERPOWERED!<br>
 Overseas Sex Study<br>
 Oversexed Evolutions<br>
 Overstuffed Overtime<br>
@@ -9468,8 +10102,8 @@ Overwatch: Hazardous Tactics<br>
 Overwatch: HERO<br>
 Overwatch: Honor and Glory<br>
 Overwatch: Infiltration<br>
-Overwatch: Kiriko<br>
 Overwatch: Kiriko (Origin)<br>
+Overwatch: Kiriko<br>
 Overwatch: Mission Statement<br>
 Overwatch: New Blood<br>
 Overwatch: Recall<br>
@@ -9486,10 +10120,10 @@ Owari no Seraph: Kyuuketsuki Mikaela no Monogatari<br>
 Oysterhead<br>
 Oz: The Great and Powerful<br>
 Ozark<br>
-P<br>
 P Higurashi no Naku Koro ni Meguri<br>
 P-Model<br>
 P.S.C (Paizuri Subscription Company) \~Teishinchou Bakunyuu Muhyoujou Inma-san to Nanokakan Paizuri Houdai Seikatsu\~<br>
+P<br>
 Pac 'n Roll<br>
 Pac-Attack<br>
 Pac-in-Time<br>
@@ -9498,11 +10132,11 @@ PAC-MAN 256<br>
 Pac-Man 2: The New Adventures<br>
 Pac-Man 99<br>
 Pac-Man and the Ghostly Adventures (3DS)<br>
-Pac-Man and the Ghostly Adventures 2<br>
 Pac-Man and the Ghostly Adventures 2 (3DS)<br>
+Pac-Man and the Ghostly Adventures 2<br>
 Pac-Man Battle Royale<br>
-Pac-Man Championship Edition<br>
 Pac-Man Championship Edition 2<br>
+Pac-Man Championship Edition<br>
 Pac-Man Fever<br>
 Pac-Man Monsters<br>
 Pac-Man Pinball Advance<br>
@@ -9514,6 +10148,7 @@ Pac-Man World 3<br>
 Pac-Man: Adventures in Time<br>
 PAC-MAN: Snack Breaks<br>
 Pac-Pix<br>
+Pachinko (Series)<br>
 Pachislot Rockman Ability<br>
 PACT Academy<br>
 Pagliacci<br>
@@ -9537,9 +10172,9 @@ Pandava Quintet<br>
 Pandemonium!<br>
 Pandora: Beneath the Paradise<br>
 Panel de Pon (GC)<br>
-Pang<br>
 Pang Adventures<br>
 Pang! 3<br>
+Pang<br>
 PangYa: Fantasy Golf<br>
 Panic Bomber W<br>
 Panic Restaurant<br>
@@ -9579,7 +10214,11 @@ Paquerette Down the Bunburrows<br>
 Parables of a Province<br>
 Paradise (TV)<br>
 Paradise in Dubs<br>
+Paradise Lust 2<br>
+Paradise Lust 3<br>
+Paradise Lust<br>
 Paradise PD<br>
+Paradox Girl<br>
 Paradox Live THE ANIMATION<br>
 Parallel Changer App<br>
 Parasite (Nitrome)<br>
@@ -9603,6 +10242,7 @@ Past Lives<br>
 Pastel Bears<br>
 Pastel Life<br>
 Pastoral: To Die in the Country<br>
+PatChat<br>
 Patently Stupid<br>
 Path of the Midnight Sun<br>
 Paths of Glory<br>
@@ -9611,17 +10251,21 @@ Patoruzú<br>
 Patriot Games<br>
 Patron Keisatsu<br>
 Pauvre Pierrot<br>
+PazuDora (Anime)<br>
 Peaceful Snail Alien Observation Logs<br>
-Pearl<br>
+PeanutButterGamer<br>
 Pearl Boy: Ignite the Dawn<br>
 Pearl in Blue<br>
+Pearl<br>
 Pearlie<br>
+Pebbles & Bamm Bamm<br>
 Pee-wee's Big Adventure<br>
 Peeping Tom<br>
 Pegasus<br>
 Pegging the President<br>
 Peggle 2<br>
 Pelle Svanslös<br>
+Pelswick<br>
 Pemmican Wars<br>
 Pen Pen TriIcelon<br>
 PENDULUM<br>
@@ -9637,9 +10281,11 @@ Penstemon ga Saita<br>
 People on Sunday<br>
 Pepe Gotera y Otilio, chapuzas a domicilio<br>
 Peppermint Park<br>
+Peret em Heru: For the Prisoners<br>
 Perfect Dark (GBC)<br>
 Perfect Dark Zero<br>
 Perfect Family<br>
+Perfect Gold<br>
 Perfect Surgeon<br>
 Performance<br>
 Period<br>
@@ -9656,11 +10302,12 @@ Pesterquest<br>
 Pet Pals<br>
 Pet Sematary<br>
 Pet Society<br>
+Petal Runner<br>
 Pete's Dragon<br>
 Peter Green Splinter Group<br>
 Peter Pan Adventures in Neverland<br>
 Petit Potam<br>
-Petit Seka<br>
+Petit SEKAI<br>
 Petit Vampire<br>
 PetitCure: Precure Fairies<br>
 Petpet Adventures: The Wand of Wishing<br>
@@ -9676,6 +10323,7 @@ Phantasm: Ravager<br>
 Phantis<br>
 Phantom Breaker: Battle Grounds<br>
 Phantom Fury<br>
+Phantom Siita<br>
 Phantom Thief! Pokémon V<br>
 Phantom Thread<br>
 Pharos of the End<br>
@@ -9683,7 +10331,9 @@ Phffft<br>
 Phineas and Ferb the Movie: Candace Against the Universe<br>
 Phix: The Adventure<br>
 Phoenix Five<br>
+PHOGS!<br>
 Phone Addict<br>
+Phonics School<br>
 Photos with Mario<br>
 Phản chiếu<br>
 Pi r Squared<br>
@@ -9691,13 +10341,14 @@ Pia♥Carrot e Youkoso!! 3<br>
 Pic-Nic<br>
 Pick Axe Pete!<br>
 PICME<br>
-Picnic<br>
 Picnic at Hanging Rock<br>
+Picnic<br>
 Pictlogica Final Fantasy<br>
 Pictonico!<br>
+Pie Game<br>
 Piece By Piece<br>
-Pieces<br>
 Pieces of April<br>
+Pieces<br>
 Pied Piper of Hamelin<br>
 Pierre and His People: Tales of the Far North<br>
 Pierre of the Plains<br>
@@ -9728,6 +10379,7 @@ Pinball (NES)<br>
 Ping-Pong Peril<br>
 Pingolf<br>
 Pinhead Gunpowder<br>
+Pink<br>
 Pinkeltje<br>
 PinkPunkPro<br>
 Pinky, Elmyra & the Brain<br>
@@ -9744,11 +10396,12 @@ Pirates of the Caribbean: The Curse of the Black Pearl<br>
 Pirates Plundarrr<br>
 PIT A PAT<br>
 Pit Stop<br>
+Pitch Meeting<br>
 PitchMen<br>
 Pitfall (2012)<br>
 Pitfall 3D: Beyond the Jungle<br>
-Pitfall II: Lost Caverns<br>
 Pitfall II: Lost Caverns (SEGA)<br>
+Pitfall II: Lost Caverns<br>
 Pitfall: The Lost Expedition<br>
 Pitfall: The Mayan Adventure<br>
 Pittari Shitai Koi Janai<br>
@@ -9768,6 +10421,8 @@ Plan Bee<br>
 Planes, Trains and Automobiles<br>
 Planes: Fire and Rescue<br>
 Planet 51<br>
+Planet Coaster 2<br>
+Planet Coaster<br>
 Planet Earth<br>
 Planet Hulk<br>
 Planet Master<br>
@@ -9784,6 +10439,7 @@ Plants vs. Zombies Adventures<br>
 Plants vs. Zombies: Battle for Neighborville<br>
 Plants vs. Zombies: Garden Warfare<br>
 Plants vs. Zombies: The Last Stand<br>
+PlaqueBoyMax<br>
 Plastic Man (1979)<br>
 Plastic Ono Band<br>
 Platinum Blood<br>
@@ -9798,8 +10454,8 @@ PlayStation All-Stars Island<br>
 Playtime<br>
 Please Shoot Me<br>
 Please Spice Up My Life, Darling<br>
-Pleasure Bon Bon<br>
 Pleasure Bon Bon Next<br>
+Pleasure Bon Bon<br>
 Plum Candy Love<br>
 Pocchari Futanari ga Onanii suru Dake no Hon<br>
 Pocha Climb!<br>
@@ -9809,6 +10465,7 @@ Pocket Boyfriend<br>
 Pocket Card Jockey<br>
 Pocket Creature PVP<br>
 Pocket Creature Shakespeare<br>
+Pocket Gal Deluxe<br>
 Pocket Monsters B2 W2 \~ A New Legend \~<br>
 Pocket NT Creature<br>
 Pocky & Rocky 2<br>
@@ -9820,29 +10477,33 @@ Point Blank<br>
 Point Break<br>
 Poker Night 2<br>
 Poker Night at the Inventory<br>
+Pokémon - The Legend of the Dragon King<br>
 Pokémon Art Academy<br>
 Pokémon Battle Frontier<br>
 Pokémon Box Ruby & Sapphire<br>
 Pokémon Dash<br>
+Pokémon Evolutions<br>
 Pokémon Frienda<br>
 Pokémon Ga-Olé<br>
 Pokémon Garden<br>
+Pokémon Generations<br>
 Pokémon Horizon<br>
 Pokémon Learning League<br>
 Pokémon Live: A Pocketful of Adventures<br>
-Pokémon Mezastar<br>
 Pokémon Mezastar: Aim to Be a Tag Master!<br>
+Pokémon Mezastar<br>
 Pokémon Mystery Dungeon: Blazing Exploration Team<br>
 Pokémon Mystery Dungeon: Ginji's Rescue Team<br>
+Pokémon Omega Ruby Crimson Passion and Pokémon Alpha Sapphire Indigo Wisdom<br>
 Pokémon Picross<br>
 Pokémon Puzzle Challenge<br>
 Pokémon Puzzle League<br>
 Pokémon Ranger - Protect Nature!<br>
 Pokémon Rumble Blast<br>
 Pokémon Rumble World<br>
-Pokémon Stadium<br>
 Pokémon Stadium (JP)<br>
 Pokémon Stadium 2<br>
+Pokémon Stadium<br>
 Pokémon the Movie: Black - Victini and Reshiram/White - Victini and Zekrom<br>
 Pokémon the Movie: Diancie and the Cocoon of Destruction<br>
 Pokémon the Movie: Genesect and the Legend Awakened<br>
@@ -9878,8 +10539,8 @@ Poong, the Joseon Psychiatrist<br>
 Pootie Tang<br>
 Pop Idol<br>
 Pop'n Pop<br>
-Pop'n TwinBee<br>
 Pop'n TwinBee: Rainbow Bell Adventures<br>
+Pop'n TwinBee<br>
 Popeye & Bluto's Bilge-Rat Barges<br>
 Popeye (1980)<br>
 Popeye (NES)<br>
@@ -9908,8 +10569,10 @@ Postcards from Buster<br>
 Postie<br>
 Postman Blues<br>
 Pou 3D<br>
+Poultrygeist: Night of the Chicken Dead<br>
 Pound Puppies<br>
 Pour la patrie<br>
+Power Blade<br>
 Power Pack (1991)<br>
 Power Rangers: Battle for the Grid<br>
 Power Stone (Anime)<br>
@@ -9946,8 +10609,9 @@ Preventing the Making of a Tyrant<br>
 Prey: Typhon Hunter<br>
 Prices Crash, I Rise<br>
 PRIDE OF MAIDS<br>
-Primal Rage<br>
+PRIMAL loth WIXOSS<br>
 Primal Rage II<br>
+Primal Rage<br>
 Primal Scream<br>
 Primetime (Movie)<br>
 Primos<br>
@@ -10000,17 +10664,20 @@ Project SEKAI: Kowareta SEKAI to Utaenai MIKU<br>
 Project Superpowers<br>
 Project Warlock<br>
 Project Windless<br>
+Project: Home!<br>
+Project: Horned Owl<br>
 Projection<br>
 Projections<br>
 Projekt Melody: A Nut Between Worlds<br>
-Prom Night<br>
 Prom Night III: The Last Kiss<br>
+Prom Night<br>
 Promise in the Night of Fireworks<br>
 Prophet Posse<br>
 Prophets of Rage<br>
 Proposal!! Succubus♂-kun<br>
 Prostate Capture Report<br>
 Protostar Twilight<br>
+protoViolence<br>
 Providence<br>
 Psi-Ops: The Mindgate Conspiracy<br>
 Psychedelia<br>
@@ -10027,6 +10694,7 @@ Pull Yourself Together, Team Leader<br>
 Punch Rush JK Tara-chan<br>
 Punch-Drunk Love (Film)<br>
 Punch-Out!! (Arcade)<br>
+Punchy<br>
 Punisher: War Zone<br>
 Punky Skunk<br>
 Puppergeist<br>
@@ -10050,17 +10718,18 @@ Puyo Puyo 7<br>
 Puyo Puyo Champions<br>
 Puyo Puyo Chronicle<br>
 Puyo Puyo DA!<br>
-Puyo Puyo Fever<br>
 Puyo Puyo Fever 2<br>
+Puyo Puyo Fever<br>
 Puyo Puyo Gaiden: Puyo Wars<br>
 Puyo Puyo Puzzle Pop<br>
 Puyo Puyo Sun<br>
-Puyo Puyo Tetris<br>
 Puyo Puyo Tetris 2<br>
+Puyo Puyo Tetris<br>
 Puyo Puyo Tsu<br>
 Puyo Puyo! 15th Anniversary<br>
 Puyo Puyo!! 20th Anniversary<br>
 Puyo Puyo\~n<br>
+Puzzle & Dragons X<br>
 Puzzle & Dragons: Super Mario Bros. Edition<br>
 Puzzle Bobble<br>
 Puzzle Chambers<br>
@@ -10069,23 +10738,24 @@ Puzzle Swap<br>
 Puzzle! Mushihime-tama<br>
 PuzzMiX<br>
 PWR<br>
-Pygmalion<br>
 Pygmalion no Kyuuseishu wa Seishin Nenrei 7-sai no Big Love Monster.<br>
+Pygmalion<br>
 Pyramid Adventures<br>
 Q - The Winged Serpent<br>
-Q.U.B.E.<br>
 Q.U.B.E. 2<br>
+Q.U.B.E.<br>
+Qian Nian Zhi Lian<br>
 Qliphah in Providence's Shadow<br>
 QQQbeats!!!<br>
 QSMP<br>
 Quack Pack<br>
 Quai des Orfèvres<br>
 Quake 4<br>
-Quartet<br>
 Quartet (SEGA)<br>
-Quatermass<br>
+Quartet<br>
 Quatermass and the Pit<br>
 Quatermass II<br>
+Quatermass<br>
 Queen Charlotte: A Bridgerton Story<br>
 Queen Kong<br>
 Queen Mantis<br>
@@ -10093,6 +10763,7 @@ Queen of Divorce<br>
 Queen of Earth<br>
 Queen of the Martian Catacombs<br>
 Queen's Blade: Spiral Chaos<br>
+Queen's Blade: Sword Of The Unicorn<br>
 Queen: The eYe<br>
 Queenmaker<br>
 Quentin Durgens, M.P.<br>
@@ -10123,14 +10794,15 @@ Radiant Pink<br>
 Radiant Red<br>
 Radical Dreamers<br>
 Radical Rex<br>
+Radio Pandemic<br>
 Rae the Doe<br>
 Raft<br>
 Rage of a Ninja<br>
 Raggs<br>
 Ragnador: Ayashiki Kōtei to Shūen no Yashahime<br>
 Ragnarök Battle Offline<br>
-Ragtime<br>
 Ragtime Summer<br>
+Ragtime<br>
 Rahan, fils des âges farouches<br>
 Rai<br>
 Raid 2020<br>
@@ -10138,12 +10810,14 @@ Raid Shadow Legends<br>
 Raider Klan<br>
 Raiders!<br>
 Rail Chase<br>
+Rain (Webcomic)<br>
+Rain Burn<br>
 Rainbow (Band)<br>
 Rainbow Billy: The Curse of the Leviathan<br>
 Rainbow Bubblegem<br>
 Rainbow Cotton<br>
-Rainbow Islands<br>
 Rainbow Islands: Towering Adventure!<br>
+Rainbow Islands<br>
 Rainbow Magic<br>
 Rainbow Parakeet<br>
 Rainbow Six (Novel)<br>
@@ -10153,6 +10827,7 @@ Raishuu, Ame ga Futtara<br>
 Raising Arizona<br>
 Raising Cain<br>
 Raising Dion<br>
+Rakuen Tsuihō: Kokoro no Resonance<br>
 Ralph Azham<br>
 Rambo (2008)<br>
 Rambo III<br>
@@ -10164,11 +10839,14 @@ Rance 02: The Rebellious Maidens<br>
 Rance 03: The Fall of Leazas<br>
 Rance 4.1 & 4.2<br>
 Rance: The Desert Guardian<br>
+Rankou de Wakarou!<br>
 Ranma ½: Battle Renaissance<br>
 Ranma ½: Hard Battle<br>
 Ranran Engi<br>
 Ranzaki Rikka no Sparta Mahou Kyouiku Hakusho<br>
 Raora Panthera Ch.<br>
+Rapaces<br>
+Rapeman<br>
 Raptor Boyfriend<br>
 Rashomon<br>
 Rastamouse<br>
@@ -10181,8 +10859,8 @@ Ratchet & Clank: Ranger Rumble<br>
 Rated A for Awesome<br>
 Ravedactyl: Project Evolution<br>
 Raven's Home<br>
-Raw<br>
 Raw Deal<br>
+Raw<br>
 RAWDAWG Comics<br>
 Ray-Mond<br>
 Rayman 3: Hoodlum Havoc<br>
@@ -10194,6 +10872,7 @@ Rayman Mini<br>
 Rayman Raving Rabbids 2<br>
 Rayman Raving Rabbids: TV Party<br>
 Rayton: A Backwoods Mystery<br>
+Razia's Shadow<br>
 re CERVIN<br>
 Re-Blooming<br>
 Re-Enter Dr. Fu Manchu<br>
@@ -10202,11 +10881,13 @@ Re: Cutie Honey<br>
 RE:BEL ROBOTICA<br>
 Re:Memento - White Shadow<br>
 Re:STARS<br>
+Re\Visioned: Tomb Raider<br>
 Ready 2 Rumble Boxing<br>
 Ready Jet Go!<br>
 Ready or Not<br>
 Ready Shoot, for Love<br>
 Real Bout Fatal Fury<br>
+Real Robot Regiment<br>
 Realm of Ink<br>
 Rear Window<br>
 Rebel Moon<br>
@@ -10215,6 +10896,7 @@ Rebirth of Mothra 3<br>
 Rebirth Pub<br>
 ReBoot (Game)<br>
 Reborn After the Eight Empresses Betrayed Me, Now I'll Make Them Regret It<br>
+Reborn As The Villain President's Lover<br>
 REC WILD<br>
 Recipe For Disaster<br>
 Reconstruction<br>
@@ -10239,8 +10921,8 @@ Red Sun<br>
 Red Vox<br>
 Red-Headed Woman<br>
 Redneck Deer Huntin'<br>
-Redneck Rampage<br>
 Redneck Rampage Rides Again<br>
+Redneck Rampage<br>
 Reefer Madness: The Movie Musical<br>
 Reflection of You<br>
 Reforming the Obsessive Male Lead<br>
@@ -10269,9 +10951,10 @@ Renai Manga<br>
 Renaine<br>
 Renfield<br>
 Renfrew of the Royal Mounted<br>
-Rennyuu Order<br>
+Rennyuu Order: Okawari The Animation<br>
 Rent a Hero<br>
 Rental Shop de Onee-san wo Rental Suru Hanashi<br>
+RENTAL<br>
 Rentarou Family no Family no Nichijou<br>
 Repentance<br>
 Reply to Keats<br>
@@ -10282,14 +10965,15 @@ Requiem For a Dream<br>
 Requiem of Hell<br>
 Requiem of the Rose King: The Queen and the Rose Knight<br>
 Requiem, chevalier vampire<br>
+RESCENE<br>
 Rescue Heroes<br>
 Rescue Shot<br>
 Resident Evil (2026)<br>
 Resident Evil (Netflix)<br>
 Resident Evil Gaiden<br>
 Resident Evil Re:Verse<br>
-Resident Evil Survivor<br>
 Resident Evil Survivor 2 CODE: Veronica<br>
+Resident Evil Survivor<br>
 Resident Evil: Afterlife<br>
 Resident Evil: Apocalypse<br>
 Resident Evil: Dead Aim<br>
@@ -10303,6 +10987,8 @@ Resident Evil: The Umbrella Chronicles<br>
 Resident Evil: Welcome to Raccoon City<br>
 Residents' Committee is in Session<br>
 Resonance Lilium<br>
+Resonance: A Plague Tale Legacy<br>
+Resort Baito de Kuro Gyaru no Shojo, Itadakimasu!?<br>
 Respect For Taste<br>
 Restaurant Empire<br>
 Restitched<br>
@@ -10357,8 +11043,8 @@ Rico und Oskar<br>
 Ricochet Rabbit & Droop-a-Long<br>
 Riddle School 2<br>
 Riddle School 3<br>
-Riddle Transfer<br>
 Riddle Transfer 2<br>
+Riddle Transfer<br>
 Ride in the Whirlwind<br>
 Ride to Hell: Retribution<br>
 RideBack<br>
@@ -10366,11 +11052,12 @@ Rider Time: Kamen Rider Ryuki<br>
 Riders of the Purple Sage<br>
 Ridge Racer (PSP)<br>
 Ridge Racer 3D<br>
-Ridge Racer 6<br>
 Ridge Racer 64<br>
+Ridge Racer 6<br>
 Ridge Racer 7<br>
 Ridge Racer Slipstream<br>
 Ridge Racer Type 4<br>
+Ridgeside Village<br>
 Riding Life<br>
 Riel<br>
 Rien à déclarer<br>
@@ -10378,6 +11065,7 @@ Riftbound<br>
 Rikujou Bouei-tai Mao-chan<br>
 Rikujoubu Buchou, Yankee-tachi ni Otosareru<br>
 Rina-chan Renai Houteishiki<br>
+Rine🐈‍⬛ to Hinano🐕<br>
 Ring (TV)<br>
 Ring 0: Birthday<br>
 Ring 2<br>
@@ -10391,6 +11079,7 @@ Rio: Rainbow Gate!<br>
 Rio: Snakes Alive!<br>
 Rip Van Winkle<br>
 Rise of the Planet of the Apes<br>
+Rise of the Third Power<br>
 Rise of the Warrior<br>
 Rising Stars! Nyan-Warriors!<br>
 Rising With the Monsters<br>
@@ -10415,8 +11104,8 @@ Road to Utopia<br>
 Road to Zanzibar<br>
 Roadrunner United<br>
 Roary the Racing Car<br>
-Rob Zombie's Halloween<br>
 Rob Zombie's Halloween II<br>
+Rob Zombie's Halloween<br>
 Robbery Bob<br>
 Robbie the Reindeer<br>
 Robbit Mon Dieu<br>
@@ -10428,19 +11117,22 @@ RoboBlitz<br>
 RoboCop (2003)<br>
 RoboCop 2<br>
 RoboCop 3<br>
-Robocop: Rogue City<br>
 RoboCop: Rogue City - Unfinished Business<br>
+Robocop: Rogue City<br>
 Roboquest<br>
+Robot 64<br>
 Robot Chicken DC Comics Specials<br>
 Robot Chicken: Star Wars<br>
 Robot Monster<br>
 Robot Series (Book)<br>
+Robotron X<br>
 RoboWarrior<br>
 Robson Arms<br>
 Robur<br>
 Rocco and His Brothers<br>
 Rock 'n' Roll Nightmare<br>
 Rock Band<br>
+Rock of Ages<br>
 Rock Paper Scissors<br>
 Rock Star Supernova<br>
 Rockers<br>
@@ -10459,6 +11151,7 @@ Rocko's Modern Life: Static Cling<br>
 Rockstar Games Presents Table Tennis<br>
 Rocky (SMS)<br>
 Rocky Mountain Holiday with John Denver and the Muppets<br>
+Rocky Rodent<br>
 Rodan<br>
 Rodeo Stampede<br>
 Roger et ses humains<br>
@@ -10467,8 +11160,9 @@ RogueDiceR<br>
 RogueWeight<br>
 Roku's House of Oddities<br>
 Rollerball<br>
-Rolling Thunder<br>
+RollerCoaster Tycoon 3<br>
 Rolling Thunder (Game)<br>
+Rolling Thunder<br>
 Rolling with Katamari<br>
 Rolo to the Rescue<br>
 Roman Holiday<br>
@@ -10490,17 +11184,19 @@ Roommates With Benefits<br>
 Root Beer Tapper<br>
 Rosa Mundi<br>
 Rosemary's Baby<br>
-Rosencrantz and Guildenstern<br>
 Rosencrantz and Guildenstern Are Dead<br>
+Rosencrantz and Guildenstern<br>
 Rotten School<br>
 Rough Upbringing<br>
 Roughly Another World TS<br>
 Rouletabille<br>
 Round About Midnight<br>
+Round and Round Molester Train<br>
 Round Vernian Vifam<br>
 Rouraku Reijou Maid Ochi<br>
 Route 20<br>
 ROUTINE<br>
+Rover Red Charlie<br>
 Roxy Music<br>
 Roy<br>
 Royal Canadian Air Farce<br>
@@ -10509,6 +11205,7 @@ Royal Kingdom<br>
 Royal Match<br>
 Royal Wedding<br>
 Rubato<br>
+RubberRoss<br>
 Rubble & Crew<br>
 Ruchirukuoutsu no Taikan: Ou no Tanjou<br>
 Rudolph's Shiny New Year<br>
@@ -10517,7 +11214,9 @@ Ruff-Ruff, Tweet and Dave<br>
 RUGAL<br>
 Rugby Rumble<br>
 Rugrats Go Wild<br>
+Rugrats Pre-School Daze<br>
 Ruined King<br>
+Rumina-chan no Hikikomori Kyousei Keikaku!<br>
 Rumo and His Miraculous Adventures<br>
 Rumours<br>
 Rumpole of the Bailey<br>
@@ -10527,6 +11226,7 @@ Run from Ao Oni<br>
 Run Sackboy! Run!<br>
 Run, Elephant, Run<br>
 Run, Mr. Ha!<br>
+Runaway to the Stars<br>
 Runaway Train<br>
 Runner's High<br>
 Running<br>
@@ -10536,6 +11236,7 @@ RUSH: A Disney-PIXAR Adventure<br>
 RustBlaster<br>
 Rusty's Retirement<br>
 Ruy, el pequeño Cid<br>
+Ryan George<br>
 Ryan's Babe<br>
 Ryousai-chan<br>
 Ryu to Tora<br>
@@ -10544,21 +11245,23 @@ Ryuugakuseiryou no Oshigoto<br>
 RΞOL<br>
 S wa Fragile no S<br>
 S-Class Adventurer X Golem Magic Exam<br>
+S-Rank Party Kara Kaikosareta 'Jugushi': 'Noroi no Item' Shika Tsukuremasen ga, Sono Seinou wa Artifact-kyuu nari......!<br>
 s.p.l.i.t<br>
 S.S. Fools<br>
 Saber + Zenkaiger: Super Hero Senki<br>
+Saberspark<br>
 Sable<br>
-Sabrina<br>
 Sabrina: Secrets of a Teenage Witch<br>
 Sabrina: The Animated Series<br>
+Sabrina<br>
 Sacred Beast Stone Amber Cube<br>
 Sacred Ground<br>
 Sad Boys<br>
-Sadako<br>
-Sadako 3D<br>
 Sadako 3D 2<br>
+Sadako 3D<br>
 Sadako DX<br>
 Sadako vs. Kayako<br>
+Sadako<br>
 Sadie McKee<br>
 Saeta del ruiseñor<br>
 Safety Last!<br>
@@ -10587,6 +11290,7 @@ Saint Seiya Omega: Ultimate Cosmo<br>
 Saint-Elme<br>
 Saint-Pierre<br>
 Saints Row: Gat out of Hell<br>
+Saioshi Kemomimi Shoujo wo Azukaru Koto ni Narimashita<br>
 Saiyaku wa Boku wo Suki Sugiru<br>
 SAIYU-KI!<br>
 Sakamata Chloe Ch.<br>
@@ -10604,6 +11308,7 @@ Sakurako Netorare Tan<br>
 Sakusei Agent 2069<br>
 Salamander (Manga)<br>
 Salamander County Public Television<br>
+Salamander ga Goannai Shimasu!<br>
 Salaryman Kintarou<br>
 Salatut elämät<br>
 Salem's Lot<br>
@@ -10611,8 +11316,8 @@ Sales JK Doutei ga Geneki Joshikousei o Katte Asa made Nama Pakohame Houdai<br>
 Sally of the Sawdust<br>
 Salomé<br>
 Salon Kitty<br>
-Salt<br>
 Salt Heart<br>
+Salt<br>
 Salve-se Quem Puder<br>
 Sam & Cat<br>
 Sam and Friends<br>
@@ -10621,10 +11326,10 @@ Samba de Amigo (Wii)<br>
 Same Musume to Eroi Koto Suru<br>
 Sammy's Science House<br>
 Sammy's Story Shop<br>
-Samsam<br>
 Samsam-ine House<br>
-Samson<br>
+Samsam<br>
 Samson & Gert<br>
+Samson<br>
 Samurai Asshole<br>
 Samurai Cats<br>
 Samurai Maiden<br>
@@ -10640,8 +11345,8 @@ San Andreas (Movie)<br>
 San-Antonio<br>
 Sanae-san wa Iedechuu!<br>
 Sand and Satin<br>
-Sandra<br>
 Sandra the Fairytale Detective<br>
+Sandra<br>
 Sangoku Hime<br>
 Sani Yang's Laboratory<br>
 Sanjay's Super Team<br>
@@ -10656,16 +11361,18 @@ Santa Claws<br>
 Santa ga Yoru ni Kuru Wake<br>
 Santa Inc.<br>
 Santa's Magic Crystal<br>
-Santa-kun<br>
 Santa-kun no White Christmas<br>
 Santa-kun no Yoru<br>
+Santa-kun<br>
 Santana<br>
 Santiago of the Seas<br>
 Santiago: a Myth of the Far Future<br>
+Saori<br>
 Sarazanmai: Reo & Mabu<br>
 Saretai Houdai<br>
 Sartana<br>
 Saskatchewan<br>
+Sassato Sekai Sukui ni Ike ya<br>
 Satan's Hollow<br>
 Satou to Shio<br>
 Saturday Night Fever<br>
@@ -10673,8 +11380,8 @@ Saturday Night Slam Masters<br>
 Saturday Supercade<br>
 Saturn Bomberman<br>
 Satélite 23<br>
-Sausage<br>
 Sausage Party: Foodtopia<br>
+Sausage<br>
 Savanna Game<br>
 Savant - Ascent<br>
 Save the Green Planet!<br>
@@ -10694,11 +11401,14 @@ Saw: The Video Game<br>
 Sawaranu Mara ni Tatari Nashi<br>
 Sawatta dake de Iku Onna Shokuba no Babaa Senpai<br>
 Sawbones: A Marital Tour of Misguided Medicine<br>
+Saya-nee-chan ga Yondemasu<br>
 Sayonara End Roll<br>
 Sayonara no Mukougawa<br>
 Sazame to Rio<br>
 Sazi-chan no Yami Nikki<br>
 SBK: Snowboard Kids<br>
+sburb.EXE<br>
+ScagJPT<br>
 Scammed and Rammed<br>
 Scan Command: Jurassic Park<br>
 Scan Here!<br>
@@ -10710,8 +11420,10 @@ Scar the Martyr<br>
 Scar-Lead Salvation<br>
 Scarface (1932)<br>
 Scarface: The World Is Yours<br>
+Scarlet Defiance: The Wall Between Us<br>
 Scarlet Record<br>
 Scarlet Skips<br>
+Scarlett<br>
 Scary Larry<br>
 SCARZ<br>
 Scentheon<br>
@@ -10737,10 +11449,11 @@ Scooby-Doo! and the Legend of the Vampire<br>
 Scooby-Doo! and the Monster of Mexico<br>
 Scooby-Doo! and WWE: Curse of the Speed Demon<br>
 Scooby-Doo! Pirates Ahoy!<br>
+Scorched Earth<br>
 Scott Pilgrim EX<br>
 Scott Pilgrim Takes Off<br>
-Scott Pilgrim vs. The World<br>
 Scott Pilgrim vs. the World: The Game<br>
+Scott Pilgrim vs. The World<br>
 Scrambled Egg<br>
 Scrappy & Yabba-Doo<br>
 Scream (Band)<br>
@@ -10781,7 +11494,7 @@ Secret Garden<br>
 Secret Kiss is Sweet and Tender<br>
 Secret Level<br>
 Secret Lives of Orangutans<br>
-Secret Mode<br>
+Secret Mode (Manhwa)<br>
 Secret Mountain Fort Awesome<br>
 Secret Nation<br>
 Secret Neighbor<br>
@@ -10789,8 +11502,8 @@ Secret no Mukougawa<br>
 Secret of Evangelion<br>
 Secret Syllabus<br>
 Secret Therapy<br>
-Secretary<br>
 Secretary To Stage<br>
+Secretary<br>
 Secrets of the Furious Five<br>
 Security Breach: Fury's Rage<br>
 Seder-Masochism<br>
@@ -10801,8 +11514,8 @@ Seer Project<br>
 SEGA Heroes<br>
 Sega Ninja<br>
 Sega Saturn de Hakken!! Tamagotchi Park<br>
-SEGA Superstars<br>
 SEGA Superstars Tennis<br>
+SEGA Superstars<br>
 SegaSonic Cosmo Fighter<br>
 SegaSonic Popcorn Shop<br>
 Sei Hanten Shou no 'Ore' ga 'Watashi' ni Naru Made<br>
@@ -10815,6 +11528,7 @@ Seijo-den Erisu no Bouken 2<br>
 Seikaku ga Warui Gal ga Rei no Heya de Wakaraserareru Hanashi<br>
 Seikaku Saiaku na Mahou Shoujo o Saimin de Wakaraseru<br>
 Seikatsu Majutsushitachi, Kaitei Shinden Ni Idomu<br>
+Seiki Matching Appli de Deatta Karada no Aishou dake wa Saikou no Onna<br>
 Seikou Hiwa \~Kareshi Mochi no Watashi ga Toshishita no Otaku ni Otosareru made\~<br>
 Seimu Chousa wa Totsuzen ni. \~Aisuru Tsuma e no Namahame Chousa\~<br>
 Seinaru Hime no Kakushigoto<br>
@@ -10834,11 +11548,15 @@ Seiyoku Kaihou! Innyuu Osananajimi Shimai Sister x JK<br>
 Seiyoku Kyousei Zoukyouzai Jikken<br>
 Sekai kara Mahou ga Kieta Hi<br>
 Sekai Saikou no Kenja wa Toki no Rougoku de Saikyou wo Koeru<br>
+Sekai Saikyou no Shitsuji: Black Shokuba wo Tsuihousareta Ore, Koori no Reijou ni Hirowareru<br>
+Sekai to Sekai no Mannaka de<br>
 Select Kiss<br>
 selector stirred WIXOSS<br>
 Selena Gomez & The Scene<br>
+Self-Immolation<br>
 Selfcest in the Forest<br>
 Selfish Romance<br>
+Selkie's Salvage&Co.<br>
 Seme COM Dungeon: Drururuaga<br>
 Send Help<br>
 Sengoku BASARA Judge End<br>
@@ -10854,6 +11572,7 @@ Senpai to Kouhai<br>
 Senpai to no Ecchi na Douga de Kasegu Hanashi<br>
 Senpai! Motto Ore ni Gohoubi Kudasai!<br>
 Senpai, Hayaku Okinai to Watashi, Ninshinchaimasu yo?<br>
+Senpai, Oishiidesu ka?<br>
 Senran Kagura Burst Re:Newal<br>
 Senran Kagura RUN<br>
 Senran Kagura Spark!<br>
@@ -10881,11 +11600,13 @@ Senza Replica<br>
 Separation<br>
 September Says<br>
 Seraphic Luxion<br>
+Seraphim Slum<br>
 Serart<br>
 Serenity (Manga)<br>
 Sergeant Canuck<br>
 Sergeant Preston of the Yukon<br>
 Serial Mom<br>
+Serim's Golden Rule<br>
 Serious Sam 2<br>
 Serious Sam 3: BFE<br>
 Serious Sam 4<br>
@@ -10912,8 +11633,10 @@ Seven Samurai<br>
 Seven Sundays<br>
 Seventh Time's the Charm!<br>
 Sewayaki Kuro Gal Mai-chan to Icha Love Dousei Life summer vacation<br>
+Sex & Family<br>
 Sex Appli Yankee Onna Harami Ochi<br>
 Sex Crime<br>
+Sex Criminals<br>
 Sex Idler<br>
 Sex is Troublesome After All<br>
 SEX POLICE <Bokki Taisakubu> Utsunomiya Saki no Nichijou<br>
@@ -10926,8 +11649,10 @@ Sexy Mystic Survivors<br>
 Sexy Parodius<br>
 Sexy T.A. Life<br>
 Sexy Trainer Shoko Sugimoto<br>
+Señor Wooly<br>
 Sgt. Kabukiman NYPD<br>
 Shachiku-san to Iede Shoujo<br>
+SHADE Protocol<br>
 Shadow Eliminators<br>
 Shadow Escaper<br>
 Shadow Generations<br>
@@ -10968,16 +11693,18 @@ Sharpay's Fabulous Adventure<br>
 Shattered Ties<br>
 Shatterhand<br>
 Shaun the Sheep Movie<br>
-Shazam!<br>
 Shazam! (1974)<br>
 Shazam! (1981)<br>
 Shazam! Fury of the Gods<br>
+Shazam!<br>
+She & Him<br>
 She 'Falls' in Love<br>
 She Becomes a Tree<br>
 She Drives Me Crazy<br>
 She Is My Very Own Cosplayer Sister<br>
 She Who is the Most Special to Me<br>
 Sheath & Knife<br>
+Shellac<br>
 Shelldon<br>
 Shenmue the Animation<br>
 Sheriff<br>
@@ -10988,11 +11715,10 @@ Sherlock Holmes et les Vampires de Londres<br>
 Sherlock Jr.<br>
 Sherlock Yack<br>
 Shh...! Welcome to Frightfearland<br>
-Shi<br>
 Shi ni Game ni Tensei Shita Mafia Jou wa Henai Spy ni Tekome ni Sareru<br>
+Shi<br>
 Shibatte Mitsumete<br>
 Shibora Renkare Keiyaku Hataraku Otona no Onee-san to H na Rental Kareshi Seikatsu<br>
-Shibou End wo Kaihi Shita Galge no Heroine-tachi ga Ore no [Nikkichou] wo Yonde Himitsu wo Shittarashii<br>
 Shibou Ingi Choufuku Shippai!? Mekakure Kyonshii<br>
 Shibuya Near Family<br>
 Shiei no Sona-Nyl \~What a beautiful memories\~<br>
@@ -11000,18 +11726,21 @@ Shift at Midnight<br>
 Shigoto no Ato wa Dakishimete<br>
 Shihou Sekai no Ou<br>
 Shikabane-gurai no Bouken Meshi<br>
+Shiki-Jitsu<br>
 Shikiyoku Kaihou Succubus-chan<br>
 Shikyouin Hibiki no Kareinaru Oasobi<br>
-Shimai no Rakuen\~Ore no Koto ga Daisuki Sugiru Bakunyuu Shimai to Dosukebe Kindan Dousei Seikatsu♥\~<br>
+Shimai no Rakuen～Ore no Koto ga Daisuki Sugiru Bakunyuu Shimai to Dosukebe Kindan Dousei Seikatsu♥～<br>
 Shimatsuya Soji<br>
 Shimiken<br>
 Shimmer and Shine<br>
 Shin Ban Megami Tantei VINUS FILE<br>
 Shin Bokura no Taiyou: Gyakushuu no Sabata<br>
+Shin Getter Robo vs Neo Getter Robo<br>
 Shin Godzilla<br>
 Shin Jinrui Kuroridian \~ Kairaku ni Makete Shin Jinrui-ka shi chau Kusozako Kyu Jinrui-tachi \~<br>
 Shin Kamen Rider<br>
 Shin Kazokuhou de Musume ni Sareta Dokushin Otoko no Ohanashi<br>
+Shin Mama TAXI Driver ga AV Shutsuen suru Hanashi<br>
 Shin Matai Toshi<br>
 Shin Megami Tensei: Synchronicity Prologue<br>
 Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu<br>
@@ -11025,10 +11754,11 @@ Shinchou-sa Kanojo<br>
 Shinchou-sa Max Fuufu<br>
 Shindere Shoujo to Kodoku na Shinigami<br>
 Shine Post: Be Your Idol!<br>
+Shini Modotta Ore wa Seinaru Yuusha wo Yamete, Haremu Tsukutte Koshi wo Hekoheko Futte Itai<br>
 Shinigami wa Kyou mo Fune wo Kogu<br>
 Shiniki no Campiones<br>
-Shining Force Gaiden<br>
 Shining Force Gaiden: Final Conflict<br>
+Shining Force Gaiden<br>
 Shining Force III<br>
 Shining Force: The Sword of Hajya<br>
 Shining the Holy Ark<br>
@@ -11043,12 +11773,15 @@ Shinkyoku Soukai Polyphonica: Memories White<br>
 Shinkyoku Soukai Polyphonica: The Black<br>
 Shinobeba Koi<br>
 Shinobi III: Return of the Ninja Master<br>
-Shinobi, Koi Utsutsu<br>
 Shinobi, Koi Utsutsu -Kanmitsu Hana Emaki-<br>
+Shinobi, Koi Utsutsu<br>
 Shinobi: Art of Vengeance<br>
+Shinrei Shinjuu<br>
 Shinsei Kourin Arcana Rouge \~Hakudaku to Shokushu ni Kegasareshi Mahou Shoujo-tachi\~<br>
 Shinyuu ga Watashi no Koto wo Suki Kamo Shirenai<br>
 Shinyuu ni Sukina Hito ga Dekitarashii<br>
+Shio-chan wa Itsumodoori<br>
+Shiokaze to Ryuu no Sumika<br>
 Shiori Novella Ch.<br>
 Shiori wo Sagasu Page-tachi<br>
 Shippuu Tengoku Kaze no Klonoa<br>
@@ -11061,12 +11794,15 @@ Shirobuta Kizoku desu ga Zense no Kioku ga Haeta node Hiyoko na Otouto Sodatemas
 Shiroi Koibito<br>
 Shiroki Otome no Werewolf<br>
 Shirokuma Tensei - Mori no Shugoshin ni Natta zo Dense<br>
+Shirokuro \~Shikijoushou no Osananajimi o Sewasuru Koto ni Natta, Kanojo ni Naisho de\~<br>
 Shirokuro Gyaru no MeriChri<br>
 Shirotae-sama, Himitsu desuyo<br>
 Shiryou Majutsu no Yougisha<br>
 Shishiro Botan Ch.<br>
 Shishunki Obocchan to Bannou Shitsuji<br>
 Shita no Kai no Yokkyuufuman na Mucchimuchi Mama-san kara no Approach ga Sugoi<br>
+Shitayomi Danshi to Toukou Joshi<br>
+Shitsuji de Maid na Otokonoko<br>
 SHITSUKE IROIRO<br>
 Shock<br>
 Shocker<br>
@@ -11075,14 +11811,15 @@ Shoeshine<br>
 Shokei-hime Liselotte<br>
 Shokuba Fukki shita Hitozuma ga Netorare Ochiru made<br>
 Shooting Stars<br>
-Shopkins<br>
 Shopkins Shoppies<br>
+Shopkins<br>
 Shopwell<br>
 Shoresy<br>
 Short Cuts<br>
 Shot One Fighters<br>
 Shota Gets Sucked by a Vampire Every Day<br>
 Shotgun King<br>
+Shoujo kara Shoujo e...<br>
 Shoujo Seikan Hyouryuuki<br>
 Shoujo Shinigami Shikkoukan<br>
 Shoujo☆Conto All Starlight<br>
@@ -11125,22 +11862,24 @@ Shujinkou-sama no Imouto ni Aisareteiru kedo, Shikkari Yandere<br>
 Shun<br>
 Shunrai Table Tennis<br>
 Shuraba Marugoto Isekai Shoukan: Danna wa 'Yuusha ()', Uwakiaite wa 'Seijo'-sama. 'Shufu' no Watashi wa Fuyou desu ne?<br>
-Shutter<br>
 Shutter Chance<br>
+Shutter<br>
 Shuuden de Kaesanai, Tatta Hitotsu Houhou<br>
 Shuuen no Virche -EpiC:lycoris-<br>
 Shuugaku Ryokou de YouCha to Onaji Group ni Nacchatta Mekakure InCha-chan<br>
 Shuukaku no Yoru<br>
 Shuumatsu Iryou<br>
 Shuumatsu no Hanayome-sama \~Sweet Home†Melty Life\~<br>
+Shuumatsu no Lolita<br>
 Sicario<br>
+SICK -Watashi no Tame no Kaibutsu-<br>
 Sickness of Snakes<br>
 Side Effects<br>
 Sidekick<br>
 Sidemen<br>
 Siege (1983)<br>
-Siegius<br>
 Siegius Arena<br>
+Siegius<br>
 Siganeul Dalli-neun Sword Master<br>
 Sightseers<br>
 Sigma Epsilon X<br>
@@ -11158,8 +11897,11 @@ Silent Movie<br>
 Silent Night, Deadly Night 3: Better Watch Out!<br>
 Silent Night, Deadly Night Part 2<br>
 Silent Whispers<br>
+Silex and the City<br>
 Silk Sonic<br>
 Silk Stockings<br>
+Silly Linguine Cat Simulator Deluxe Online<br>
+Silly Symphonies<br>
 Silver Chief<br>
 Silver Streak (Comic)<br>
 Silver Streak Comics<br>
@@ -11167,6 +11909,7 @@ Silver Surfer (1998)<br>
 Silver Surfer (Game)<br>
 Silver Trap<br>
 SimCity<br>
+Simple 2000 Series Vol. 113: The Tairyou Jigoku<br>
 SIMPWALK<br>
 Sin Chronicle<br>
 SiN Episodes: Emergence<br>
@@ -11174,7 +11917,7 @@ Sin Flower<br>
 sin: Nanatsu no Taizai X-TASY<br>
 SiN: The Movie<br>
 Sinbad and the Eye of the Tiger<br>
-Single Daddy<br>
+Singles<br>
 Sinister Madonna<br>
 Sinsaenum<br>
 Sinsogumi<br>
@@ -11202,6 +11945,7 @@ Sixteen Candles<br>
 SIZE DIFFERENCE<br>
 Sjef van Oekel<br>
 SKE48<br>
+Skelattack<br>
 Ski into Love<br>
 Skid Row<br>
 Skidoo<br>
@@ -11209,8 +11953,9 @@ Skill Saisei to Hakai kara Hajimaru Saikyou Boukensha Life – Gomihiroi to Tsui
 Skim<br>
 Skinbreaker<br>
 Skinner<br>
-Skippy<br>
+SKINZ & K!NDY<br>
 Skippy the Bush Kangaroo<br>
+Skippy<br>
 Skirt to Kiseichuu<br>
 Skull Island: Reign of Kong<br>
 Skull-Face<br>
@@ -11219,6 +11964,7 @@ Skunk and Badger<br>
 Skunkworks<br>
 Skweek<br>
 Sky Blue<br>
+Sky Kid<br>
 Sky Pirates<br>
 Sky Skipper<br>
 Sky: The Two Embers<br>
@@ -11227,17 +11973,21 @@ Skylanders Academy<br>
 Skylark DuQuesne<br>
 Skylark of Valeron<br>
 Skylark Three<br>
+Skyward (Comic)<br>
 Skąd się Bierze Woda Sodowa<br>
+Slacker Cats<br>
 Slacker<br>
-Slap Shot<br>
 Slap Shot Girls<br>
+Slap Shot<br>
 Slap T. Pooch in What is Funny?<br>
 Slash's Snakepit<br>
+SlashZero<br>
 Slaughter<br>
 Slaves of the Safe Zone<br>
 Slayers (PC-98)<br>
 Slayers X: Terminal Aftermath: Vengance of the Slayer<br>
 SLC Punk<br>
+Sledge Hammer!<br>
 Sledgehammer O'Possum<br>
 Sleeping Through the Rain<br>
 Sleepless Wilds<br>
@@ -11248,8 +11998,8 @@ Slender: The Eight Pages<br>
 Slendrina 2D<br>
 Slendrina X<br>
 Slendrina: Asylum<br>
-Slendrina: The Cellar<br>
 Slendrina: The Cellar 2<br>
+Slendrina: The Cellar<br>
 Slendrina: The Forest<br>
 Slendrina: The School<br>
 Sleuth<br>
@@ -11279,7 +12029,6 @@ Smoking Room<br>
 Smosh Babies<br>
 Smosh: The Movie<br>
 Snacks'n Jaxson<br>
-Snail Bob<br>
 Snail Bob 2<br>
 Snail Bob 3 : Egypt Journey<br>
 Snail Bob 4: Space<br>
@@ -11287,11 +12036,15 @@ Snail Bob 5: Love Story<br>
 Snail Bob 6: Winter Story<br>
 Snail Bob 7: Fantasy Story<br>
 Snail Bob 8: Island Story<br>
+Snail Bob<br>
 Snake Pass<br>
 Snake Roy<br>
+Snake's Revenge<br>
+Snakes on a Plane<br>
 Snaptic<br>
 Snatch<br>
 Sneak King<br>
+Sniper Dan<br>
 Sniper Elite V2<br>
 Sniper Elite: Nazi Zombie Army<br>
 Sniper Killer<br>
@@ -11299,6 +12052,7 @@ SNK Gals' Fighters<br>
 SNK Heroines Tag Team Frenzy<br>
 SNK vs. Capcom: The Match of the Millennium<br>
 Snoid Comics<br>
+Snood<br>
 Snoopy & The Great Mystery Club<br>
 SNOW (Mebius)<br>
 Snow Bros. 2: With New Elves<br>
@@ -11311,6 +12065,7 @@ Snufkin: Melody of Moominvalley<br>
 So You Think You Can Dance<br>
 Soap Opera Dash<br>
 Sobou Gal no 'Yowami' o Nigitte Cosplay Sex Suru Hanashi<br>
+Soccer Kid<br>
 Social Empires<br>
 Social Game Service Shuuryou no Oshirase<br>
 Social Media: NSFW Account<br>
@@ -11341,6 +12096,7 @@ Solo For Two<br>
 Solo French Musicians<br>
 Solo Irish Musicians<br>
 Solo Italian Musicians<br>
+Solo Jamaican Musicians<br>
 Solo Mexican Musicians<br>
 Solo New Zealander Musicians<br>
 Solo Norwegian Musicians<br>
@@ -11367,6 +12123,7 @@ Son of Kong<br>
 Sonatine<br>
 Song of Memories<br>
 Song of Nunu<br>
+Song of Roland<br>
 Sonia and the Hypnotic City<br>
 SONIC & FRIENDS<br>
 Sonic & Mega Man: Worlds Collide<br>
@@ -11384,10 +12141,10 @@ Sonic Boom: Rise of Lyric<br>
 Sonic Boom: Shattered Crystal<br>
 Sonic Chaos<br>
 Sonic Colors: Rise of the Wisps<br>
-Sonic Dash<br>
 Sonic Dash 2: Sonic Boom<br>
-Sonic Drift<br>
+Sonic Dash<br>
 Sonic Drift 2<br>
+Sonic Drift<br>
 Sonic Forces: Speed Battle<br>
 Sonic Free Riders<br>
 Sonic Jam (Game.com)<br>
@@ -11401,8 +12158,8 @@ Sonic Racing: CrossWorlds<br>
 Sonic Riders: Zero Gravity<br>
 Sonic Rivals<br>
 Sonic Rumble Party<br>
-Sonic Runners<br>
 Sonic Runners Adventure<br>
+Sonic Runners<br>
 Sonic Speed Simulator<br>
 Sonic Spinball<br>
 Sonic Super Special<br>
@@ -11417,6 +12174,7 @@ Sonic the Hedgehog Pocket Adventure<br>
 Sonic the Hedgehog's Gameworld<br>
 Sonic the Hedgehog: Fang the Hunter<br>
 Sonic the Hedgehog: Imposter Syndrome<br>
+Sonic the Hedgehog: Memories and Beyond<br>
 Sonic X (Comic)<br>
 Sonic X (Game)<br>
 Sonic X Shadow Generations: Dark Beginnings<br>
@@ -11430,8 +12188,9 @@ Sono Karada, Tsuita Mono Gachi<br>
 Sons of Light and Thunder<br>
 SonSon<br>
 Soon, You'll Paint Your Heart Out<br>
-Sorcerer<br>
+Sophie's Choice<br>
 Sorcerer Series<br>
+Sorcerer<br>
 Soredemo Boku wa Binyuu ga Suki \~Kyonyuu Osananajimi no Kyousei Approach\~<br>
 Soredemo Kimi to Koi ga Shitai!<br>
 Soreyuke Ebisumaru! Karakuri Meiro: Kieta Goemon no Nazo!!<br>
@@ -11474,15 +12233,15 @@ Space Channel 5 VR: Kinda Funky News Flash!<br>
 Space Channel 5: Part 1<br>
 Space Channel 5: Part 2<br>
 Space Chimps 2: Zartog Strikes Back<br>
-Space Dogs<br>
 Space Dogs: Moon Adventures<br>
 Space Dogs: Return to Earth<br>
+Space Dogs<br>
 Space Invaders '95: The Attack of Lunar Loonies<br>
 Space Invaders (1999)<br>
 Space Invaders DX<br>
 Space Invaders Evolution<br>
-Space Invaders Extreme<br>
 Space Invaders Extreme 2<br>
+Space Invaders Extreme<br>
 Space Invaders Get Even<br>
 Space Invaders Gigamax<br>
 Space Invaders Infinity Gene<br>
@@ -11508,10 +12267,12 @@ Sparking Hero<br>
 Sparkling Generation Valkyrie Yuuki<br>
 Sparta Sensei ga Oshiego no Bitch Gal ni Ecchi na Koto Sareru Hanashi<br>
 Spartacus (Film)<br>
+Spartakus and the Sun Beneath the Sea<br>
 Species<br>
-Speed<br>
 Speed Racer (2008)<br>
+Speed Racer: The Videogame<br>
 Speed Savage<br>
+Speed<br>
 Speedrunning My Way to Immortality<br>
 Speedway<br>
 Speedy Gonzales (GB)<br>
@@ -11523,7 +12284,6 @@ Spica wo Tsukamaete<br>
 Spice Girls<br>
 Spice Up Our Love<br>
 Spicy Surprise<br>
-Spider<br>
 Spider-Man (1967)<br>
 Spider-Man (1981)<br>
 Spider-Man (2000 Game)<br>
@@ -11536,14 +12296,14 @@ Spider-Man 2 (2004 Game)<br>
 Spider-Man 2 (GBA)<br>
 Spider-Man 2: Enter: Electro<br>
 Spider-Man 2: The Sinister Six<br>
-Spider-Man 3<br>
 Spider-Man 3 (2007 Game)<br>
 Spider-Man 3 (GBA)<br>
+Spider-Man 3<br>
 Spider-Man and His Amazing Friends<br>
 Spider-Man and the X-Men in Arcade's Revenge<br>
 Spider-Man and Venom: Maximum Carnage<br>
-Spider-Man Unlimited<br>
 Spider-Man Unlimited (Game)<br>
+Spider-Man Unlimited<br>
 Spider-Man: Battle for New York<br>
 Spider-Man: Beyond the Spider-Verse<br>
 Spider-Man: Brand New Day<br>
@@ -11565,15 +12325,18 @@ Spider-Man: Turn Off the Dark<br>
 Spider-Man: Web of Shadows<br>
 Spider-Noir<br>
 Spider-Woman (1979)<br>
+Spider: Rite of the Shrouded Moon<br>
 Spider: The Secret of Bryce Manor<br>
+Spider<br>
 Spidey and His Amazing Friends<br>
-Spike<br>
 Spike II: The Great Emu War<br>
+Spike<br>
 SpikeOut<br>
-Spiral<br>
+Spine<br>
 Spiral Clicker 2<br>
 Spiral Clicker: Christmas Survivors<br>
 Spiral: From the Book of Saw<br>
+Spiral<br>
 Spirit Animals<br>
 Spirit Farmer<br>
 Spirit Untamed<br>
@@ -11603,6 +12366,8 @@ SpongeBob SquarePants: Revenge of the Flying Dutchman<br>
 SpongeBob SquarePants: SuperSponge<br>
 SpongeBob SquarePants: Titans of the Tide<br>
 SpongeBob's Truth or Square<br>
+Spookachu Event 2019<br>
+Spookachu Event<br>
 Spookley the Square Pumpkin<br>
 Spooky in Love<br>
 Spoon Pet Collector<br>
@@ -11615,6 +12380,7 @@ Spring, Summer, Fall, Winter... and Spring<br>
 Springer<br>
 Springtime with Roo<br>
 Spud's Adventure<br>
+Spy Fiction<br>
 Spy Fox 2: 'Some Assembly Required'<br>
 Spy Mouse<br>
 Spy x Family: Code White<br>
@@ -11644,8 +12410,8 @@ StageFright<br>
 Stained in Crimson<br>
 Stalag 17<br>
 Stalker (Movie)<br>
-Stand By Me<br>
 Stand by Me Doraemon<br>
+Stand By Me<br>
 Star Fox Command<br>
 Star Fox Zero<br>
 Star Garden<br>
@@ -11683,9 +12449,9 @@ Star Wars Trilogy Arcade<br>
 Star Wars Trilogy: Apprentice of the Force<br>
 Star Wars Villainous<br>
 Star Wars: Anakin's Speedway<br>
-Star Wars: Battlefront<br>
 Star Wars: Battlefront (2004)<br>
 Star Wars: Battlefront II (2005)<br>
+Star Wars: Battlefront<br>
 Star Wars: Bounty Hunter<br>
 Star Wars: Clone Wars Adventures<br>
 Star Wars: Demolition<br>
@@ -11703,13 +12469,13 @@ Star Wars: Jedi Knight II: Jedi Outcast<br>
 Star Wars: Jedi Starfighter<br>
 Star Wars: Lethal Alliance<br>
 Star Wars: Obi-Wan<br>
-Star Wars: Rebel Assault<br>
 Star Wars: Rebel Assault II: The Hidden Empire<br>
+Star Wars: Rebel Assault<br>
 Star Wars: Rebellion<br>
 Star Wars: Return of the Jedi (Game)<br>
-Star Wars: Rogue Squadron<br>
 Star Wars: Rogue Squadron II: Rogue Leader<br>
 Star Wars: Rogue Squadron III: Rebel Strike<br>
+Star Wars: Rogue Squadron<br>
 Star Wars: Shadows of the Empire<br>
 Star Wars: Starfighter (Game)<br>
 Star Wars: Super Bombad Racing<br>
@@ -11724,8 +12490,8 @@ Star Wars: The Clone Wars: Republic Heroes<br>
 Star Wars: The Empire Strikes Back (1992 Game)<br>
 Star Wars: The Empire Strikes Back (Game)<br>
 Star Wars: TIE Fighter<br>
-Star Wars: X-Wing<br>
 Star Wars: X-Wing Alliance<br>
+Star Wars: X-Wing<br>
 Star Wars: Yoda Stories<br>
 Star Wars: Young Jedi Adventures<br>
 Starbiter Satsuki<br>
@@ -11774,12 +12540,14 @@ Steven Universe: Soundtrack Attack<br>
 Steven Universe: The Phantom Fable<br>
 Stewie<br>
 Stick Dog<br>
+Stick Fight: The Game<br>
 Stick it to the Stickman<br>
 Stickin' Around<br>
 Sticky & Sweet<br>
 Stig's Inferno<br>
 Stigma<br>
 Stigmata (Manhwa)<br>
+Still Game<br>
 Still Life<br>
 Still Shining<br>
 Still Wakes the Deep<br>
@@ -11789,6 +12557,8 @@ Stitch! (Manga)<br>
 Stitch: Experiment 626<br>
 Stocking to Kiseichuu<br>
 Stone Sour<br>
+Stoned!<br>
+Stop the Hero<br>
 Storm Force Accelatron<br>
 Storm Runner<br>
 Story of Seasons: A Wonderful Life<br>
@@ -11799,6 +12569,7 @@ Strange Babys<br>
 Strange Maps<br>
 Strange Paradise<br>
 Strange Shadows in an Empty Room<br>
+Strange Tales from the Moonlit House<br>
 Strange Way of Love<br>
 Stranger in a Strange Land<br>
 Stranger Things: Tales From '85<br>
@@ -11806,8 +12577,10 @@ Strangers on a Train<br>
 Strangers with Candy<br>
 Straw Dogs<br>
 Strawberry Magic<br>
+strawberry season<br>
 Strawberry Vinegar<br>
 Stray Bullets<br>
+Stray Kids & STAY<br>
 Street Boyz<br>
 Street Fighter (2026)<br>
 Street Fighter II V<br>
@@ -11842,8 +12615,8 @@ Stubbs the Zombie in Rebel Without a Pulse<br>
 Stuck Living with My In-Laws<br>
 Studio STELLAR<br>
 StuGo<br>
-Stuntman<br>
 Stuntman: Ignition<br>
+Stuntman<br>
 Stupid Never Dies<br>
 Stupidella<br>
 Style Savvy<br>
@@ -11863,18 +12636,20 @@ Succubus Maid to Sugosu Yoru<br>
 Succubus no Byouin<br>
 Succubus no Fuuzokuten<br>
 Succubus no Sakushu nanka ni Nii-chan wa Makenai<br>
+Succubus Shoukougun \~Boku to Oshi Idol no Himitsu no Kankei!?\~<br>
 Succubus Wakaba<br>
 Succubus-san Chi no Kazoku Kankei<br>
 Succubus★Connect!<br>
 Sudama Relation<br>
 Sudden Impact<br>
 Sudeki<br>
+Sugar Addiction<br>
 Sugar Daddy<br>
 Sugar Girl Drip<br>
 Sugar Meets Girl!<br>
 Sugar-Puss on Dorchester Street<br>
-Sugar★Shooter<br>
 Sugar★Shooter 2<br>
+Sugar★Shooter<br>
 Sugimoto Gynecology Clinic \~Nurse Reform Program\~<br>
 Sui Generis<br>
 Suichuu no Karte \~ Mizuchima Kaichuu Shinryoujo e Youkoso<br>
@@ -11893,10 +12668,11 @@ Sukeban to Tenkousei<br>
 Sukebe de Bitch na Mesu Neko-chan wa Ecchi na Miruku ga Dai Koubutsu<br>
 Sukebe Jimiko no Cosplayer to Off-Pako Shiteru Hanashi<br>
 Sukebe na Musume no Otoshikata Dosukebe na Oba-san ga Shikonde Ageru<br>
-Suki<br>
+Suketto Hatsujou!!<br>
 Suki na Ko no Imouto.<br>
 Suki na Onnanoko ga Watashi ni Dake Naze ka Kibishi<br>
 Suki Sugiru Kara Kanojo Ijou no, Imouto Toshite Aishite Kudasai<br>
+Suki<br>
 Sukoshi Furyouppoi Onnanoko to Kyuujitsu ni Ie de Daradara Shitai Hon.<br>
 Sukumizu Bitch!!<br>
 Sullyland Nursery Rhyme<br>
@@ -11926,16 +12702,16 @@ Sunset Boulevard<br>
 Super 3D Noah's Ark<br>
 Super Angry Birds<br>
 Super Back to the Future Part II<br>
-Super Bomberman<br>
-Super Bomberman R<br>
 Super Bomberman R 2<br>
 Super Bomberman R Online<br>
+Super Bomberman R<br>
+Super Bomberman<br>
 Super Bonk<br>
-Super Brawl<br>
 Super Brawl 2<br>
 Super Brawl 3: Good vs. Evil<br>
 Super Brawl Universe<br>
 Super Brawl World<br>
+Super Brawl<br>
 Super Castlevania IV<br>
 Super Dark Deception<br>
 Super Doll Licca-chan<br>
@@ -11947,8 +12723,8 @@ Super Farm<br>
 Super Fly<br>
 Super Gem Fighter Mini Mix<br>
 Super Genjin 2<br>
-Super Gussun Oyoyo<br>
 Super Gussun Oyoyo 2<br>
+Super Gussun Oyoyo<br>
 Super Hero Br4wl<br>
 Super Heroine Chronicle<br>
 Super Indie Karts<br>
@@ -11963,12 +12739,12 @@ Super Mario Kart<br>
 Super Mario Land 2 - 6 Golden Coins<br>
 Super Mario no Koutsuu Anzen<br>
 Super Mario no Shouboutai<br>
-Super Mario Party<br>
 Super Mario Party Jamboree<br>
+Super Mario Party<br>
 Super Mario Run<br>
 Super Mario World: Mario to Yoshi no Bouken Land<br>
-Super Mario-kun<br>
 Super Mario-kun (Shogaku Ninensei)<br>
+Super Mario-kun<br>
 Super Meat Boy 3D<br>
 Super Monkey Ball Banana Mania<br>
 Super Night Riders<br>
@@ -11980,22 +12756,26 @@ Super Punch-Out!! (Arcade)<br>
 Super Puzzle Fighter II Turbo<br>
 Super Real Mahjong: Venus Returns<br>
 Super Robot Taisen 64<br>
+Super Robot Taisen OG Dark Prison<br>
 Super Robot Taisen Originals<br>
 Super Robot Taisen W<br>
+Super Robot Taisen: Original Generation 2<br>
+Super Robot Wars OG: The Moon Dwellers<br>
 Super Scribblenauts<br>
 Super Space Invaders '91<br>
 Super Squidlit<br>
-Super Star Wars<br>
 Super Star Wars: Return of the Jedi<br>
 Super Star Wars: The Empire Strikes Back<br>
+Super Star Wars<br>
 Super Time Force<br>
 Super Triage<br>
 Super Turrican (NES)<br>
 Super Turrican (SNES)<br>
 Super Turrican 2<br>
 Super Valis IV<br>
-Super Wagyan Land<br>
 Super Wagyan Land 2<br>
+Super Wagyan Land<br>
+Super Why (Pilot)<br>
 Super-Frog Saves Tokyo<br>
 Superboy (1988)<br>
 Superdupont<br>
@@ -12038,13 +12818,14 @@ Survival Kids<br>
 Survive the Internet<br>
 Surviving as a Serial Killer's Wife<br>
 Surviving as the Devil's Child<br>
+Surviving Disaster: Extreme Cold<br>
 Surviving Purge<br>
 Survivor.io<br>
 Susana<br>
 Sushi Ben<br>
 Sushi Pack<br>
 Suteki na Kanojo no Tsukurikata<br>
-Suterare Ouiji No Saikyou Ikada Kokka<br>
+Suterare Ouji no Saikyou Ikada Kokka<br>
 Sutte Hakkun<br>
 Suufungo no Mirai ga Wakaru You ni Natta kedo, Onnagokoro wa Wakaranai.<br>
 Swamp Thing (1982)<br>
@@ -12107,9 +12888,9 @@ Tai-Pan<br>
 Taiho Shichauzo! Mesugaki Police 24-Ji<br>
 Taikakusa ga Aru kara tte H Shinai Wake Nai aaro!<br>
 Tail 'Gator<br>
-Tails<br>
 Tails and the Music Maker<br>
 Tails Noir<br>
+Tails<br>
 TailsTube<br>
 Taima Seikou Alice<br>
 Taimanin Asagi ZERO<br>
@@ -12119,23 +12900,28 @@ Taisen Tokkae Dama<br>
 Taisetsu ni Ningen Toshite Sodate te Itadaita no ni Onaho de Gomennasai<br>
 Taishokutodoke wa Poketto no Naka<br>
 Taishou Yotogi Roman<br>
+Taiyou no Hime<br>
 Tak 2: The Staff of Dreams<br>
 Tak: The Great Juju Challenge<br>
+Takami no Takami-san<br>
 Takanashi Kiara Ch.<br>
+Takane no Hana to Futsuu no Ko<br>
+Takane-san to Arashi-chan<br>
 TakaTaka Comics<br>
 Take Charge of My Heart<br>
 Take That<br>
 Take the X Train<br>
 Take Two<br>
 Taken<br>
+Takeout<br>
 Takeshi no Chōsenjō<br>
 Takeshis'<br>
 Takkun wa Mama to Watashi de Mousouchuu!?<br>
 Takoron<br>
 Takuhai Shoujo<br>
 Tale of Fairy Tail: Ice Trail<br>
-TALENTS<br>
 Talents Universe<br>
+TALENTS<br>
 Tales from the Hood<br>
 Tales of a Golden Geisha<br>
 Tales of Asteria<br>
@@ -12153,11 +12939,9 @@ TamaGoLand<br>
 Tamagotchi 4U<br>
 Tamagotchi Angel<br>
 Tamagotchi Connection: Corner Shop<br>
-Tamagotchi ConnectionLucky (Tamagotchi)<br>
 Tamagotchi Deka<br>
 Tamagotchi Honto no Hanashi<br>
 Tamagotchi m!x<br>
-Tamagotchi Mesutchi and Osutchi<br>
 Tamagotchi Mini<br>
 Tamagotchi Morino<br>
 Tamagotchi Music Star<br>
@@ -12185,6 +12969,7 @@ Tang and Tooth<br>
 Tangle Tower<br>
 Tank Troopers<br>
 Tank! Tank! Tank!<br>
+Tanoshii Ongaku<br>
 Tanuki Sugino<br>
 Tanya's Island<br>
 Taotao<br>
@@ -12207,6 +12992,7 @@ Tatakae!! Ramenman<br>
 Tatchan, Docchi Toru?<br>
 Tater Totz<br>
 Tatoe Sekai ga Owattemo, Watashi wa Kanojo wo Erabanai<br>
+Tatoeba Konna Seinaru Ichiya<br>
 Tatsunoko vs. Capcom: Ultimate All-Stars<br>
 Tatu ja Patu<br>
 Tax Avoiders<br>
@@ -12237,8 +13023,8 @@ Ted 2<br>
 Ted: The Animated Series<br>
 Tedric<br>
 Tee and Mo<br>
-Tee K.O.<br>
 Tee K.O. 2<br>
+Tee K.O.<br>
 Teen Beach 2<br>
 Teen Titans Go! & DC Super Hero Girls: Mayhem in the Multiverse<br>
 Teen Titans Go! See Space Jam<br>
@@ -12247,6 +13033,7 @@ Teen Titans Go! vs. Teen Titans<br>
 Teen Titans: The Judas Contract<br>
 Teen Wolf (1985)<br>
 Teen Wolf: The Movie<br>
+Teenage Euthanasia<br>
 Teenage Mutant Ninja Turtles (1990)<br>
 Teenage Mutant Ninja Turtles (NES)<br>
 Teenage Mutant Ninja Turtles Adventures<br>
@@ -12263,6 +13050,7 @@ Tehran Taboo<br>
 Teion Voice Gyaku Netori Maken-shi.<br>
 Teishinchou Bakunyuu Joshi Seito ni Sensei ga Kateru Wake Nain desu<br>
 Teisou Gyakuten - Tayoreru Oujisama-kei no Senpai, Hatsu H de Kusso Nasakenai Koshiheko Sourou Sex o Urou Shiteshimau<br>
+Teisou Hyakuten Shini Game Sekai de Shitsudo Takame Heroine-tachi wo Mujikaku ni Numaraseru Tenseisha<br>
 TEKKEN (Mobile)<br>
 TEKKEN (Movie)<br>
 TEKKEN 2: Kazuya's Revenge<br>
@@ -12278,8 +13066,8 @@ Tell Me You Love Me (Manhwa)<br>
 Tembo the Badass Elephant<br>
 Temirana: The Lucky Princess and the Tragic Knights<br>
 Temple of the Dog<br>
-Temple Run<br>
 Temple Run 2<br>
+Temple Run<br>
 Tempted by Our Echoed Heart<br>
 Tempus Vitae<br>
 Ten Years Beyond Baker Street<br>
@@ -12312,8 +13100,8 @@ Tenseisaki ga Shoujo Manga no Shirobuta Reijou datta<br>
 Tenshi na Osananajimi-tachi to Sugosu 10000-nichi no Hanayome Days<br>
 Tenshi no Milk Tank \~Futanari LL Set\~<br>
 Tenshi no Nichou Kenjuu -Angelos Armas-<br>
-Tenshi-tachi no Gogo<br>
 Tenshi-tachi no Gogo II -Minako-<br>
+Tenshi-tachi no Gogo<br>
 Tenshoku Assassin-san, Yami Guild e Youkoso!<br>
 Tentacaliens: Making Ends Meet in a New World<br>
 Teo<br>
@@ -12336,18 +13124,19 @@ Tetris Battle Gaiden<br>
 Tetrobot and Co.<br>
 Tetsuo II: Body Hammer<br>
 Tetsuo: The Bullet Man<br>
-Tex<br>
 Tex Murphy: Overseer<br>
+Tex<br>
 Texas Chainsaw 3D<br>
 Texas Chainsaw Massacre (2022)<br>
 Tha Eastsidaz<br>
 ThamePo: Heart That Skips a Beat<br>
 Thank You For Smoking<br>
 Thanksgiving<br>
-ThanksKilling<br>
 ThanksKilling 3<br>
 ThanksKilling: The Musical<br>
+ThanksKilling<br>
 That Time I Got Reincarnated as a Demon Hand<br>
+That Time My Scary-Looking Childhood Friend's Wee-Wee Was Extremely Cute<br>
 That's Entertainment!<br>
 That's Not What My Will Said<br>
 The 100 Curses of Illeston Manor<br>
@@ -12383,6 +13172,7 @@ The Adventures of Bottle Top Bill and His Best Friend Corky<br>
 The Adventures of Chuck & Friends<br>
 The Adventures of Dr. McNinja<br>
 The Adventures of Elektronik<br>
+The Adventures of Figaro Pho<br>
 The Adventures of Ford Fairlane<br>
 The Adventures of Hutch the Honeybee<br>
 The Adventures of Jimmie Dale<br>
@@ -12401,35 +13191,35 @@ The Age of Adaline<br>
 The Amazing Adventures of Mr. F. Lea<br>
 The Amazing Adventures of Spider-Man<br>
 The Amazing Chan and the Chan Clan<br>
-The Amazing Spider-Man<br>
 The Amazing Spider-Man (1977)<br>
 The Amazing Spider-Man (2012 Game)<br>
 The Amazing Spider-Man (Commodore)<br>
 The Amazing Spider-Man (GB)<br>
-The Amazing Spider-Man 2<br>
 The Amazing Spider-Man 2 (2014 Game)<br>
 The Amazing Spider-Man 2 (GB)<br>
+The Amazing Spider-Man 2<br>
 The Amazing Spider-Man 3: Invasion of the Spider-Slayers<br>
 The Amazing Spider-Man and Captain America in Dr. Doom's Revenge!<br>
 The Amazing Spider-Man vs. The Kingpin<br>
 The Amazing Spider-Man: Lethal Foes<br>
 The Amazing Spider-Man: Web of Fire<br>
+The Amazing Spider-Man<br>
 The Americans<br>
 The Amityville Horror<br>
 The Amusement Park<br>
 The Andy Griffith Show<br>
 The Angry Birds Movie 2<br>
 The Angry Birds Movie 3<br>
-The Angry Video Game Nerd Adventures<br>
 The Angry Video Game Nerd Adventures 2: ASSimilation<br>
+The Angry Video Game Nerd Adventures<br>
 The Angry Video Game Nerd: 8-bit<br>
 The Animal Shelf<br>
 The Animals of Farthing Woods<br>
 The Ant and the Grasshopper<br>
 The Apple<br>
 The Apples in Stereo<br>
-The Apprentice<br>
 The Apprentice (Game)<br>
+The Apprentice<br>
 The April Fools<br>
 The Aquabats<br>
 The Arrogant Sons of Bitches<br>
@@ -12441,9 +13231,9 @@ The Avengers: Earth's Mightiest Heroes<br>
 The Avengers: United They Stand<br>
 The Avenging Conscience<br>
 The Awful Fate of Melpomenus Jones<br>
-The Baby<br>
 The Baby Fairy Is a Villainess<br>
 The Baby in Yellow<br>
+The Baby<br>
 The Babysitter<br>
 The Backrooms: Incident 1997<br>
 The Bad News Bears<br>
@@ -12459,20 +13249,22 @@ The Barefoot Executive<br>
 The Barefoot Nina<br>
 The Bass Fishing<br>
 The Bathhouse<br>
-The Batman<br>
 The Batman vs. Dracula<br>
 The Batman: Part II<br>
+The Batman<br>
+The Battle Bricks<br>
 The Beastmaster<br>
 The Beguiled<br>
 The Being<br>
 The Bell Chimes for Gold<br>
 The Bellboy<br>
 The Beloved Gardener of the World Tree<br>
-The Best<br>
 The Best Years of Our Lives<br>
+The Best<br>
 The Bet<br>
 The Beyond<br>
 The BFF<br>
+The Bible Game<br>
 The Big Bell Race<br>
 The Big Boss<br>
 The Big Country<br>
@@ -12525,13 +13317,14 @@ The Bronze Terror<br>
 The Brothers Bloom<br>
 The Brute Man<br>
 The Bugs Bunny Birthday Blowout<br>
-The Bugs Bunny Crazy Castle<br>
 The Bugs Bunny Crazy Castle 2<br>
+The Bugs Bunny Crazy Castle<br>
 The Bunny Graveyard II<br>
 The Burning<br>
 The Busty Battleship Brainwashing Project<br>
 The Busy World of Richard Scarry<br>
 The Cadfael Chronicles<br>
+The Café Owner Is an S-Class Guide<br>
 The Call of the Wild<br>
 The Cameraman<br>
 The Canadians<br>
@@ -12553,6 +13346,7 @@ The Chaotix Casefiles<br>
 The Chase<br>
 The Chaser<br>
 The Cheetah Girls<br>
+The Chemical Brothers<br>
 The Chica Show<br>
 The Child Of Slendrina<br>
 The Children's Hour<br>
@@ -12560,8 +13354,8 @@ The China Syndrome<br>
 The Chiropractor<br>
 The Choicer Voicer<br>
 The Choo Choo Bob Show<br>
-The Christmas Chronicles<br>
 The Christmas Chronicles 2<br>
+The Christmas Chronicles<br>
 The Christmas Gift of Light<br>
 The Christmas Martian<br>
 The Christmas Toy<br>
@@ -12611,20 +13405,22 @@ The Crying Game<br>
 The Cryptogram<br>
 The Crystal Singer<br>
 The CUBE<br>
+The Cummoner<br>
 The Curious Dr. Humpp<br>
 The Curse of the Cat People<br>
 The Cybernetic Samurai<br>
 The Cyclone<br>
 The Dagger of Amon Ra<br>
 The Dagger of Kamui<br>
-The Damned<br>
+The Dame<br>
 The Damned Things<br>
+The Damned<br>
 The Dancing Floor<br>
 The Darjeeling Limited<br>
-The Dark<br>
 The Dark Knight<br>
 The Dark Queen of Mortholme<br>
 The Dark Stranger<br>
+The Dark<br>
 The Darkness (Game)<br>
 The Darkness II<br>
 The Darkside Detective: A Fumble in the Dark<br>
@@ -12646,17 +13442,20 @@ The Death-Defying 'Devil<br>
 The Deep Dark<br>
 The Deer Hunter<br>
 The Del-Rays<br>
+The Delinquent Girls' Training Begins!<br>
 The Demolished Man<br>
 The Demon Lord Want You!!<br>
 The Demon Queen's Dire Dilemma<br>
 The Dentist Won't Stop Teasing Me<br>
+The Descent Part 2<br>
+The Descent<br>
 The Destiny of Fu Manchu<br>
 The Destroyer<br>
 The Devil and Daniel Webster<br>
 The Devil Doctor<br>
 The Devil Is an Ass<br>
-The Devil Wears Prada<br>
 The Devil Wears Prada 2<br>
+The Devil Wears Prada<br>
 The Devil's Advocate<br>
 The Devil's Brigade<br>
 The Devil's Plan<br>
@@ -12669,6 +13468,8 @@ The Director Who Buys Me Dinner<br>
 The Dirty Mac<br>
 The Disappearance<br>
 The Discarnates<br>
+The Dishwasher: Dead Samurai<br>
+The Dishwasher: Vampire Smile<br>
 The Distant Circular World<br>
 The Distinguished Gentleman<br>
 The Divine Surgeon<br>
@@ -12680,6 +13481,7 @@ The Door Between<br>
 The Dos and Donuts of Love<br>
 The Dot<br>
 The Draco Tavern<br>
+The Dragoness Says Sit!<br>
 The Dream Detective<br>
 The Dreamer<br>
 The Dresden Dolls<br>
@@ -12696,6 +13498,7 @@ The Dukes of Hazzard<br>
 The Dukes of September<br>
 The Dungeonmaster<br>
 The Duskbloods<br>
+The East Palace<br>
 The Edge of Ambiguity<br>
 The Edge of Sleep<br>
 The Eiger Sanction<br>
@@ -12706,8 +13509,10 @@ The Emperor is HARD to Please!<br>
 The Emperor Jones<br>
 The Emperor of Ice-Cream<br>
 The Emperor Waltz<br>
+The Emperor's Puppy<br>
 The Empress Wants To Avoid the Emperor<br>
 The Empress? I Only Date My Wife<br>
+The End of Oak Street<br>
 The End of the World, With You<br>
 The Endless Abyss: A Busty Cop's Corrupted Soul<br>
 The Enforcer<br>
@@ -12730,10 +13535,10 @@ The Eyes of My Mother<br>
 The Fake Alchemist<br>
 The Fake Lady of House Silkisia<br>
 The Falcon and the Winter Soldier<br>
-The Fall<br>
 The Fall of Artificial Intelligence<br>
-The Fancy Pants Adventures<br>
+The Fall<br>
 The Fancy Pants Adventures: World 2<br>
+The Fancy Pants Adventures<br>
 The Fantastic Adventures of Dizzy<br>
 The Fantastic Four (1967)<br>
 The Fantastic Four: First Steps<br>
@@ -12749,6 +13554,7 @@ The Fireman<br>
 The Fires of Fu Manchu<br>
 The Firm<br>
 The First Men in The Moon<br>
+The First Omen<br>
 The Fixer<br>
 The Flamin' Thongs<br>
 The Flash (1990)<br>
@@ -12757,16 +13563,19 @@ The Flintstone Kids<br>
 The Flintstones & WWE: Stone Age Smackdown<br>
 The Flintstones (1994)<br>
 The Flintstones in Viva Rock Vegas<br>
+The Flirty Tenant and the Pretty Landlady<br>
 The Flower Collectors<br>
 The Fly (1958)<br>
 The Fly (1986)<br>
 The Fog<br>
 The Following<br>
 The Forbidden Marriage<br>
+The Forbidden Room<br>
 The Forbidden Territory<br>
 The Forces of Evil<br>
-The Forest<br>
+The Forest Legends<br>
 The Forest Rangers<br>
+The Forest<br>
 The Fortune Cookie<br>
 The Fountainhead<br>
 The Fowl Twins<br>
@@ -12775,15 +13584,16 @@ The French Connection<br>
 The Fresh Beat Band<br>
 The Friendly Giant<br>
 The Frog Prince<br>
-The Front<br>
 The Front Page<br>
+The Front<br>
 The Fugees<br>
 The Funeral<br>
 The Funtastic World of Hanna-Barbera<br>
 The Furchester Hotel<br>
+The Further Mis-Adventures of Cliff Booth<br>
 The Fury<br>
-The G.G. Shinobi<br>
 The G.G. Shinobi II: The Silent Fury<br>
+The G.G. Shinobi<br>
 The Gale Kisses the Moonlight<br>
 The Game Of Dungeons<br>
 The Gap in the Curtain<br>
@@ -12792,6 +13602,7 @@ The Gauntlet<br>
 The Geisha Boy<br>
 The General<br>
 The Get Along Gang<br>
+The Ghost in the Shell: The Human Algorithm<br>
 The Ghostly Grind at Cuvershaiden Manor<br>
 The Gifted<br>
 The Gigglebone Gang: Pantsylvania<br>
@@ -12804,7 +13615,7 @@ The Glassworkers<br>
 The Glove<br>
 The Goal<br>
 The God of Cookery<br>
-The Goddess Of Tears\~Re:Legend\~<br>
+The Goddess Of Tears～Re:Legend～<br>
 The Godfather Part II<br>
 The Godfather Part III<br>
 The Gods Must be Crazy<br>
@@ -12815,6 +13626,8 @@ The Golden Key<br>
 The Golden Scorpion<br>
 The Golden Voyage of Sinbad<br>
 The Golem: How He Came into the World<br>
+The Good Asian<br>
+The Good Night Show<br>
 The Good Old Boys<br>
 The Good Teacher<br>
 The Good, the Bad & the Queen<br>
@@ -12825,6 +13638,7 @@ The Grand Budapest Hotel<br>
 The Grand Tour<br>
 The Grapes of Wrath<br>
 The Graveyard<br>
+The Gray Man<br>
 The Great Circus Mystery Starring Mickey & Minnie<br>
 The Great Dictator<br>
 The Great Escape<br>
@@ -12872,6 +13686,7 @@ The Herd<br>
 The Hero of Color City<br>
 The Hero Wants to Die<br>
 The Heroine Is a Man!<br>
+The Heroines of a Gal Game Who Avoided the End of Death Read My [Diary] And Found Out My Secret<br>
 The Hidden Fortress<br>
 The Highwaymen<br>
 The Hitcher<br>
@@ -12884,6 +13699,7 @@ The Horrors on Hilly Hill!!<br>
 The Horseman<br>
 The Hound Behind the Mask<br>
 The Hound of the Baskervilles<br>
+The House of Arden<br>
 The House on the Borderland<br>
 The House that Dripped Blood<br>
 The House with Laughing Windows<br>
@@ -12892,20 +13708,20 @@ The Housemaid<br>
 The Housemartins<br>
 The Hudsucker Proxy<br>
 The Human Bullet<br>
-The Human Centipede<br>
 The Human Centipede 2<br>
 The Human Centipede 3<br>
+The Human Centipede<br>
 The Humanoids<br>
 The Humanx Commonwealth<br>
 The Hunchback of Notre Dame II<br>
 The Hunger<br>
 The Hungry Fly<br>
 The Hunt for Red October<br>
-The Hunter's Guild: Red Hood<br>
 The Ice Age Adventures of Buck Wild<br>
 The Idiot<br>
 The Idle Race<br>
 The Idol and Her Egg Problem<br>
+The Idol Who Hides Her Military Service<br>
 THE iDOLM@STER 2<br>
 The iDOLM@STER Cinderella Girls Wild Wind Girl<br>
 THE iDOLM@STER TOURS<br>
@@ -12916,7 +13732,7 @@ The Impossible Quiz<br>
 The Impregnation of the Elves: Conquest of the Arrogant Fairies by Impregnation<br>
 The In-Laws<br>
 The Incapable Married Princess<br>
-The Incredible Hulk<br>
+The Incognito Princess<br>
 The Incredible Hulk (1978)<br>
 The Incredible Hulk (1982)<br>
 The Incredible Hulk (1996)<br>
@@ -12926,6 +13742,7 @@ The Incredible Hulk (Genesis)<br>
 The Incredible Hulk Coaster<br>
 The Incredible Hulk: The Pantheon Saga<br>
 The Incredible Hulk: Ultimate Destruction<br>
+The Incredible Hulk<br>
 The Incredible Journey<br>
 The Incredible Mr. Limpet<br>
 The Indian in the Cupboard<br>
@@ -12962,9 +13779,9 @@ The Joy of Creation (2015)<br>
 The Joy of Creation: Halloween Edition<br>
 The Joy of Creation: Reborn<br>
 The Judge Returns<br>
-The Jungle<br>
 The Jungle Bunch (Movie)<br>
 The Jungle Bunch: Operation Meltdown<br>
+The Jungle<br>
 The Kakutougi Session<br>
 The Karate Kid (2010)<br>
 The Karate Kid (Game)<br>
@@ -12974,26 +13791,28 @@ The Keeper<br>
 The Kid<br>
 The Kidnapping Day<br>
 The Killer Whale's Comfort Penguin<br>
-The Killing<br>
 The Killing Vote<br>
+The Killing<br>
 The King and Odie<br>
 The King of Comedy<br>
-The King of Fighters '98<br>
 The King of Fighters '98 Ultimate Match Online<br>
+The King of Fighters '98<br>
 THE KING OF FIGHTERS for GIRLS<br>
 The King of Fighters XII<br>
 The King of Fighters: Another Day<br>
 The King of Fighters: Destiny<br>
 The King of Pigs<br>
 The King of Queens<br>
+The Kingdom of the Dragon of Fire<br>
 The Knight and the Princess<br>
+The Knights of the 107th Demonic Beast Front: Futoshi Odyssey<br>
 The Kobold's Bodyguard<br>
 The Kong Crew<br>
 The Kouhai who Went from Introvert to Influencer<br>
 The Lady and the Lion<br>
 The Lady of the Ice<br>
-The Ladykillers<br>
 The Ladykillers (2004)<br>
+The Ladykillers<br>
 The Land of Boggs: Decor Dash<br>
 The Lane that Had No Turning, and Other Tales Concerning the People of Pontiac<br>
 The Lara-Su Chronicles<br>
@@ -13023,14 +13842,16 @@ The Legend of Heroes IV: A Tear of Vermillion<br>
 The Legend of Heroes V: Cagesong of the Ocean<br>
 The Legend of Johnny Appleseed<br>
 The Legend of Kage<br>
+The Legend of Kitchen Soldier<br>
 The Legend of Legacy<br>
 The Legend of Neverland<br>
 The Legend of Satanic Castle: The Vampire Hunters<br>
 The Legend of Spyro: The Eternal Night<br>
 The Legend of the 7 Golden Vampires<br>
+The Legend of the Titanic<br>
 The Legend of Vox Machina<br>
-The Legend of Xanadu<br>
 The Legend of Xanadu II<br>
+The Legend of Xanadu<br>
 The Legion of Space<br>
 The LEGO Batman Movie<br>
 The LEGO Movie (Theme)<br>
@@ -13038,6 +13859,7 @@ The LEGO Movie 2 Videogame<br>
 The LEGO Movie Videogame<br>
 The LEGO Ninjago Movie Videogame<br>
 The Lemmings Chronicles<br>
+The Life and Adventures of Martin Chuzzlewit<br>
 The Life and Adventures of Santa Claus<br>
 The Life Aquatic with Steve Zissou<br>
 The Life of Chuck<br>
@@ -13048,8 +13870,8 @@ The Lion King: Six New Adventures<br>
 The List of Adrian Messenger<br>
 The Listener<br>
 The Littl' Bits<br>
-The Little Engine That Could<br>
 The Little Engine That Could (2011)<br>
+The Little Engine That Could<br>
 The Little Foxes<br>
 The Little Girl Who Sold the Sun<br>
 The Little Mermaid (Game)<br>
@@ -13058,6 +13880,7 @@ The Lives and Times of Jerry Cornelius<br>
 The Lives of a Bengal Lancer<br>
 The Lives of Others<br>
 The Lobster<br>
+The Lollipop Shoes<br>
 The Lone Gunmen<br>
 The Lone Ranger (2013)<br>
 The Long Game<br>
@@ -13067,16 +13890,17 @@ The Long Summer of August 31st<br>
 The Long Way Home<br>
 The Longshot<br>
 The Lord of the Rings: Gollum<br>
-The Lord of the Rings: The Battle for Middle-earth<br>
 The Lord of the Rings: The Battle for Middle-earth II<br>
+The Lord of the Rings: The Battle for Middle-earth<br>
 The Lord of the Rings: War of the Ring<br>
 The Lost Chapter: Yuki's Revenge<br>
+The Lost City<br>
 The Lost Vikings 2<br>
 The Lost Weekend<br>
-The Lost World: Jurassic Park<br>
 The Lost World: Jurassic Park (Arcade)<br>
 The Lost World: Jurassic Park (Game)<br>
 The Lost World: Jurassic Park (Genesis)<br>
+The Lost World: Jurassic Park<br>
 The Lotus and the Lost<br>
 The Love Chain<br>
 The Lover's Inferno<br>
@@ -13086,18 +13910,21 @@ The Lucy Wilson Mysteries<br>
 The Lying Bride and the Same-Sex Marriage Debate<br>
 The Machine Girl<br>
 The Machine: Bride of Pin-Bot<br>
+The Madagascar Penguins in a Christmas Caper<br>
 The Mageseeker<br>
 The Magic Canoe<br>
 The Magic King and the Lust Mark<br>
 The Magical Quest Starring Mickey Mouse<br>
 The Magician's Elephant<br>
 The Magnificent Cuckold<br>
-The Major<br>
 The Major and the Minor<br>
+The Major<br>
 The Maltese Falcon<br>
 The Man from Glengarry<br>
 The Man From the Basement Is Locked in My Room<br>
+The Man From The Shadow<br>
 The Man in the High Castle<br>
+The Man To Know<br>
 The Man Who Fell to Earth<br>
 The Man Who Knew Too Much<br>
 The Man Who Shot Liberty Valance<br>
@@ -13120,20 +13947,21 @@ The Matrix Reloaded<br>
 The Matrix Resurrections<br>
 The Matrix Revolutions<br>
 The Matrix: Path of Neo<br>
-The Maze<br>
 The Maze of the Kings<br>
+The Maze<br>
 The Meek<br>
 The Meg<br>
 The Menu<br>
 The Merchant of Venice<br>
-The Mermaid<br>
 The Mermaid I Met by Getting Fired<br>
 The Mermaid Mask<br>
+The Mermaid<br>
 The Merry Wives of Windsor<br>
 The Meteor Man<br>
 The Michael Schenker Group<br>
 The Mickey Mouse Club<br>
 The Mighty Boosh<br>
+The Mighty Maid Prefers Her Peace<br>
 The Mighty Nein<br>
 The Mikado<br>
 The Milagro Beanfield War<br>
@@ -13145,13 +13973,15 @@ The Mistake<br>
 The Momotaroh<br>
 The Monkey<br>
 The Monporte Royal Family's Scandal<br>
-The Monster<br>
 The Monster and the Ape<br>
 The Monster and the Girl<br>
+The Monster<br>
 The Moon Flows In This River<br>
+The Moon Woke Up<br>
 The Mortuary Assistant<br>
 The Mosquito Coast<br>
 The Most Dangerous Game<br>
+The Most Dangerous Games<br>
 The Most Heretical Last Boss Queen: From Villainess to Savior.<br>
 The Motel<br>
 The Mother, Not the Daughter<br>
@@ -13205,8 +14035,8 @@ The New Power Generation<br>
 The New Scooby and Scrappy-Doo Show<br>
 The New York Ripper<br>
 The New York Rock and Soul Revue<br>
-The Nice<br>
 The Nice Guy<br>
+The Nice<br>
 The Night at Barrington's<br>
 The Night is Young<br>
 The Night Land<br>
@@ -13226,6 +14056,7 @@ The Number of the Beast<br>
 The Nun<br>
 The Nuttiest Nutcracker<br>
 The Nutty Professor<br>
+The Obsidian Archives<br>
 The Ocean Hunter<br>
 The Odd Couple II<br>
 The Office's Libido Specialist<br>
@@ -13240,13 +14071,14 @@ The One I Yearn For<br>
 The One Night Mistake<br>
 The One Who Never Leaves the Nest<br>
 The Only Masseur<br>
+The Orc's Counterattack X<br>
 The Orchard of Stray Sheep<br>
 The Oregon Trail<br>
 The Originals<br>
 The Osbournes<br>
 The Out-of-Towners<br>
-The Outlaw<br>
 The Outlaw Josey Wales<br>
+The Outlaw<br>
 The Overpowered Cop<br>
 The Overpowered Cursed Magic Sword I Got From My 'Junk Collection' Skill Is Too Strong \~I Was Thrown Away as Useless, but I'll Rise up With the World's Discarded Items\~<br>
 The Pack<br>
@@ -13268,7 +14100,9 @@ The Pedestrian<br>
 The Pelican and the Snipe<br>
 The People Under the Stairs<br>
 The People v. Gorilla Grodd<br>
+The Perfect Idol's Guide to Falling in Love<br>
 The Perfect Son<br>
+The Perfect Student's Secret Hobby<br>
 The Perfect Tower II<br>
 The Phantom Tollbooth<br>
 The Phoenician Scheme<br>
@@ -13277,6 +14111,7 @@ The Pirates of Penzance<br>
 The Pit<br>
 The Pitiful Human-Lizard<br>
 The Pizza Underground<br>
+The Place Beyond the Pines<br>
 The Plague<br>
 The Player<br>
 The Playroom VR<br>
@@ -13291,9 +14126,11 @@ The Prairie Wife<br>
 The Predator<br>
 The Presidents of the United States<br>
 The Price of a Broken Engagement<br>
+The Price of Vengeance: The Despair of the Maid and the Princess<br>
 The Price Of Yes<br>
 The Prime of Miss Jean Brodie<br>
 The Prince and the Pauper (1990)<br>
+The Prince and the Pauper {1990}<br>
 The Prince of Southland<br>
 The Princess and the Grilled Cheese Sandwich<br>
 The Princess and the Pea<br>
@@ -13328,6 +14165,7 @@ The Quest For The Rings<br>
 The Quest of Ki<br>
 The Quiet Family<br>
 The Quiet Man (Film)<br>
+The Rabbit Haul<br>
 The Raccoons<br>
 The Raconteurs<br>
 The Raid: Redemption<br>
@@ -13335,9 +14173,9 @@ The Rainbow Boys<br>
 The Rake<br>
 The Ratings Game<br>
 The Raven<br>
-The Real Ghostbusters<br>
 The Real Ghostbusters (Arcade)<br>
 The Real Ghostbusters (Game Boy)<br>
+The Real Ghostbusters<br>
 The Red Balloon<br>
 The Red Cat's Adventure<br>
 The Red Detachment of Women<br>
@@ -13357,12 +14195,12 @@ The Return of Swamp Thing<br>
 The Return of the Texas Chainsaw Massacre<br>
 The Revenge of Shinobi<br>
 The Riddle<br>
-The Ring<br>
 The Ring Two<br>
+The Ring<br>
 The Rite of Prayer<br>
-The Road<br>
 The Road to Hong Kong<br>
 The Road: The Tragedy of One<br>
+The Road<br>
 The Rocking Horsemen<br>
 The Rogue Prince of Persia<br>
 The Romeo Section<br>
@@ -13383,6 +14221,7 @@ The Satellite Girl and Milk Cow<br>
 The Savage Dragon<br>
 The Savages<br>
 The Save-Ums!<br>
+The Savior's Recipes<br>
 The Scarecrow<br>
 The Scarlet Pimpernel<br>
 The Scotts<br>
@@ -13390,9 +14229,10 @@ The Sea Hawk (1915)<br>
 The Sea Hawk (1924)<br>
 The Sea Hawk (1940)<br>
 The Sea's Nocturne<br>
+The Search For The Leviathan<br>
 The Search for WondLa<br>
 The Searchers<br>
-The Second Reproduction\~Reunion\~<br>
+The Second Reproduction～Reunion～<br>
 The Secret Bedroom of the Abandoned Princess<br>
 The Secret Between Me and My Horse Boss<br>
 The Secret Diary of Laura Palmer<br>
@@ -13405,6 +14245,7 @@ The Secret of the Wolf Duke<br>
 The Secrets of Isis<br>
 The Selfish Giant<br>
 The Senior Year Adventures<br>
+The Seven Deadly Sins: Origin<br>
 The Seven Year Itch<br>
 The Seventh Seal<br>
 The Several Journeys of Reemus<br>
@@ -13447,8 +14288,10 @@ The Smile<br>
 The Snowman<br>
 The Snowy Day<br>
 The Social Experiment<br>
+The Sorority Pledge<br>
 The Sorrows of Satan<br>
 The Spare Man<br>
+The Specials<br>
 The Spectacular Spider-Man<br>
 The Spider<br>
 The Spiderwick Chronicles<br>
@@ -13479,9 +14322,10 @@ The Strongest Tofu<br>
 The Struggle is Real with Giriko Kirigiri!<br>
 The Sugarcubes<br>
 The Suicide Murders<br>
-The Sum of All Fears<br>
 The Sum of All Fears (Game)<br>
+The Sum of All Fears<br>
 The Summer I Turned Pretty<br>
+The Summit<br>
 The Sun Shines Bright<br>
 The Sunbearer Trials<br>
 The Sunless City<br>
@@ -13543,6 +14387,9 @@ The Tokusatsu Henshin Hero<br>
 The Tom and Jerry Show<br>
 The Tome of Apeula<br>
 The Tortoise and the Hare<br>
+The Toxic Avenger (2023)<br>
+The Toxic Avenger Part II<br>
+The Toxic Avenger Part III: The Last Temptation of Toxie<br>
 The Tracey Ullman Show<br>
 The Trail of Cthulhu<br>
 The Trail of Fu Manchu<br>
@@ -13557,21 +14404,23 @@ The Trip<br>
 The Trojan Horse<br>
 The Twelve Chairs<br>
 The Twins<br>
+The Twits<br>
 The Two Jakes<br>
 The Two of Them Are Pretty Much Like This<br>
 The Two-Body Problem<br>
-The Typing of the Dead<br>
 The Typing of the Dead: Overkill<br>
+The Typing of the Dead<br>
 The Tyrant's Chef<br>
 The Tyrant's Comfort Doll<br>
-The Ugly Duckling<br>
 The Ugly Duckling and Me!<br>
+The Ugly Duckling<br>
 The Ultimate Warrior<br>
 The Unbearable Weight of Massive Talent<br>
 The Uncanny X-Men<br>
 The Underland Chronicles<br>
 The Unexpected<br>
 The Unfunnies<br>
+The Unholy<br>
 The Untouchables<br>
 The Upturned<br>
 The Ura Files<br>
@@ -13581,8 +14430,9 @@ The Vault of Horror<br>
 The Veil Kings<br>
 The VelociPastor<br>
 The Very Organized Thief<br>
-The Vigilante<br>
 The Vigilante: Fighting Hero of the West<br>
+The Vigilante<br>
+The Villainess is a Millionaire Problem Solver<br>
 The Villainess is too Busy Baking Bread<br>
 The Virgin Spring<br>
 The Virgin Suicides<br>
@@ -13618,13 +14468,14 @@ The Whisperer<br>
 The White Cat's Divine Scratching Post<br>
 the white chamber<br>
 The White Rose<br>
+The White Tiger's Daughter<br>
 The Wicker Man<br>
-The Wild<br>
 The Wild Bunch<br>
 The Wild Geese<br>
+The Wild<br>
 The Willowmist Emporium of Antiques & Curiosities<br>
-The Wind<br>
 The Wind and the Lion<br>
+The Wind<br>
 The Wing<br>
 The Winter of Time<br>
 The Wipeouters<br>
@@ -13639,6 +14490,7 @@ The Witcher: Sirens of the Deep<br>
 The Wiz<br>
 The Wizard of Oz: Beyond the Yellow Brick Road<br>
 The Wizard of Speed and Time<br>
+The Wizard<br>
 The Wokingham Agreement<br>
 The Wolf Among Us 2<br>
 The Wolf at Memory's End<br>
@@ -13668,9 +14520,11 @@ The Zula Patrol<br>
 Thea Stilton<br>
 Theatrhythm Dragon Quest<br>
 Theatrhythm Final Bar Line<br>
-Theatrhythm Final Fantasy<br>
 Theatrhythm Final Fantasy All-Star Carnival<br>
 Theatrhythm Final Fantasy Curtain Call<br>
+Theatrhythm Final Fantasy<br>
+Their Story.<br>
+TheJWittz<br>
 Thelma & Louise<br>
 Them Changes<br>
 Them Crooked Vultures<br>
@@ -13692,15 +14546,19 @@ The☆Doraemons: The Great Operating of Springing Insects!<br>
 Thief (2014)<br>
 Thief II: The Metal Age<br>
 Thief: Deadly Shadows<br>
-Thing-Thing<br>
 Thing-Thing 2<br>
+Thing-Thing 3<br>
+Thing-Thing 4<br>
+Thing-Thing<br>
 Things to Come<br>
+Third Crisis: Neon Nights<br>
+This Bed We Made<br>
 This Book Is Full of Spiders<br>
 This House Has People in It<br>
 This is Obviously a Yuri Manhua<br>
-This is the Only Level<br>
 This is the Only Level 3<br>
 This is the Only Level TOO<br>
+This is the Only Level<br>
 This Is the Police 2<br>
 This Man Is Dangerous<br>
 This Sporting Life<br>
@@ -13752,6 +14610,7 @@ THX 1138<br>
 Tibia<br>
 Tickety Toc<br>
 Tideland<br>
+Tied To Twins<br>
 Tiefland<br>
 Tier 1 Shimai: Yuumei Yonshimai wa Boku Nashide wa Ikirarenai<br>
 Tiger Cub<br>
@@ -13759,10 +14618,12 @@ Tiger Stripes<br>
 Tiger Treat<br>
 Tiger vs Tiger<br>
 Tiger's Den<br>
+Tijuana No!<br>
 Tikki Tikki Tembo<br>
 Tim and Bash<br>
 Tim and Eric Awesome Show, Great Job!<br>
 Timber's Community Service<br>
+Timbiriche<br>
 Time after Time<br>
 Time Crisis 4<br>
 Time Crisis 5<br>
@@ -13770,6 +14631,8 @@ Time Crisis: Project Titan<br>
 Time Enough for Love<br>
 Time Hunter<br>
 Time is a Closet<br>
+Time Killers<br>
+Time to Choose<br>
 Timez Attack<br>
 Timmy Time<br>
 Timmy's Sea Adventure<br>
@@ -13786,6 +14649,7 @@ Tirant lo Blanch<br>
 Tirez sur le pianiste<br>
 Tit-Coq<br>
 Titan Souls<br>
+Titanium Court<br>
 Titans (TV)<br>
 Titus Andronicus<br>
 Titus the Fox: To Marrakech and Back<br>
@@ -13793,6 +14657,7 @@ Tlicolity Eyes<br>
 TMNT (2007)<br>
 TMNT: Chrome Alone 2 - Lost in New Jersey<br>
 TNA Impact!<br>
+to a T<br>
 To All the Boys I've Loved Before<br>
 To Be or Not to Be (1942)<br>
 To Boldly Flee<br>
@@ -13813,18 +14678,19 @@ Toaru Iinchou no Bunretsu Nichijou<br>
 Toaru Kagaku no Accelerator<br>
 Toaru Kagaku no Dark Matter<br>
 Toaru Kagaku no Mental Out<br>
-Toaru Kagaku no Railgun<br>
 Toaru Kagaku no Railgun (PSP)<br>
+Toaru Kagaku no Railgun<br>
 Toaru Madoushi no Karada Dorobou<br>
 Toaru Majo no Karada Dorobou<br>
 Toaru Majutsu no Heavy na Zashiki-warashi ga Kantan na Satsujinki no Konkatsu Jijou<br>
-Toaru Majutsu no Index<br>
 Toaru Majutsu no Index Movie: Miracle of Endymion<br>
 Toaru Majutsu no Index: Imaginary Fest<br>
+Toaru Majutsu no Index<br>
 Toaru Maou No Bunretsu Nichijou<br>
 Toaru Natsu, Mei to Futarikiri.<br>
 Toaru Neneki no Shintaidorobou<br>
 Toaru Reijou no Bunretsu Nichijou<br>
+Toaster Head<br>
 Tobaku Datenroku Kaiji: 24-oku Dasshutsu-hen<br>
 Tobaku Datenroku Kaiji: One Poker-hen<br>
 Tobal 2<br>
@@ -13843,6 +14709,7 @@ Toilet Chronicles<br>
 Toilet no Jimiko-san<br>
 Tokeijikake no Apocalypse<br>
 Tokidoki Kaette kuru Onna Tomodachi no Hanashi<br>
+Tokidoki Watashi, Kono Hito no Oku-san ni Natte Imasu<br>
 Tokino Sora Ch.<br>
 Tokiwa-san to Inoue-kun no Moushin<br>
 Tokkun Suki na Yakyuubu-chan<br>
@@ -13851,7 +14718,6 @@ Toku no Takasa ga Afure Deru Ikemen Gyaru no Hanashi<br>
 Tokubetsu na Chuutohanpa<br>
 Tokubetsu Tokkun<br>
 Tokumei Seikou Box<br>
-Tokuso Sentai Dekaranger<br>
 Tokyo Drifter<br>
 Tokyo DTED<br>
 Tokyo Ghoul: Past<br>
@@ -13873,8 +14739,8 @@ Tom and Jerry Time<br>
 Tom and Jerry: Forbidden Compass<br>
 Tom and Jerry: The Fast and the Furry<br>
 Tom Clancy's Elite Squad<br>
-Tom Clancy's Ghost Recon: Advanced Warfighter<br>
 Tom Clancy's Ghost Recon: Advanced Warfighter 2<br>
+Tom Clancy's Ghost Recon: Advanced Warfighter<br>
 Tom Clancy's Ghost Recon: Breakpoint<br>
 Tom Clancy's Rainbow Six 3: Raven Shield<br>
 Tom Clancy's Rainbow Six Extraction<br>
@@ -13895,6 +14761,7 @@ Tomahawk<br>
 Tomato Adventure<br>
 Tomb Raider II<br>
 Tomb Raider III<br>
+Tomb Raider Reloaded<br>
 Tomb Raider: Anniversary<br>
 Tomb Raider: Catalyst<br>
 Tomb Raider: Legacy of Atlantis<br>
@@ -13904,6 +14771,7 @@ Tomb Raider: The Legend of Lara Croft<br>
 Tomb Raider: Underworld<br>
 Tomba! 2: The Evil Swine Return<br>
 Tombés du ciel<br>
+Tomena Sanner<br>
 Tommy<br>
 Tomo Ochi \~Saiai no Kanojo o Netorareta Ore ga Issho ni Mesuochi Saserareta Hanashi\~<br>
 Tomodachi Collection<br>
@@ -13925,6 +14793,7 @@ Tonari no Onee-San to Himitsu no<br>
 Tonari no Osoegawa<br>
 Tonari no Seki no Tomodachi to Issho ni Onanii Suru Hanashi<br>
 Tonari no Super Heroine<br>
+Tonari no Tennis-bu no Kimi to.<br>
 Tonari no Uchuujin ga Kowai<br>
 Tongari Boushi no Kicchin<br>
 Tongue of the Fatman<br>
@@ -13945,6 +14814,7 @@ Too Much Heat<br>
 Too Much Jelly!<br>
 Tooi Kimi ni, Boku wa Todokanai<br>
 Toonix Shorts<br>
+Toons Universe<br>
 Tootle<br>
 Tootsie<br>
 Top Gun: Maverick<br>
@@ -13961,6 +14831,7 @@ Torikago no Tsugai<br>
 Tormented Souls II<br>
 Torneko: The Last Hope<br>
 Toro and Friends: Onsen Town<br>
+Torokeru Karada<br>
 Torso<br>
 Tortilla Flat<br>
 Torture Trail<br>
@@ -13978,6 +14849,7 @@ Touch, Shot! \~Love Application\~<br>
 Touch-up<br>
 Toudou Hiroka no Reiyuutan<br>
 Toudou-kun Chi no Maid Shota<br>
+TOUGEN ANKI Crimson Inferno<br>
 Tough Guy<br>
 Touhou Bougetsushou \~ Cage in Lunatic Runagate<br>
 Touhou Bunkachou \~ Shoot the Bullet<br>
@@ -13999,6 +14871,7 @@ Tournament of Champions<br>
 Toushin Toshi III<br>
 Touzainanboku!<br>
 Tower Fortress<br>
+Tower Heroes<br>
 Town of Salem 2<br>
 Toxic Yuri<br>
 Toy Complex<br>
@@ -14033,18 +14906,19 @@ Transformers: Machine Wars<br>
 Transformers: Prime - The Game<br>
 Transformers: Prime Wars<br>
 Transformers: Reactivate<br>
-Transformers: Rescue Bots<br>
 Transformers: Rescue Bots Academy<br>
+Transformers: Rescue Bots<br>
 Transformers: Retribution<br>
 Transformers: Revenge of the Fallen<br>
 Transformers: Rise of the Beasts<br>
-Transformers: Robots In Disguise<br>
 Transformers: Robots in Disguise (2001)<br>
+Transformers: Robots In Disguise<br>
 Transformers: The Headmasters<br>
 Transformers: Victory<br>
-Transformers: War for Cybertron<br>
 Transformers: War for Cybertron Trilogy<br>
+Transformers: War for Cybertron<br>
 Transformers: Zone<br>
+Transparent Black<br>
 Transplants<br>
 Trap? Trap!<br>
 Trapped in a Soap Opera<br>
@@ -14057,25 +14931,28 @@ Tree Fu Tom<br>
 Triachnid<br>
 Trials of Interspecies Sisters \~Erotic Interactions with Human\~<br>
 Tribute<br>
-Trick or Treat<br>
 Trick or Treat (1986)<br>
+Trick or Treat (Okuva)<br>
 Trick or Treat!!<br>
-Trine<br>
+Trick or Treat<br>
+TRICKCAL: PATIMA<br>
 Trine 2<br>
 Trine 3: The Artifacts of Power<br>
 Trine 4: The Nightmare Prince<br>
 Trine 5: A Clockwork Conspiracy<br>
 Trine 6: Together in Time<br>
+Trine<br>
 Trinity Wonder<br>
 Trip Out<br>
 Trip Through Time<br>
 Trip World<br>
 Triple K.O.<br>
 Triple Pairing<br>
+tripleS<br>
 Tristan und Isolde<br>
 Trivia Crack<br>
-Trivia Murder Party<br>
 Trivia Murder Party 2<br>
+Trivia Murder Party<br>
 Triviaverse<br>
 Troilus and Cressida<br>
 Trolls Scrapbook Stories<br>
@@ -14101,14 +14978,15 @@ True Grit<br>
 True Heart Susie<br>
 True Lies<br>
 True Romance<br>
-Trust<br>
 Trust Me, I'm Lying<br>
+Trust<br>
 Trustfall<br>
 Truth of Beauty Witch -Marine's treasure ship-<br>
 Try: We Become Miracles<br>
 Tryrush Deppy<br>
 TS Kyoudai<br>
 TS Tensei Shita Watashi ga Shozoku Suru VTuber Jimujo no Liver wo Zenin Ochiru to Shi ni Iku Hanashi<br>
+TS Tensei shite Masaka no Sub Heroine ni.<br>
 Tsubasa Reservoir Chronicle the Movie: The Princess in the Birdcage Kingdom<br>
 Tsubasa-chan, Kimi wa. Macchingu shita Onna wa Satsujinki<br>
 Tsuboi Maki (42) wa 2-fun-go Musuko to Oyako de Sex o Suru<br>
@@ -14126,17 +15004,23 @@ TSUKINO PARADISE<br>
 Tsukino Shizue (39) \~ Ero○ki no Dorei Onaho ni Sareta Ikkagetsukan no Choukyou Kiroku<br>
 Tsukisoi wa Sei Chouki<br>
 Tsukiyo ni Kagayaku Akai Hana<br>
+Tsukkomi Machi no Machino-san<br>
 Tsukumo Sana Ch.<br>
 Tsuma ga Kakushiteita Video… \~Moto Kare Netorase Kansatsuki\~<br>
 Tsuma ga, Tanin no Mesu ni naru made<br>
+Tsuma Netori 3: Kairaku ni Ochita Injiru Kyoushi-tachi<br>
+Tsuma Netori Kan: Bijutsu Kyoushi no Baai<br>
 Tsuma no Haha \~Gouman Onna Shachou to Doukyo no Hibi\~<br>
 Tsuma Wa Ima, Kaigai Ni Imasu<br>
 Tsumi no Kongen<br>
 Tsun Hime-sama to Dame Ouji-chan<br>
+Tsun na Kanojo no Futomomo Jijou<br>
 Tsunderia<br>
+Tsunomaki Watame Ch.<br>
 Tsurie<br>
 Tsurizao Hitotsu de Isekai Hourou<br>
 Tsuuhan de Katta Youtou ga Gachi datta \~Tameshizuri Shitara Kuukan ga Sakete Isekai ni Tobasareta Ageku, Densetsu no Yuusha da to Kanchigai Sarete Komatteimasu\~<br>
+Tsuyoku naru Koto o Chikatte Wakareta Senyuu Futari ga 2-nengo ni Mesu Onaho ni Natte Saikai suru Hanashi<br>
 Tsuyu Shirazu<br>
 Tucker & Dale vs. Evil<br>
 Tunnel Town<br>
@@ -14168,16 +15052,16 @@ Turok: Escape from Lost Valley<br>
 Turok: Evolution<br>
 Turok: Origins<br>
 Turok: Rage Wars<br>
-Turrican<br>
 Turrican II: The Final Fight<br>
+Turrican<br>
 Turtles of Grayskull<br>
 Tweety and the Magic Gems<br>
 Tweety's High Flying Adventure<br>
 Tweety's High-Flying Adventure (Game)<br>
-TWELVE<br>
 Twelve Tales: Conker 64<br>
-Twice Upon a Time<br>
+TWELVE<br>
 Twice Upon a Time (Film)<br>
+Twice Upon a Time<br>
 Twin Freaks<br>
 Twin Peaks: Fire Walk with Me<br>
 TwinBee 3: Poko Poko Daimaou<br>
@@ -14202,6 +15086,9 @@ Two and a Half Men<br>
 Two Deejays<br>
 Two Jong Cell<br>
 Two Mules for Sister Sara<br>
+Two Point Campus<br>
+Two Point Hospital<br>
+Two Point Museum<br>
 Two Sexy Errors<br>
 Two Solitudes<br>
 Two Strikes<br>
@@ -14212,17 +15099,21 @@ Ty the Tasmanian Tiger 4: Bush Rescue Returns<br>
 TY-PESH Comics<br>
 Tyler & Elliot<br>
 TYPE-MOON Academy Chibichuki!<br>
+Typh<br>
+Typoman<br>
 Tyra to Cera<br>
 Tár<br>
 Ténébras : le bandit fantôme<br>
 tētēma<br>
 u-Effect<br>
+U-KISS<br>
 U.F.F.C - Ultra Fuckin' Fuckable Championship<br>
 U.K.<br>
 U.S. Acres<br>
 U19<br>
 Ubawareta Jinsei mo Otoko no Jishin mo Koigokoro mo Torimodoshite Saikyou Konyakusha-tachi to Sekai o Meguru Boukentan e<br>
 Ubel<br>
+Ubu Roi<br>
 Uchi no Aneki wa Kyokon desu<br>
 Uchi no Beit no Cool de H-cup no Deka Chichi-chan wa Jakusha Dansei to Motto Yaritain Datte!<br>
 Uchi no Hikikomori Gamer ga Ecchi o Sematte kuru Ken<br>
@@ -14231,10 +15122,11 @@ Uchi no Seiso-kei Iinchou ga Katsute Chuunibyou Idol Datta Koto wo Ore Dake ga S
 Uchi o Tamariba ni Suru Gyaru o Nakadashi Zuke de Chin-kobi Haramase Onaho ni Shita<br>
 Uchuu toka to Kurabetara Chippoke na Mondai desu ga<br>
 Ueta Succubus Ikka wa Seiheki o Kojirasete Iru<br>
-Ugby Mumba<br>
 Ugby Mumba 3<br>
+Ugby Mumba<br>
 Ugly Duckling<br>
 UHF<br>
+Ui no Hana<br>
 Ulgallia Senki<br>
 Ultima I: The First Age of Darkness<br>
 Ultimate Angler<br>
@@ -14242,9 +15134,9 @@ Ultimate Avengers 2: Rise of the Panther<br>
 Ultimate Avengers: The Movie<br>
 Ultimate Custom Night<br>
 Ultimate Sheep Raccoon<br>
-Ultimate Spider-Man<br>
 Ultimate Spider-Man (Game)<br>
 Ultimate Spider-Man: Total Mayhem<br>
+Ultimate Spider-Man<br>
 Ultra Despair Hagakure<br>
 Ultra Street Fighter II<br>
 Ultrapool<br>
@@ -14257,15 +15149,16 @@ Umamusume: Cinderella Gray<br>
 Umamusume: PisuPisu☆SupiSupi Golshi-chan<br>
 Umamusume: Pretty Derby (Anime)<br>
 Umamusume: Pretty Derby (Game)<br>
+Umamusume: Pretty Derby - Anthology Comic STAR<br>
 Umamusume: Pretty Derby - Beginning of a New Era<br>
 Umamusume: Pretty Derby - Haru Urara Ganbaru!<br>
 Umamusume: Pretty Derby - ROAD TO THE TOP<br>
 Umamusume: Pretty Derby \~Sprinters' Story\~<br>
 Umamusume: Pretty Derby – Party Dash<br>
 Umayon<br>
-Umayuru<br>
 Umayuru: Full Gate!<br>
 Umayuru: Pretty Gray<br>
+Umayuru<br>
 Umbrella Corps<br>
 Umehara FIGHTING GAMERS!<br>
 Umehara: To Live Is to Game<br>
@@ -14296,8 +15189,8 @@ Unaware His Majesty is a Girl<br>
 Unbreakable<br>
 Unchanged Man<br>
 Uncharted (2022)<br>
-Uncharted Waters<br>
 Uncharted Waters: New Horizons<br>
+Uncharted Waters<br>
 Uncharted: Eye of Indra<br>
 Uncharted: The Lost Legacy<br>
 Uncle Boonmee Who Can Recall His Past Lives<br>
@@ -14337,8 +15230,8 @@ Unlock My Boss<br>
 Unlucky Cupid Messenger<br>
 Unmei wa Yaku ni Tatanai<br>
 Unnie tte Yonde mo Ii desu ka?<br>
-Unravel<br>
 Unravel Two<br>
+Unravel<br>
 Unreal Championship 2: The Liandri Conflict<br>
 Unreal Tournament 2003<br>
 Unreal Tournament 3<br>
@@ -14348,6 +15241,7 @@ Unrequited Love Finale<br>
 Unrivaled<br>
 Unromantic Office<br>
 Unser Sandmännchen<br>
+Unsupervised<br>
 Until Dawn (Movie)<br>
 Until Dawn 2<br>
 Until Dawn: Rush of Blood<br>
@@ -14368,6 +15262,7 @@ Urban Yuri: A Lady's Romance Manifesto<br>
 Ure Muchi Bakunyuu Boukensha Party wa Haramase Niku Onaho! \~ Tsuida Yadoya o Tamariba ni Suru Toshiue Mesu-tachi o Chin Kobi Zenkai no Mazo Ana ni Shitsukete Yatta!\~<br>
 Ure Muchi Bishoujo Senshi to Aku no Onna Kanbu wa Ore no Haramase Niku Onaho!<br>
 Urekko Mangaka-san to Shigodeki Henshuu-san<br>
+Ureshon!<br>
 Urmel aus dem Eis<br>
 Urpo ja Turpo<br>
 Uru: Ages Beyond Myst<br>
@@ -14381,6 +15276,7 @@ Urusei Yatsura: Miss Tomobiki o Sagase!<br>
 Urusei Yatsura: Stay With You<br>
 USA for Africa<br>
 Usada Pekora Ch.<br>
+Usagi wa Kaku Katariki<br>
 Usagi<br>
 Usahana: Yumemiru Ballerina<br>
 Ushichichi Tabehoudai!<br>
@@ -14392,6 +15288,7 @@ Utakata no Uchronia -trail-<br>
 Utawarerumono: Shiro e no Michishirube<br>
 Utawarerumono: ZAN<br>
 Uuno Turhapuro<br>
+Uwa Kitsu Bitch na Kouzoku Oyako ni Yoru Torouma-kyuu Gouon Gori Oho Fuck Stage<br>
 Uwa, Mesugaki Tsuyoi!<br>
 Uwaki na Twintail<br>
 Uwasa no Kasshokuzuma 'Anita' to Sugosu Noumitsu na 7-kakan \~Boku to Kanojo ga 'Daishuki Hold' ni Itatta Wake\~<br>
@@ -14402,17 +15299,17 @@ V Rising<br>
 V-Card Raider: Collecting the Male Leads<br>
 V-Dere<br>
 V.S Zardy<br>
-V/H/S<br>
 V/H/S/2<br>
 V/H/S/94<br>
 V/H/S/Halloween<br>
 V/H/S: Viral<br>
+V/H/S<br>
 Vacances wa Sex Shinaito Derarenai Heya de<br>
 Vacation (2015)<br>
 Vader Immortal: A Star Wars VR Series<br>
 Valentine no Present de Issho ni Asobu Kai<br>
-Valiant<br>
 Valiant Hearts: Coming Home<br>
+Valiant<br>
 Valis II<br>
 Valis III<br>
 Valis IV<br>
@@ -14431,6 +15328,7 @@ Vampire Gamer Girl<br>
 Vampire in Brooklyn<br>
 Vampire of the East<br>
 Vampire Sweetie<br>
+Vampire Weekend<br>
 Vampire x Hunter<br>
 Vampire: The Eternal Struggle<br>
 Vampire: The Masquerade — Parliament of Knives<br>
@@ -14453,9 +15351,9 @@ VEE<br>
 Vegas Vacation<br>
 Velgress<br>
 VelociCoaster<br>
-Velvet<br>
 Velvet Goldmine<br>
 Velvet Revolver<br>
+Velvet<br>
 Venba<br>
 Veneno para las hadas<br>
 Vengeance for Sale<br>
@@ -14465,7 +15363,8 @@ Venom: Let There Be Carnage<br>
 Venom: The Last Dance<br>
 Venture<br>
 Venus Vacation PRISM - DEAD OR ALIVE Xtreme -<br>
-Verity<br>
+Verity (Film)<br>
+VERITY™<br>
 Vermillion Pleasure Night<br>
 Veronica and Mona<br>
 Versailles of the Dead<br>
@@ -14477,21 +15376,25 @@ Very! Very! Daisuki<br>
 Vestaria Saga<br>
 VG Cats<br>
 Vib-Ripple<br>
+Vibrant Venture<br>
 Vice Principals<br>
+Vice: Project Doom<br>
 VictimGirlsR 'JK de Refre -Flesh & Refresh-'<br>
 Victor Crowley<br>
 Victoria's Body<br>
 Vida the Vet<br>
+Video Game Mascots<br>
 Video Grin 'N' Bear It<br>
 Videodrome<br>
 Vidocq<br>
 Viewer's Choice: The Dating Show<br>
 Viewfinder (Game)<br>
 Vigilance on Talos V<br>
+Vigilante (Manhwa)<br>
 Viivi ja Wagner<br>
 Village of Nightmare<br>
-Village of the Damned<br>
 Village of the Damned (1995)<br>
+Village of the Damned<br>
 Villain Duke's Precious One<br>
 Villain Fiancé Is in My Way of Happiness<br>
 Villainess Reborn: 24 Hours<br>
@@ -14514,8 +15417,8 @@ Virgin in Flames<br>
 Virgin Killer Ninpouchou<br>
 Virgin River<br>
 Viriconium<br>
-Virtua Cop<br>
 Virtua Cop 2<br>
+Virtua Cop<br>
 Virtua Fighter (Anime)<br>
 Virtua Fighter 2<br>
 Virtua Fighter 3<br>
@@ -14525,25 +15428,28 @@ VIRTUAL ENCORE<br>
 Virtual Hero VR<br>
 Virtual Kindergarten Pupil Osanai Mei<br>
 Virtual Maid Café Masquerade<br>
-Virtual Pro Wrestling<br>
 Virtual Pro Wrestling 2<br>
+Virtual Pro Wrestling<br>
 Virtual-san wa Miteiru<br>
 VisionQuest<br>
 Viva Las Vegas<br>
+Viva Piñata: Party Animals<br>
+Viva Piñata: Pocket Paradise<br>
+Viva Piñata: Trouble in Paradise<br>
 Vive L'Amour<br>
 Vividz<br>
 Vivitter<br>
 VIVIZ<br>
-Vixen<br>
 Vixen 357<br>
+Vixen<br>
 Viy<br>
 Viz (Comic)<br>
 Vlogger Go Viral<br>
 VM JAPAN<br>
-Voice<br>
 Voice 3: City of Accomplices<br>
 Voice of Submission II: Gehenna<br>
 VOICE-ORE<br>
+Voice<br>
 VOICEPEAK<br>
 Voivod<br>
 Volfoss<br>
@@ -14565,10 +15471,12 @@ W/B \~White Rose / Black Lily\~<br>
 Wacky Funsters! The Geekwad's Guide to Gaming<br>
 Wafuu Seiso na Kurokami JK wa Do Hentai no Futanari Do Mazo \~Binkan Kyokon Chinpo wa Nani o Sarete mo Shasei Shichau\~<br>
 Wagamama Kouhai-kun<br>
+Wags to Riches<br>
 Wagyan Land 2<br>
 Wagyan Land 3<br>
 Wagyan Paradise<br>
 Waifu Fighter<br>
+Wakaba-iro no Quartet<br>
 Wakaba-san'chi no Aoi Koi<br>
 Wakatte Iru no ni Gomen ne<br>
 Wake in Fright<br>
@@ -14598,8 +15506,9 @@ WANGYUE<br>
 Wanna Get Dirty With Me?<br>
 Wanna One<br>
 Want to Know Her<br>
-War for the Planet of the Apes<br>
+Wanted! Monty Mole<br>
 War for the Planet of the Apes: Revelations<br>
+War for the Planet of the Apes<br>
 War Front: Turning Point<br>
 War of the Spark (Novel)<br>
 War of the Worlds (2005)<br>
@@ -14610,8 +15519,8 @@ Warcraft Rumble<br>
 Ward No. 6<br>
 WarGames (Film)<br>
 Warhammer 40,000: Boltgun<br>
-Warhammer 40,000: Space Marine<br>
 Warhammer 40,000: Space Marine II<br>
+Warhammer 40,000: Space Marine<br>
 Warhammer 40,000: Tacticus<br>
 Warhammer: Age of Sigmar<br>
 Warhammer: Vermintide 2<br>
@@ -14620,13 +15529,14 @@ Wario Land 3<br>
 Wario Land II<br>
 Wario's Woods<br>
 Wario: Master of Disguise<br>
-WarioWare: D.I.Y.<br>
 WarioWare: D.I.Y. Showcase<br>
+WarioWare: D.I.Y.<br>
 WarioWare: Get It Together!<br>
 WarioWare: Move It!<br>
 WarioWare: Snapped!<br>
 Warlords of WOR<br>
 Warning! Beware of the Dog<br>
+Warrior Cats: Clans of the Forest<br>
 Warrior's Afterlife<br>
 Warrior's Way<br>
 Warriors: A Starless Clan<br>
@@ -14661,9 +15571,11 @@ Watashi to Kanojo no Kawaii Koi no Hajime Kata<br>
 Watashi wa Itsumo Kotowarenai…♥<br>
 Watashi wa Kimi wo Nakasetai<br>
 Watashi, 2-banme no Kanojo de Ii kara.<br>
+Watashi, Elite Tenshi desu ga Nankoufuraku na JK ni Komattemasu!<br>
 Watashi, Nikudorei Elf nano de Osuki na Tokoro de Asonde Kudasai<br>
 Watashi-tachi no Onaho Koukan Gasshuku Ichinichime!<br>
 Watashitachi wa Koi wo Egakenai<br>
+Watcher of Realms<br>
 Watcher<br>
 Watchmen Chapter I<br>
 Watchmen Chapter II<br>
@@ -14673,6 +15585,7 @@ Wave Race 64<br>
 Way Down East<br>
 Waybuloo<br>
 WayV<br>
+WB All-Star Mayhem<br>
 WCW/nWo Revenge<br>
 We Bare Bears: The Movie<br>
 We Can Be Heroes<br>
@@ -14681,23 +15594,25 @@ We Live in Time<br>
 We Need to Go Deeper<br>
 We Were Liars<br>
 We're Lalaloopsy<br>
+We're NOT A Couple!<br>
 We're the Millers<br>
 We've Been Reincarnated, There's No Way I'm Giving You My Mana Again!<br>
 Webcam<br>
-Wedding Dash<br>
+Website Mascots<br>
 Wedding Dash 2: Rings Around the World<br>
 Wedding Dash 4-Ever<br>
 Wedding Dash: Ready, Aim, Love!<br>
+Wedding Dash<br>
 Wedding Impossible<br>
 Week-end à Zuydcoote<br>
 Weekend<br>
+WEi<br>
 Weird Dreams<br>
 Weird Science<br>
 Weise Frau<br>
 Weiß Schwarz Online<br>
 Welcome Back, Kotter<br>
 Welcome Back, Mr. McDonald<br>
-Welcome to Demon School! Iruma-kun: IruMafia Edition<br>
 Welcome to Dreamland<br>
 Welcome to the Nightmare Game<br>
 Welcome to the Witch's Restaurant<br>
@@ -14705,7 +15620,9 @@ Welcome to Wedding Hell<br>
 Welcome! To the BL Research Club<br>
 Well-hung Hero<br>
 Wellington Paranormal<br>
+Welsh & Shedar<br>
 Wendy: Every Witch Way<br>
+WendyQuest: Legend of the Four Corner Stones<br>
 Werewolf by Night (2022)<br>
 West & Storm<br>
 West Coast Canuck<br>
@@ -14728,12 +15645,14 @@ What Do I Do?! I Have Transmigrated Into the Weakest Little Monster<br>
 What He Who Doesn't Believe in Fate Says<br>
 What if I Married My Enemy?<br>
 What if I Undress Usaka After Work...? \~My Hot and Cold Superior's Dirty Secret\~<br>
+What If I Want More?<br>
 What The Car?<br>
 What The Duck<br>
 What the Fog<br>
 What the Hell Did I Just Read<br>
 What's Eating Gilbert Grape<br>
 What's In Ned's Head?<br>
+What's Michael?<br>
 What's New, Pussycat?<br>
 What's New, Scooby-Doo?<br>
 What's Up: Balloon to the Rescue!<br>
@@ -14783,8 +15702,8 @@ White Knuckle<br>
 White Rabbit Project<br>
 White Spirit<br>
 White Stone Inn<br>
-White Zombie<br>
 White Zombie (1932)<br>
+White Zombie<br>
 Whitesnake<br>
 Who Framed Roger Rabbit (Game)<br>
 Who Is She!<br>
@@ -14799,8 +15718,8 @@ Wife After Love<br>
 Wigetta<br>
 Wii Fit U<br>
 Wii Karaoke U<br>
-Wii Play<br>
 Wii Play: Motion<br>
+Wii Play<br>
 Wii Sports Club<br>
 Wikipedia<br>
 Wild Assault<br>
@@ -14824,8 +15743,8 @@ Wilmot's Warehouse<br>
 Wily & Right no RockBoard: That's Paradise<br>
 WIND BREAKER: Rebel Heroes<br>
 Wind River<br>
-Windjammers<br>
 Windjammers 2<br>
+Windjammers<br>
 Windowkill<br>
 Windy City<br>
 Windy X Windam<br>
@@ -14865,6 +15784,7 @@ With Your Guidance<br>
 Without a Clue<br>
 WIXOSS MULTIVERSE<br>
 Wizard of Wor<br>
+Wizardry (OVA)<br>
 Wizardry IV: The Return of Werdna<br>
 Wizardry: The Five Ordeals<br>
 Wizards & Warriors<br>
@@ -14876,8 +15796,9 @@ Wolf Creek<br>
 Wolf in The Cage<br>
 Wolf in White<br>
 Wolf Pack<br>
-Wolf Warrior<br>
 Wolf Warrior 2<br>
+Wolf Warrior<br>
+Wolfchild<br>
 WolfCop<br>
 Wolfenstein II: The New Colossus<br>
 Wolfenstein: The Old Blood<br>
@@ -14889,26 +15810,28 @@ Woman in the Dunes<br>
 Woman in Witness Protection<br>
 Women of Zeus<br>
 Women's Recruit Training Corps<br>
-Wonder<br>
-Wonder Boy<br>
 Wonder Boy III: Monster Lair<br>
 Wonder Boy III: The Dragon's Trap<br>
 Wonder Boy in Monster Land<br>
 Wonder Boy in Monster World<br>
 Wonder Boy Returns<br>
 Wonder Boy: The Dragon's Trap<br>
+Wonder Boy<br>
 Wonder Dog<br>
 Wonder Girls<br>
 Wonder Man<br>
+Wonder Momo (ShiftyLook)<br>
 Wonder of Blue<br>
 Wonder Woman (1975)<br>
 Wonder Woman (2009)<br>
 Wonder Woman (2017)<br>
 Wonder Woman 1984<br>
 Wonder Woman: Bloodlines<br>
+Wonder<br>
 WonderEnd<br>
 Wonderful PreCure! The Movie! Doki Doki! An Epic♡Adventure In The Game World!<br>
 Wonderful World<br>
+Wonderland (Roblox)<br>
 Wonderland Wars<br>
 WonderPaws<br>
 Woody Woodpecker in Crazy Castle 5<br>
@@ -14920,6 +15843,7 @@ Work of Heart<br>
 Workin' Boys<br>
 World Class Wreckin Cru<br>
 World Eater - Vorish Castle Defense<br>
+World Extinction War<br>
 World Fighting<br>
 World Johnson Contest<br>
 World Kicks<br>
@@ -14927,17 +15851,16 @@ World of Goo 2<br>
 World of Illusion Starring Mickey Mouse and Donald Duck<br>
 World of Tomorrow<br>
 World of Winx<br>
-World Tamagotchi Tour<br>
 World Without Stars<br>
 Worm Food<br>
 Worming from Home<br>
 Worms (2007)<br>
-Worms 2<br>
 Worms 2: Armageddon<br>
+Worms 2<br>
 Worms 3<br>
 Worms 3D<br>
-Worms 4<br>
 Worms 4: Mayhem<br>
+Worms 4<br>
 Worms Armageddon<br>
 Worms Battlegrounds<br>
 Worms Blast<br>
@@ -14954,8 +15877,8 @@ Worms World Party<br>
 Worms: A Space Oddity<br>
 Worms: Battle Islands<br>
 Worms: Galactic Tactics<br>
-Worms: Open Warfare<br>
 Worms: Open Warfare 2<br>
+Worms: Open Warfare<br>
 Worms: Ultimate Mayhem<br>
 Worn Out Love<br>
 Worrals<br>
@@ -14972,19 +15895,20 @@ WrestleQuest<br>
 Writing My Male Lead's Happily Ever After<br>
 Wrong About You<br>
 Wrong Sauna<br>
-Wrong Turn<br>
 Wrong Turn 2: Dead End<br>
 Wrong Turn 3: Left for Dead<br>
 Wrong Turn 4: Bloody Beginnings<br>
 Wrong Turn 5: Bloodlines<br>
 Wrong Turn 6: Last Resort<br>
 Wrong Turn: The Foundation<br>
+Wrong Turn<br>
 WSS \~Watashi ga Sakini Sukidatta no ni\~<br>
 Wu-Block<br>
 Wu-Tang: Shaolin Style<br>
 Wunderkind Little Amadeus<br>
 WWE '12<br>
 WWE '13<br>
+WWE 2K Battlegrounds<br>
 WWE 2K14<br>
 WWE 2K15<br>
 WWE 2K16<br>
@@ -15004,15 +15928,16 @@ WWE SmackDown vs. Raw 2007<br>
 WWE SmackDown vs. Raw 2008<br>
 WWE SmackDown vs. Raw 2010<br>
 WWE SmackDown vs. Raw 2011<br>
-WWE SmackDown! vs. Raw<br>
 WWE SmackDown! vs. Raw 2006<br>
+WWE SmackDown! vs. Raw<br>
 WWF WrestleFest<br>
 WZRD<br>
+WØRLDGØRE<br>
 X (1992)<br>
 X Change Alternative 2 \~Kimi no Hitomi ni Utsuru Kimi\~<br>
 X-Angels<br>
-X-Change<br>
 X-Change 3<br>
+X-Change<br>
 X-Men '97<br>
 X-Men (2000)<br>
 X-Men (2011)<br>
@@ -15022,10 +15947,10 @@ X-Men (Game Gear)<br>
 X-Men (Genesis)<br>
 X-Men 2: Clone Wars<br>
 X-Men II: The Fall of the Mutants<br>
-X-Men Legends<br>
 X-Men Legends II: Rise of Apocalypse<br>
-X-Men Origins: Wolverine<br>
+X-Men Legends<br>
 X-Men Origins: Wolverine (Game)<br>
+X-Men Origins: Wolverine<br>
 X-Men vs. Street Fighter<br>
 X-Men: Apocalypse<br>
 X-Men: Children of the Atom<br>
@@ -15035,28 +15960,30 @@ X-Men: First Class<br>
 X-Men: GamesMaster's Legacy<br>
 X-Men: Madness in Murderworld<br>
 X-Men: Mojo World<br>
-X-Men: Mutant Academy<br>
 X-Men: Mutant Academy 2<br>
+X-Men: Mutant Academy<br>
 X-Men: Mutant Apocalypse<br>
 X-Men: Mutant Wars<br>
 X-Men: Next Dimension<br>
 X-Men: Reign of Apocalypse<br>
 X-Men: The Animated Series<br>
 X-Men: The Last Stand<br>
-X-Men: The Official Game<br>
 X-Men: The Official Game (DS)<br>
 X-Men: The Official Game (GBA)<br>
+X-Men: The Official Game<br>
 X-Men: The Ravages of Apocalypse<br>
 X-Men: Wolverine's Rage<br>
 X1<br>
-X2: Wolverine's Revenge<br>
 X2: Wolverine's Revenge (GBA)<br>
+X2: Wolverine's Revenge<br>
 X2: X-Men United<br>
 Xala<br>
 Xenosaga I & II<br>
 Xenosaga II to III: A Missing Year<br>
 Xexyz<br>
 Xi Yao<br>
+XIII<br>
+Xingzuo Temple<br>
 XngHan&Xoul<br>
 XO, Kitty<br>
 Xtro<br>
@@ -15066,6 +15993,8 @@ XX Archive<br>
 XX Dungeon<br>
 Y School Heroes: Bustlin' School Life<br>
 Y tu mamá también<br>
+Y2K: The Game<br>
+Yacchatta wa<br>
 Yachin Hensai no Tame, Fuufu Sorotte Shitsukeraremasu \~Tsugaijime\~<br>
 Yada-san Is Cold<br>
 Yahtzee Girl<br>
@@ -15073,21 +16002,24 @@ Yakimochi Kanojo no Wagamama Kai<br>
 Yakimochi Stream<br>
 Yakitate Croissant \~Autumn Leaf no 3 Shimai\~<br>
 Yakkity Yak<br>
-Yakuman<br>
 Yakuman DS<br>
+Yakuman<br>
 Yakusoku Shita yo ne?<br>
 Yakuza Yuri<br>
 Yakyuujou de Itadakimasu<br>
+Yakyuuken<br>
 Yama, Kaimashita \~Isekai Gurashi mo Warukunai\~<br>
 Yamahime no Mayu<br>
 Yamaoka-san's Ramen<br>
 Yamasong: March of the Hollows<br>
 Yamitsuki!<br>
+Yandere no Onna no ko ni Shinu hodo Aisarete Nemurenai<br>
 Yandere Ojou-sama no Seidorei Kyouiku \~Meimon Kizoku no Ojou-sama ga Kaitorareta Saki wa Osananajimi no Ie deshita\~<br>
 Yankee & Carameliser<br>
 Yankee JK Ayaka-san no Jakuten<br>
 Yankee Josouko Helper<br>
 Yankee-chan ga Netorarete Kyokon no Toriko ni Naru Hanashi<br>
+Yaoyorozu Toriatsukai Setsumeisho<br>
 Yapoos<br>
 Yappari Imouto ga Suki!<br>
 Yarasete Yarutte Itten no!<br>
@@ -15102,6 +16034,7 @@ Year of the Dragon<br>
 Yellow Drops<br>
 Yellow Magic Orchestra<br>
 YELLOWJACKET<br>
+Yellowjackets<br>
 Yentl<br>
 Yes, Minister<br>
 Yesterday<br>
@@ -15170,14 +16103,15 @@ Youkoso Succubus Machi e<br>
 Youkoso! Ifumouryou Dormitory Double Alligator End<br>
 Youkoso! Melty Bunny's e side Boys<br>
 Youkoso! Pakori Park e!<br>
+Youma Shoukan no Shinjin Kenshuu: Maria ♥<br>
 Young Frankenstein<br>
 Young Money<br>
 Young Royals<br>
 Young Sherlock Holmes<br>
 Young Stoner Life<br>
 Young Triffie<br>
-Youngblood<br>
 Youngblood (1986)<br>
+Youngblood<br>
 Your Amazing T-Gotchi!<br>
 Your Friendly Neighborhood Spider-Man<br>
 Your Grace, Please Fail for Once!<br>
@@ -15186,6 +16120,7 @@ Your Scent is a Little Sweet<br>
 Your Turn, Mr. Moto<br>
 Your Vice Is a Locked Room and Only I Have the Key<br>
 Yowaki na Kimi to Nagai Shiawase<br>
+Yowao Tsubushi<br>
 YoYo's Puzzle Park<br>
 Ys III: Wanderers from Ys<br>
 Ys IV: Mask of the Sun<br>
@@ -15199,6 +16134,7 @@ Yu-Gi-Oh! 5D's Wheelie Breakers<br>
 Yu-Gi-Oh! ARC-V (Manga)<br>
 Yu-Gi-Oh! Bandai Trading Card Game<br>
 Yu-Gi-Oh! CARD GAME THE CHRONICLES<br>
+Yu-Gi-Oh! D Team ZEXAL<br>
 Yu-Gi-Oh! Duel Links<br>
 Yu-Gi-Oh! Duel Monsters II: Dark Duel Stories<br>
 Yu-Gi-Oh! Duel Monsters III: Yu-Gi-Oh! Dark Duel Stories<br>
@@ -15210,11 +16146,12 @@ Yu-Gi-Oh! Rush Duel LP<br>
 Yu-Gi-Oh! The Duelists of the Roses<br>
 Yu-Gi-Oh! The Falsebound Kingdom<br>
 Yu-Gi-Oh! The Movie: Pyramid of Light<br>
+Yu-Gi-Oh! World Championship 2011<br>
 Yu-Gi-Oh! ZEXAL: World Duel Carnival<br>
 Yubisaki no Koi<br>
 Yukari Nee-chan, 'Gomennasai' wa?<br>
-Yuki<br>
 Yuki to Matsu<br>
+Yuki<br>
 Yukihana Lamy Ch.<br>
 Yukinomiya-sensei no Futanari Piano Kyoushitsu<br>
 Yume Kojo: Doki Doki Panic<br>
@@ -15228,6 +16165,8 @@ Yumemiru BanGal<br>
 YUMENIKKI –DREAM DIARY–<br>
 Yumiko Jiru<br>
 Yummy Boss<br>
+Yuragi no Kuni no Kasane-chan<br>
+Yuri Fechi LIFE<br>
 Yuri Kagi - Senpai no Himitsu wo Nozoitemita<br>
 Yuri Love Slave - Futari dake no Houkago<br>
 Yuri no Hajimari wa Dorei Kara<br>
@@ -15239,6 +16178,7 @@ Yurige no Heroine ni Tensei Shita Ore, Nazeka Are ga Haeta Mama desu<br>
 Yurika to Sayuri ha Koibito Doushi<br>
 Yuru Fuwa Mama ni Amaetai<br>
 Yuru Oyako<br>
+Yuta-san wa Mama Naranai!<br>
 Yuukyuu no Shou Elf<br>
 Yuumei Namanushi ni Naritai Onnanoko<br>
 Yuunagi Marbled<br>
@@ -15263,6 +16203,7 @@ Z-O-M-B-I-E-S 5: Secrets of the Sea<br>
 Z-O-M-B-I-E-S: The Reanimated Series<br>
 Z-Rock Hawaii<br>
 Z-Squad<br>
+Zack D. Films<br>
 Zagor<br>
 Zako Kari Shitetadake no Succubus Ochi×po Case<br>
 Zako Manko SeFri no Kurosaki-san<br>
@@ -15283,13 +16224,14 @@ Zee<br>
 Zeke and Luther<br>
 Zelda's Adventure<br>
 Zenbu Kimi no Sei da (Merryhachi)<br>
-Zenonia<br>
 Zenonia 2<br>
 Zenonia 3<br>
 Zenonia 4<br>
 Zenonia 5<br>
+Zenonia<br>
 Zenra de Futanari Beach Volley ★<br>
 Zenra de Futanari CM Satsuei<br>
+Zense wa Reikoku Koutei, Konse wa Youjo<br>
 Zero Day Attack<br>
 Zero na Boku wa Jirai ni Fureru<br>
 Zero no Tsukaima Gaiden: Tabitha no Bouken<br>
@@ -15303,10 +16245,10 @@ Zettai Watashi no Koto Suki Daro<br>
 Zettai, Naisho ni Dekimasuyo \~Jimi Kyonyuu Muchimuchi Kouhai ga Kanojo Mochi no Ore ni Semattekite Dosukebe Uwaki Namanakadashi\~<br>
 Zhu Zhu Pets<br>
 ZIGA<br>
-Zigomar<br>
 Zigomar (Film)<br>
 Zigomar Against Nick Carter<br>
 Zigomar the Eelskin<br>
+Zigomar<br>
 Zill O'll<br>
 ZINGNIZE<br>
 Zip Up<br>
@@ -15319,9 +16261,10 @@ Zoey: My Hentai Sex Doll<br>
 Zoids: Legacy<br>
 Zoku Gussun Oyoyo<br>
 Zoku Satsuriku no Django -Jigoku no Shoukinkubi-<br>
+Zoku Tsuma Netori: Ikumi to Shizuka<br>
 Zoku·S Rank Tensai Futago Boukensha(Shouwaru) ga Goblin no Chinkoki Senyou Niku Bukuro ni Sareru Yatsu<br>
-Zombi<br>
 Zombi 2<br>
+Zombi<br>
 Zombie Age 2<br>
 Zombie Age 3<br>
 Zombie Army 4: Dead War<br>
@@ -15339,8 +16282,8 @@ Zombies Ate My Neighbors<br>
 Zombies Calling<br>
 Zombii Attack<br>
 ZombiSeed<br>
-Zombitch Hazard!<br>
 Zombitch \~Slutty Gal's Holy Sex War\~<br>
+Zombitch Hazard!<br>
 ZombiU<br>
 Zone Fighter<br>
 Zoo World<br>
@@ -15349,8 +16292,8 @@ Zoochosis<br>
 Zookeeper<br>
 Zool 2<br>
 Zool: Ninja of the Nth Dimension<br>
-ZORK<br>
 Zork II: The Wizard of Frobozz<br>
+ZORK<br>
 Zos Kia<br>
 Zou<br>
 Zoushoku Shoujo Plana-chan!<br>
@@ -15362,8 +16305,10 @@ Zutto Shinjiteru<br>
 Zé Carioca<br>
 Zéro de conduite<br>
 ¡Three Amigos!<br>
+¡¡Los exes Atacan!!<br>
 ¥$<br>
 À bout de souffle<br>
 Ça n'arrive qu'à moi<br>
 Über<br>
 Ōkami Sequel<br>
+★☆SPARKLE ON RAVEN: The Life of DrillGirl☆★<br>
